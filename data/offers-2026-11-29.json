@@ -1,13 +1,13 @@
 {
   "date": "2026-11-29",
-  "sources_attempted": 13,
-  "sources_checked": 13,
+  "sources_attempted": 14,
+  "sources_checked": 14,
   "sources_blocked": 0,
   "sources_failed": 0,
-  "qualified_candidates": 0,
-  "candidate_sailings": 0,
+  "qualified_candidates": 11,
+  "candidate_sailings": 11,
   "duplicate_check_required": false,
-  "duplicate_sailings_excluded": 16,
+  "duplicate_sailings_excluded": 34,
   "existing_listings_status": {
     "status": "loaded",
     "url": "https://cabins41.com/",
@@ -16,7 +16,221 @@
   },
   "verified_offers": 0,
   "publication_status": "REVIEW ONLY - DO NOT AUTO-PUBLISH",
-  "offers": [],
+  "offers": [
+    {
+      "source_name": "Cruise118",
+      "source_id": 17,
+      "seller_url": "https://www.cruise118.com/cruise-deals/single-passengers",
+      "ship": "Getaway",
+      "departure_date": "2026-12-11",
+      "solo_evidence": "Solo Prices",
+      "evidence": "Solo Prices From: £204 £204 3 Night Bahamas Getaway Cruise Fort Lauderdale | Freeport | Nassau | Fort Lauderdale 11 Dec 2026 3 Nights Brilliance of the Seas Bahamas 11 Dec 2026 3 Nights Brilliance of the Seas Bahamas BLACK FRIDAY S | Sailing: Solo Prices From: £204 £204 3 Night Bahamas Getaway Cruise Fort Lauderdale | Freeport | Nassau | Fort Lauderdale 11 Dec 2026 3 Nights Brilliance of the Seas Bahamas 11 Dec 2026 3 Nights Brilliance of the Seas Bahamas BLACK FRIDAY SALE! Up to £755 OFF per stateroom, up to $250 FREE to spend on board, PLUS up to 50% off your onboard perks Biggest Sale Of The Year! Deluxe Drinks + Wi-Fi from £55pp per day! JUST LAUNCHED! 2028 Caribbean sailings on sale now! Solo Prices From: £204 £204 View cruise CRUISE ONLY BOOK ONLINE Holiday ID: 048820",
+      "prices_mentioned": [
+        "£204",
+        "£755",
+        "$250",
+        "£55"
+      ],
+      "durations_mentioned": [
+        "3 Night",
+        "3 Nights"
+      ],
+      "classification": "qualified_for_manual_review",
+      "review_status": "needs_manual_check",
+      "warning": "Check the seller page and solo price before publishing."
+    },
+    {
+      "source_name": "Cruise118",
+      "source_id": 17,
+      "seller_url": "https://www.cruise118.com/cruise-deals/single-passengers",
+      "ship": "Carnival Firenze",
+      "departure_date": "2026-12-14",
+      "solo_evidence": "Solo Prices",
+      "evidence": "Solo Prices From: Was £274 Now: £265 £265 4-Day Baja Mexico Long Beach | Santa Catalina Island | Ensenada | Long Beach 14 Dec 2026 4 Nights Carnival Firenze Central America 14 Dec 2026 4 Nights Carnival Firenze Central America Live | Sailing: Solo Prices From: Was £274 Now: £265 £265 4-Day Baja Mexico Long Beach | Santa Catalina Island | Ensenada | Long Beach 14 Dec 2026 4 Nights Carnival Firenze Central America 14 Dec 2026 4 Nights Carnival Firenze Central America Live availability and prices when you book online with Cruise118 Solo Prices From: Was £274 Now: £265 £265 View cruise CRUISE ONLY BOOK ONLINE Holiday ID: 017810",
+      "prices_mentioned": [
+        "£274",
+        "£265"
+      ],
+      "durations_mentioned": [
+        "4 Nights"
+      ],
+      "classification": "qualified_for_manual_review",
+      "review_status": "needs_manual_check",
+      "warning": "Check the seller page and solo price before publishing."
+    },
+    {
+      "source_name": "Cruise118",
+      "source_id": 17,
+      "seller_url": "https://www.cruise118.com/cruise-deals/single-passengers",
+      "ship": "MSC Sinfonia",
+      "departure_date": "2027-01-07",
+      "solo_evidence": "Solo Prices",
+      "evidence": "Solo Prices From: Was £220 Now: £209 £209 Mediterranean 2 Nights From Civitavecchia Civitavecchia | Valencia 07 Jan 2027 2 Nights MSC Sinfonia Mediterranean 07 Jan 2027 2 Nights MSC Sinfonia Mediterranean Save 10% when you book onl | Sailing: Solo Prices From: Was £220 Now: £209 £209 Mediterranean 2 Nights From Civitavecchia Civitavecchia | Valencia 07 Jan 2027 2 Nights MSC Sinfonia Mediterranean 07 Jan 2027 2 Nights MSC Sinfonia Mediterranean Save 10% when you book online - limited time offer Solo Prices From: Was £220 Now: £209 £209 View cruise CRUISE ONLY BOOK ONLINE Holiday ID: 115614",
+      "prices_mentioned": [
+        "£220",
+        "£209"
+      ],
+      "durations_mentioned": [
+        "2 Nights"
+      ],
+      "classification": "qualified_for_manual_review",
+      "review_status": "needs_manual_check",
+      "warning": "Check the seller page and solo price before publishing."
+    },
+    {
+      "source_name": "Cruise118",
+      "source_id": 17,
+      "seller_url": "https://www.cruise118.com/cruise-deals/single-passengers",
+      "ship": "Carnival Elation",
+      "departure_date": "2027-01-18",
+      "solo_evidence": "Solo Prices",
+      "evidence": "Solo Prices From: Was £264 Now: £256 £256 5-Day Bahamas Jacksonville | Celebration Key | Half Moon Cay | Jacksonville 18 Jan 2027 5 Nights Carnival Elation Bahamas 18 Jan 2027 5 Nights Carnival Elation Bahamas Live availability and | Sailing: Solo Prices From: Was £264 Now: £256 £256 5-Day Bahamas Jacksonville | Celebration Key | Half Moon Cay | Jacksonville 18 Jan 2027 5 Nights Carnival Elation Bahamas 18 Jan 2027 5 Nights Carnival Elation Bahamas Live availability and prices when you book online with Cruise118 Solo Prices From: Was £264 Now: £256 £256 View cruise CRUISE ONLY BOOK ONLINE Holiday ID: 013975",
+      "prices_mentioned": [
+        "£264",
+        "£256"
+      ],
+      "durations_mentioned": [
+        "5 Nights"
+      ],
+      "classification": "qualified_for_manual_review",
+      "review_status": "needs_manual_check",
+      "warning": "Check the seller page and solo price before publishing."
+    },
+    {
+      "source_name": "Cruise118",
+      "source_id": 17,
+      "seller_url": "https://www.cruise118.com/cruise-deals/single-passengers",
+      "ship": "Carnival Elation",
+      "departure_date": "2027-01-23",
+      "solo_evidence": "Solo Prices",
+      "evidence": "Solo Prices From: Was £272 Now: £263 £263 5-Day Bahamas Jacksonville | Half Moon Cay | Celebration Key | Jacksonville 23 Jan 2027 5 Nights Carnival Elation Bahamas 23 Jan 2027 5 Nights Carnival Elation Bahamas Live availability and | Sailing: Solo Prices From: Was £272 Now: £263 £263 5-Day Bahamas Jacksonville | Half Moon Cay | Celebration Key | Jacksonville 23 Jan 2027 5 Nights Carnival Elation Bahamas 23 Jan 2027 5 Nights Carnival Elation Bahamas Live availability and prices when you book online with Cruise118 Solo Prices From: Was £272 Now: £263 £263 View cruise CRUISE ONLY BOOK ONLINE Holiday ID: 013942",
+      "prices_mentioned": [
+        "£272",
+        "£263"
+      ],
+      "durations_mentioned": [
+        "5 Nights"
+      ],
+      "classification": "qualified_for_manual_review",
+      "review_status": "needs_manual_check",
+      "warning": "Check the seller page and solo price before publishing."
+    },
+    {
+      "source_name": "Cruise118",
+      "source_id": 17,
+      "seller_url": "https://www.cruise118.com/cruise-deals/single-passengers",
+      "ship": "Carnival Conquest",
+      "departure_date": "2027-01-25",
+      "solo_evidence": "Solo Prices",
+      "evidence": "Solo Prices From: Was £239 Now: £231 £231 4-Day Bahamas Miami | Half Moon Cay | Celebration Key | Miami 25 Jan 2027 4 Nights Carnival Conquest Bahamas 25 Jan 2027 4 Nights Carnival Conquest Bahamas Live availability and prices when | Sailing: Solo Prices From: Was £239 Now: £231 £231 4-Day Bahamas Miami | Half Moon Cay | Celebration Key | Miami 25 Jan 2027 4 Nights Carnival Conquest Bahamas 25 Jan 2027 4 Nights Carnival Conquest Bahamas Live availability and prices when you book online with Cruise118 Solo Prices From: Was £239 Now: £231 £231 View cruise CRUISE ONLY BOOK ONLINE Holiday ID: 015863",
+      "prices_mentioned": [
+        "£239",
+        "£231"
+      ],
+      "durations_mentioned": [
+        "4 Nights"
+      ],
+      "classification": "qualified_for_manual_review",
+      "review_status": "needs_manual_check",
+      "warning": "Check the seller page and solo price before publishing."
+    },
+    {
+      "source_name": "Cruise118",
+      "source_id": 17,
+      "seller_url": "https://www.cruise118.com/cruise-deals/single-passengers",
+      "ship": "Carnival Sunrise",
+      "departure_date": "2027-01-27",
+      "solo_evidence": "Solo Prices",
+      "evidence": "Solo Prices From: Was £274 Now: £265 £265 5-Day Bahamas Miami | Nassau | Half Moon Cay | Celebration Key | Miami 27 Jan 2027 5 Nights Carnival Sunrise Bahamas 27 Jan 2027 5 Nights Carnival Sunrise Bahamas Live availability and pric | Sailing: Solo Prices From: Was £274 Now: £265 £265 5-Day Bahamas Miami | Nassau | Half Moon Cay | Celebration Key | Miami 27 Jan 2027 5 Nights Carnival Sunrise Bahamas 27 Jan 2027 5 Nights Carnival Sunrise Bahamas Live availability and prices when you book online with Cruise118 Solo Prices From: Was £274 Now: £265 £265 View cruise CRUISE ONLY BOOK ONLINE Holiday ID: 014671",
+      "prices_mentioned": [
+        "£274",
+        "£265"
+      ],
+      "durations_mentioned": [
+        "5 Nights"
+      ],
+      "classification": "qualified_for_manual_review",
+      "review_status": "needs_manual_check",
+      "warning": "Check the seller page and solo price before publishing."
+    },
+    {
+      "source_name": "Cruise118",
+      "source_id": 17,
+      "seller_url": "https://www.cruise118.com/cruise-deals/single-passengers",
+      "ship": "Carnival Sunrise",
+      "departure_date": "2027-02-06",
+      "solo_evidence": "Solo Prices",
+      "evidence": "Solo Prices From: Was £262 Now: £254 £254 5-Day Bahamas Miami | Nassau | Half Moon Cay | Celebration Key | Miami 06 Feb 2027 5 Nights Carnival Sunrise Bahamas 06 Feb 2027 5 Nights Carnival Sunrise Bahamas Live availability and pric | Sailing: Solo Prices From: Was £262 Now: £254 £254 5-Day Bahamas Miami | Nassau | Half Moon Cay | Celebration Key | Miami 06 Feb 2027 5 Nights Carnival Sunrise Bahamas 06 Feb 2027 5 Nights Carnival Sunrise Bahamas Live availability and prices when you book online with Cruise118 Solo Prices From: Was £262 Now: £254 £254 View cruise CRUISE ONLY BOOK ONLINE Holiday ID: 014627",
+      "prices_mentioned": [
+        "£262",
+        "£254"
+      ],
+      "durations_mentioned": [
+        "5 Nights"
+      ],
+      "classification": "qualified_for_manual_review",
+      "review_status": "needs_manual_check",
+      "warning": "Check the seller page and solo price before publishing."
+    },
+    {
+      "source_name": "Cruise118",
+      "source_id": 17,
+      "seller_url": "https://www.cruise118.com/cruise-deals/single-passengers",
+      "ship": "Carnival Conquest",
+      "departure_date": "2027-02-15",
+      "solo_evidence": "Solo Prices",
+      "evidence": "Solo Prices From: Was £262 Now: £254 £254 4-Day Bahamas Miami | Half Moon Cay | Celebration Key | Miami 15 Feb 2027 4 Nights Carnival Conquest Bahamas 15 Feb 2027 4 Nights Carnival Conquest Bahamas Live availability and prices when | Sailing: Solo Prices From: Was £262 Now: £254 £254 4-Day Bahamas Miami | Half Moon Cay | Celebration Key | Miami 15 Feb 2027 4 Nights Carnival Conquest Bahamas 15 Feb 2027 4 Nights Carnival Conquest Bahamas Live availability and prices when you book online with Cruise118 Solo Prices From: Was £262 Now: £254 £254 View cruise CRUISE ONLY BOOK ONLINE Holiday ID: 015841",
+      "prices_mentioned": [
+        "£262",
+        "£254"
+      ],
+      "durations_mentioned": [
+        "4 Nights"
+      ],
+      "classification": "qualified_for_manual_review",
+      "review_status": "needs_manual_check",
+      "warning": "Check the seller page and solo price before publishing."
+    },
+    {
+      "source_name": "Cruise118",
+      "source_id": 17,
+      "seller_url": "https://www.cruise118.com/cruise-deals/single-passengers",
+      "ship": "MSC Seaside",
+      "departure_date": "2027-04-05",
+      "solo_evidence": "Solo Prices",
+      "evidence": "Solo Prices From: Was £234 Now: £222 £222 Caribbean 4 Nights From Miami, Florida Miami | Nassau | Ocean Cay | Miami 05 Apr 2027 4 Nights MSC Seaside Bahamas 05 Apr 2027 4 Nights MSC Seaside Bahamas Past Passengers Save up to 15% on | Sailing: Solo Prices From: Was £234 Now: £222 £222 Caribbean 4 Nights From Miami, Florida Miami | Nassau | Ocean Cay | Miami 05 Apr 2027 4 Nights MSC Seaside Bahamas 05 Apr 2027 4 Nights MSC Seaside Bahamas Past Passengers Save up to 15% on selected sailings! Save 10% when you book online - limited time offer Interest free Monthly Payments from JUST £102pp Solo Prices From: Was £234 Now: £222 £222 View cruise CRUISE ONLY BOOK ONLINE Holiday ID: 026378",
+      "prices_mentioned": [
+        "£234",
+        "£222",
+        "£102"
+      ],
+      "durations_mentioned": [
+        "4 Nights"
+      ],
+      "classification": "qualified_for_manual_review",
+      "review_status": "needs_manual_check",
+      "warning": "Check the seller page and solo price before publishing."
+    },
+    {
+      "source_name": "Cruise118",
+      "source_id": 17,
+      "seller_url": "https://www.cruise118.com/cruise-deals/single-passengers",
+      "ship": "Carnival Conquest",
+      "departure_date": "2028-09-04",
+      "solo_evidence": "Solo Prices",
+      "evidence": "Solo Prices From: Was £238 Now: £230 £230 4-Day Eastern Caribbean Miami | Grand Turk Island | Miami 04 Sep 2028 4 Nights Carnival Conquest Caribbean 04 Sep 2028 4 Nights Carnival Conquest Caribbean Live availability and prices when | Sailing: Solo Prices From: Was £238 Now: £230 £230 4-Day Eastern Caribbean Miami | Grand Turk Island | Miami 04 Sep 2028 4 Nights Carnival Conquest Caribbean 04 Sep 2028 4 Nights Carnival Conquest Caribbean Live availability and prices when you book online with Cruise118 Solo Prices From: Was £238 Now: £230 £230 View cruise CRUISE ONLY BOOK ONLINE Holiday ID: 115558",
+      "prices_mentioned": [
+        "£238",
+        "£230"
+      ],
+      "durations_mentioned": [
+        "4 Nights"
+      ],
+      "classification": "qualified_for_manual_review",
+      "review_status": "needs_manual_check",
+      "warning": "Check the seller page and solo price before publishing."
+    }
+  ],
   "blocked_sources": [],
   "blocked_candidate_pages": [],
   "failed_sources": []
