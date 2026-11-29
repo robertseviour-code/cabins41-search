@@ -7510,6 +7510,43 @@
       "source_name": "Journey Latin America",
       "checker_version": 21,
       "checked_at": "2026-11-29T03:26:56.943452+00:00"
+    },
+    "37": {
+      "status": "checked",
+      "url": "https://www.kreuzfahrtberater.de/",
+      "lead_snippets": [],
+      "lead_count": 0,
+      "candidate_pages": [
+        {
+          "url": "https://www.kreuzfahrtberater.de/reedereien/costa-kreuzfahrten",
+          "label": "Costa Kreuzfahrten",
+          "keyword_count": 0,
+          "snippets": []
+        },
+        {
+          "url": "https://www.kreuzfahrtberater.de/kreuzfahrtberater-magazin-2026",
+          "error": "HTTP Error 400: Bad Request"
+        },
+        {
+          "url": "https://www.kreuzfahrtberater.de/kreuzfahrtberater-a-bis-z",
+          "label": "Kreuzfahrtberater A bis Z",
+          "keyword_count": 1,
+          "snippets": [
+            "nges Suchen! Gentlemen Host Ein Gentleman Host, auch Dance Host genannt, leistet speziell alleinreisenden Gästen Gesellschaft, damit Sie auch in den Genuss kommen, in Gesellschaft über die Tanzfläche zu schweben. Dance Hosts sind gut gekleidet, höflich & haben ausg"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        }
+      ],
+      "candidate_links_found": 75,
+      "candidate_links_deferred": 72,
+      "possible_offers": [],
+      "duplicates_excluded": [],
+      "blocked_candidate_pages": [],
+      "note": "Candidates require explicit solo offer wording, ship and departure date; prices still need manual verification.",
+      "source_name": "Kreuzfahrtberater",
+      "checker_version": 21,
+      "checked_at": "2026-11-29T03:27:21.624010+00:00"
     }
   },
   "description": "Qualified solo offer candidates; not verified offers"
