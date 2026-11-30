@@ -57,9 +57,9 @@
       "ship": "Royal Caribbean International",
       "departure_date": "2026-12-10",
       "solo_evidence": "Solo Prices",
-      "evidence": "Royal Caribbean International Solo Prices From: £191 £191 3 Night Ensenada Cruise San Diego | Ensenada | San Diego 10 Dec 2026 3 Nights Serenade of the Seas Central America 10 Dec 2026 3 Nights Serenade of the Seas Central America BLACK FRIDAY SALE! Up to £755 | Sailing: Royal Caribbean International Solo Prices From: £191 £191 3 Night Ensenada Cruise San Diego | Ensenada | San Diego 10 Dec 2026 3 Nights Serenade of the Seas Central America 10 Dec 2026 3 Nights Serenade of the Seas Central America BLACK FRIDAY SALE! Up to £755 OFF per stateroom, up to $250 FREE to spend on board, PLUS up to 50% off your onboard perks Biggest Sale Of The Year! Deluxe Drinks + Wi-Fi from £55pp per day! JUST LAUNCHED! 2028 Caribbean sailings on sale now! Solo Prices From: £191 £191 View cruise CRUISE ONLY BOOK ONLINE Holiday ID: 024799",
+      "evidence": "Royal Caribbean International Solo Prices From: £205 £205 3 Night Ensenada Cruise San Diego | Ensenada | San Diego 10 Dec 2026 3 Nights Serenade of the Seas Central America 10 Dec 2026 3 Nights Serenade of the Seas Central America BLACK FRIDAY SALE! Up to £755 | Sailing: Royal Caribbean International Solo Prices From: £205 £205 3 Night Ensenada Cruise San Diego | Ensenada | San Diego 10 Dec 2026 3 Nights Serenade of the Seas Central America 10 Dec 2026 3 Nights Serenade of the Seas Central America BLACK FRIDAY SALE! Up to £755 OFF per stateroom, up to $250 FREE to spend on board, PLUS up to 50% off your onboard perks Biggest Sale Of The Year! Deluxe Drinks + Wi-Fi from £55pp per day! JUST LAUNCHED! 2028 Caribbean sailings on sale now! Solo Prices From: £205 £205 View cruise CRUISE ONLY BOOK ONLINE Holiday ID: 024799",
       "prices_mentioned": [
-        "£191",
+        "£205",
         "£755",
         "$250",
         "£55"
@@ -305,28 +305,6 @@
       "source_name": "Cruise118",
       "source_id": 17,
       "seller_url": "https://www.cruise118.com/cruise-deals/single-passengers",
-      "ship": "Royal Caribbean International",
-      "departure_date": "2027-01-24",
-      "solo_evidence": "Solo Prices",
-      "evidence": "Royal Caribbean International Solo Prices From: £233 £233 4 Night Catalina & Ensenada Cruise San Diego | Santa Catalina Island | Ensenada | San Diego 24 Jan 2027 4 Nights Serenade of the Seas Central America 24 Jan 2027 4 Nights Serenade of the Seas Central Ame | Sailing: Royal Caribbean International Solo Prices From: £233 £233 4 Night Catalina & Ensenada Cruise San Diego | Santa Catalina Island | Ensenada | San Diego 24 Jan 2027 4 Nights Serenade of the Seas Central America 24 Jan 2027 4 Nights Serenade of the Seas Central America BLACK FRIDAY SALE! Up to £755 OFF per stateroom, up to $250 FREE to spend on board, PLUS up to 50% off your onboard perks Biggest Sale Of The Year! Deluxe Drinks + Wi-Fi from £55pp per day! JUST LAUNCHED! 2028 Caribbean sailings on sale now! Solo Prices From: £233 £233 View cruise CRUISE ONLY BOOK ONLINE Holiday ID: 024791",
-      "prices_mentioned": [
-        "£233",
-        "£755",
-        "$250",
-        "£55"
-      ],
-      "durations_mentioned": [
-        "4 Night",
-        "4 Nights"
-      ],
-      "classification": "qualified_for_manual_review",
-      "review_status": "needs_manual_check",
-      "warning": "Check the seller page and solo price before publishing."
-    },
-    {
-      "source_name": "Cruise118",
-      "source_id": 17,
-      "seller_url": "https://www.cruise118.com/cruise-deals/single-passengers",
       "ship": "Carnival Conquest",
       "departure_date": "2027-01-25",
       "solo_evidence": "Solo Prices",
@@ -392,6 +370,28 @@
       ],
       "durations_mentioned": [
         "5 Nights"
+      ],
+      "classification": "qualified_for_manual_review",
+      "review_status": "needs_manual_check",
+      "warning": "Check the seller page and solo price before publishing."
+    },
+    {
+      "source_name": "Cruise118",
+      "source_id": 17,
+      "seller_url": "https://www.cruise118.com/cruise-deals/single-passengers",
+      "ship": "Royal Caribbean International",
+      "departure_date": "2027-02-07",
+      "solo_evidence": "Solo Prices",
+      "evidence": "Royal Caribbean International Solo Prices From: £247 £247 4 Night Catalina & Ensenada Cruise San Diego | Santa Catalina Island | Ensenada | San Diego 07 Feb 2027 4 Nights Serenade of the Seas Central America 07 Feb 2027 4 Nights Serenade of the Seas Central Ame | Sailing: Royal Caribbean International Solo Prices From: £247 £247 4 Night Catalina & Ensenada Cruise San Diego | Santa Catalina Island | Ensenada | San Diego 07 Feb 2027 4 Nights Serenade of the Seas Central America 07 Feb 2027 4 Nights Serenade of the Seas Central America BLACK FRIDAY SALE! Up to £755 OFF per stateroom, up to $250 FREE to spend on board, PLUS up to 50% off your onboard perks Biggest Sale Of The Year! Deluxe Drinks + Wi-Fi from £55pp per day! JUST LAUNCHED! 2028 Caribbean sailings on sale now! Solo Prices From: £247 £247 View cruise CRUISE ONLY BOOK ONLINE Holiday ID: 024779",
+      "prices_mentioned": [
+        "£247",
+        "£755",
+        "$250",
+        "£55"
+      ],
+      "durations_mentioned": [
+        "4 Night",
+        "4 Nights"
       ],
       "classification": "qualified_for_manual_review",
       "review_status": "needs_manual_check",
