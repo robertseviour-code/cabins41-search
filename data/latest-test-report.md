@@ -1,10 +1,10 @@
 # Cabins41 — test report
-Run: 2026-11-30T07:26:51+00:00 to 2026-11-30T07:53:17.370136+00:00
-GitHub: https://github.com/robertseviour-code/cabins41-search/actions/runs/46373756023
+Run: 2026-11-30T11:56:57+00:00 to 2026-11-30T12:23:03.549266+00:00
+GitHub: https://github.com/robertseviour-code/cabins41-search/actions/runs/46413916977
 **Search exit code:** 0
 **Sources freshly attempted:** 63 of 63
 **Checked:** 63; **blocked:** 0; **other failures:** 0
-**Potential solo sailings (unverified):** 274; **verified fares:** 0 (not independently checked)
+**Potential solo sailings (unverified):** 275; **verified fares:** 0 (not independently checked)
 
 ## Blocked and failed sources
 None recorded.
@@ -16,7 +16,7 @@ None recorded.
 - MSC Seaside | 2027-04-05 | Cruise118 | https://www.cruise118.com/cruise-deals/single-passengers | solo evidence: Solo Prices
 - Carnival Conquest | 2028-09-04 | Cruise118 | https://www.cruise118.com/cruise-deals/single-passengers | solo evidence: Solo Prices
 - Carnival Conquest | 2027-01-25 | Cruise118 | https://www.cruise118.com/cruise-deals/single-passengers | solo evidence: Solo Prices
-- Royal Caribbean International | 2027-01-24 | Cruise118 | https://www.cruise118.com/cruise-deals/single-passengers | solo evidence: Solo Prices
+- Royal Caribbean International | 2027-02-07 | Cruise118 | https://www.cruise118.com/cruise-deals/single-passengers | solo evidence: Solo Prices
 - Carnival Sunrise | 2027-02-06 | Cruise118 | https://www.cruise118.com/cruise-deals/single-passengers | solo evidence: Solo Prices
 - Carnival Conquest | 2027-02-15 | Cruise118 | https://www.cruise118.com/cruise-deals/single-passengers | solo evidence: Solo Prices
 - Carnival Elation | 2027-01-18 | Cruise118 | https://www.cruise118.com/cruise-deals/single-passengers | solo evidence: Solo Prices
@@ -83,7 +83,7 @@ None recorded.
 - January Cruises | https://www.cruise118.com/cruise-deals/january | Solo wording found; ship/departure match needs manual checking.
 - February Cruises | https://www.cruise118.com/cruise-deals/february | Solo wording found; ship/departure match needs manual checking.
 - Cruise118: 66 discovered links deferred by request limit.
-- Black Friday Cruise Deals! | https://www.cruisebooking.com/cruise-deals/black-friday | Solo wording found; ship/departure match needs manual checking.
+- Is Regent Seven Seas Good for Solo Travelers? 2027 Solo... | https://www.cruisebooking.com/articles/regent-seven-seas-cruise-tips/regent-seven-seas-solo-travelers-guide | Solo wording found; ship/departure match needs manual checking.
 - CruiseBooking: 43 discovered links deferred by request limit.
 -  | https://www.cunard.com/en-us/cruise-deals/black-friday-sale | Solo wording found; ship/departure match needs manual checking.
 - Solo Supplement Deals | https://deluxecruises.co.uk/promotion/solo-supplement-deals/ | Solo wording found; ship/departure match needs manual checking.
@@ -149,12 +149,11 @@ None recorded.
 - Auch Alleinreisende: 7 Nächte Costa Mittelmeer-Kreuzfahrten von Savona ab 399€ (Balkonkabine) | https://travel-dealz.de/deal/costa-toscana-savona-mittelmeer-dezember/ | Solo wording found; ship/departure match needs manual checking.
 - Dealz | https://travel-dealz.de/deal/ | Solo wording found; ship/departure match needs manual checking.
 - HX Expeditions: 19 Nächte von Montevideo nach Lissabon ab 4.931€ p.P. (April 2028) | https://travel-dealz.de/deal/hx-expeditions-montevideo-lissabon/ | Solo wording found; ship/departure match needs manual checking.
-- Ultra-Luxus: 11 Nächte Antarktis-Expeditionskreuzfahrt mit der Scenic Eclipse II ab 15.145€ p.P. (inkl. Vorübernachtung und Inlandsflug) | https://travel-dealz.de/deal/scenic-eclipse-ii-antarktis-februar/ | Solo wording found; ship/departure match needs manual checking.
 - NCL: FREE at SEA Paket mit 50% Rabatt sichern (z.B. 7 Nächte Karibik ab 723€ p.P. in der Balkonkabine) | https://travel-dealz.de/deal/ncl-freeatsea-oktober2026/ | Solo wording found; ship/departure match needs manual checking.
+- Ultra-Luxus: 11 Nächte Antarktis-Expeditionskreuzfahrt mit der Scenic Eclipse II ab 15.145€ p.P. (inkl. Vorübernachtung und Inlandsflug) | https://travel-dealz.de/deal/scenic-eclipse-ii-antarktis-februar/ | Solo wording found; ship/departure match needs manual checking.
 - HX Expeditions: 12 Nächte Expeditionskreuzfahrt Reykjavik → Grönland ab 6.781€ p.P. (All-inclusive) | https://travel-dealz.de/deal/hx-expeditions-expedition-island/ | Solo wording found; ship/departure match needs manual checking.
 - Explora I: 9 Nächte Luxuskreuzfahrt ab Barcelona über Mallorca, Marokko & Lissabon im April | https://travel-dealz.de/deal/explora-i-barcelona-mittelmeer/ | Solo wording found; ship/departure match needs manual checking.
 - MSC Seascape: 7 Nächte Karibik-Kreuzfahrten von Galveston ab 340€ p.P. | https://travel-dealz.de/deal/msc-seacape-galveston-karibik/ | Solo wording found; ship/departure match needs manual checking.
-- Black Week 2026: Übersicht der Pauschalreise- und Kreuzfahrtangebote | https://travel-dealz.de/deal/black-week-2026-pauschalreisen-und-kreuzfahrten/ | Solo wording found; ship/departure match needs manual checking.
 - Travel Dealz: 23 discovered links deferred by request limit.
 - Hosted Singles Cruises | https://www.VacationsToGo.com/login.cfm?retp=%2Fsingles%5Fcruises%2Ecfm | Solo wording found; ship/departure match needs manual checking.
 - Singles Cruises | https://www.VacationsToGo.com/cruises_for_singles.cfm | Solo wording found; ship/departure match needs manual checking.
@@ -187,12 +186,12 @@ No offers have been approved for publication by this report.
 
 ## Comparison and reliability
 Operational baseline passed: YES
-Consecutive baseline passes: 89/3
+Consecutive baseline passes: 90/3
 Three-run reliability test complete: YES
 Changes from previous run:
 - attempted: 63 (previous 63, change +0)
 - checked: 63 (previous 63, change +0)
 - blocked: 0 (previous 0, change +0)
 - failed: 0 (previous 0, change +0)
-- potential: 274 (previous 345, change -71)
+- potential: 275 (previous 274, change +1)
 Baseline uses 63 main sources; Problem Sources are excluded. It allows at most one blocked source and one other source failure. This does not verify offer accuracy.
