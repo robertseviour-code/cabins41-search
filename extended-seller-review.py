@@ -64,12 +64,9 @@ def check(url, source):
             header = doc.xpath('//*[contains(concat(" ",normalize-space(@class)," ")," banner-caption ")]')
             summary = clean(header[0]) if header else ''
             match = re.search(r'\b(\d{1,2} [A-Za-z]{3} 20\d{2})\b', summary)
-            # The displayed ship sits between the itinerary and region in the banner.
-            ship = ''
-            for node in (header[0].xpath('.//*') if header else []):
-                direct = ' '.join(' '.join(node.xpath('./text()')).split()).strip()
-                if direct.endswith('|') and len(direct) < 70:
-                    ship = direct.rstrip('| ').strip()
+            ship = doc.xpath('string(//meta[@property="metaTag_ship_name"]/@content)').strip()
+            if ship.casefold() not in summary.casefold():
+                ship = ''
             report['banner'] = summary[:450]
             if not match or not ship or 'solo' not in summary.casefold():
                 report['outcome'] = 'ship, departure or solo wording unresolved'
