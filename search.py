@@ -510,7 +510,8 @@ def check(source, existing, dedupe_ready):
         snippets, count = snippets_from(text)
         candidates = discover_candidates(home, links)
         travel_dealz = urllib.parse.urlsplit(home).hostname in {'travel-dealz.de', 'www.travel-dealz.de'}
-        limit = 20 if travel_dealz else 3
+        panache = urllib.parse.urlsplit(home).hostname in {'panachecruises.com', 'www.panachecruises.com'}
+        limit = 20 if travel_dealz else 12 if panache else 3
         pages, offers, duplicates, blocked_pages = [], [], [], []
         found, repeated = extract_page_leads(raw, home, source, existing, dedupe_ready)
         offers.extend(found)
