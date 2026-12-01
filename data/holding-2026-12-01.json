@@ -1083,7 +1083,7 @@
           "keyword_count": 3,
           "snippets": [
             "027 Die 80er live Cruise 2027 All Inclusive Kreuzfahrten Flusskreuzfahrt Kreuzfahrten für Alleinreisende Kreuzfahrten mit Flug e-hoi Kombipakete Weihnachten + Silvester-Kreuzfahrten Mini- + Schnupper Kreuzfahrt Familien-Kreuzfahrten Segel-Kreuzfahrten Kreuzfahrten",
-            "1 2.000 € - 2.999 € 385 1.000 € - 1.999 € 262 500 € - 999 € 98 weniger als 500 € 8 Themen Alleinreisende 77 Bordsprache Deutsch 96 e-hoi Kombipaket 14 Expeditionskreuzfahrten 12 Familien 215 LNG-Antrieb 92 Luxuskreuzfahrten 341 Neues Schiff 11 Schnupperkreuzfahrte"
+            "2.000 € - 2.999 € 387 1.000 € - 1.999 € 262 500 € - 999 € 98 weniger als 500 € 10 Themen Alleinreisende 77 Bordsprache Deutsch 96 e-hoi Kombipaket 14 Expeditionskreuzfahrten 12 Familien 215 LNG-Antrieb 92 Luxuskreuzfahrten 339 Neues Schiff 12 Schnupperkreuzfahrte"
           ],
           "review_required": true,
           "review_reason": "Solo wording found; ship/departure match needs manual checking."
@@ -1094,7 +1094,7 @@
           "keyword_count": 3,
           "snippets": [
             "027 Die 80er live Cruise 2027 All Inclusive Kreuzfahrten Flusskreuzfahrt Kreuzfahrten für Alleinreisende Kreuzfahrten mit Flug e-hoi Kombipakete Weihnachten + Silvester-Kreuzfahrten Mini- + Schnupper Kreuzfahrt Familien-Kreuzfahrten Segel-Kreuzfahrten Kreuzfahrten",
-            "93 2.000 € - 2.999 € 122 1.000 € - 1.999 € 87 500 € - 999 € 17 weniger als 500 € 8 Themen Alleinreisende 54 Bordsprache Deutsch 68 e-hoi Kombipaket 19 Expeditionskreuzfahrten 7 Familien 90 Golfkreuzfahrten 1 LNG-Antrieb 28 Luxuskreuzfahrten 245 Neues Schiff 31 Sch"
+            "96 2.000 € - 2.999 € 122 1.000 € - 1.999 € 84 500 € - 999 € 16 weniger als 500 € 8 Themen Alleinreisende 54 Bordsprache Deutsch 72 e-hoi Kombipaket 19 Expeditionskreuzfahrten 7 Familien 94 Golfkreuzfahrten 1 LNG-Antrieb 28 Luxuskreuzfahrten 237 Neues Schiff 31 Sch"
           ],
           "review_required": true,
           "review_reason": "Solo wording found; ship/departure match needs manual checking."
@@ -1108,7 +1108,7 @@
       "note": "Candidates require explicit solo offer wording, ship and departure date; prices still need manual verification.",
       "source_name": "e-hoi",
       "checker_version": 21,
-      "checked_at": "2026-12-01T10:05:05.016207+00:00"
+      "checked_at": "2026-12-01T19:45:40.010131+00:00"
     },
     "25": {
       "status": "checked",
