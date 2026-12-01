@@ -1,18 +1,16 @@
 # Cabins41 — test report
-Run: 2026-12-01T09:56:42+00:00 to 2026-12-01T10:25:48.172075+00:00
-GitHub: https://github.com/robertseviour-code/cabins41-search/actions/runs/46621561258
+Run: 2026-12-01T19:37:24+00:00 to 2026-12-01T20:05:39.263683+00:00
+GitHub: https://github.com/robertseviour-code/cabins41-search/actions/runs/46728370135
 **Search exit code:** 0
 **Sources freshly attempted:** 63 of 63
 **Checked:** 63; **blocked:** 0; **other failures:** 0
-**Potential solo sailings (unverified):** 278; **verified fares:** 0 (not independently checked)
+**Potential solo sailings (unverified):** 276; **verified fares:** 0 (not independently checked)
 
 ## Blocked and failed sources
 None recorded.
 
 ## Potential offers requiring manual checking
-- AIDAblu | 2026-12-20 | Atlantis Reisen and Seereisen | https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende | solo evidence: Zuschlag nur 9%
 - MSC Sinfonia | 2027-01-07 | Cruise118 | https://www.cruise118.com/cruise-deals/single-passengers | solo evidence: Solo Prices
-- MSC Seaside | 2027-04-05 | Cruise118 | https://www.cruise118.com/cruise-deals/single-passengers | solo evidence: Solo Prices
 - Carnival Conquest | 2028-09-04 | Cruise118 | https://www.cruise118.com/cruise-deals/single-passengers | solo evidence: Solo Prices
 - Carnival Conquest | 2027-01-25 | Cruise118 | https://www.cruise118.com/cruise-deals/single-passengers | solo evidence: Solo Prices
 - Carnival Sunrise | 2027-02-06 | Cruise118 | https://www.cruise118.com/cruise-deals/single-passengers | solo evidence: Solo Prices
@@ -60,6 +58,8 @@ None recorded.
 - Borealis | 2027-05-14 | Get That Cruise | https://www.getthatcruise.co.uk/fred-olsen/s2706 | solo evidence: Solo fare
 - Ambience | 2027-05-15 | Get That Cruise | https://www.getthatcruise.co.uk/ambassador/a12711 | solo evidence: Solo fare
 - Ambience | 2027-05-17 | Get That Cruise | https://www.getthatcruise.co.uk/ambassador/a12712 | solo evidence: Solo fare
+- Bolette | 2027-05-18 | Get That Cruise | https://www.getthatcruise.co.uk/fred-olsen/t2714 | solo evidence: Solo fare
+- Balmoral | 2027-05-18 | Get That Cruise | https://www.getthatcruise.co.uk/fred-olsen/l2713 | solo evidence: Solo fare
 
 ## Solo articles requiring ship/date review
 - Solo Travelers | https://www.amawaterways.com/offers/solo-travelers | Solo wording found; ship/departure match needs manual checking.
@@ -68,8 +68,8 @@ None recorded.
 - Refer A Friend | https://www.ambassadorcruiseline.com/deals/refer-a-friend/ | Solo wording found; ship/departure match needs manual checking.
 - Ambassador Cruise Line: 5 discovered links deferred by request limit.
 - Aquotic: 86 discovered links deferred by request limit.
--  | https://www.seereisen.de/reederei/costa | Solo wording found; ship/departure match needs manual checking.
-- Atlantis Reisen and Seereisen: 80 discovered links deferred by request limit.
+- AIDA Cruises | https://www.seereisen.de/reederei/aida | Solo wording found; ship/departure match needs manual checking.
+- Atlantis Reisen and Seereisen: 81 discovered links deferred by request limit.
 - View All Deals | https://www.azamara.com/deals | Solo wording found; ship/departure match needs manual checking.
 - Virgin Atlantic | https://barrheadtravel.co.uk/flightdeals/virgin-atlantic | Solo wording found; ship/departure match needs manual checking.
 - United Airlines | https://barrheadtravel.co.uk/flightdeals/united-airlines | Solo wording found; ship/departure match needs manual checking.
@@ -119,7 +119,7 @@ None recorded.
                                      
 
                                      
-                                   | https://www.iglucruise.com:443/freedom-of-the-seas/30th-may-2027_c454816 | Solo wording found; ship/departure match needs manual checking.
+                                   | https://www.iglucruise.com:443/iona/26th-november-2027_c427886 | Solo wording found; ship/departure match needs manual checking.
 - Iglu Cruise: 2 discovered links deferred by request limit.
 - Kreuzfahrtberater: 72 discovered links deferred by request limit.
 - Morr and Meer: 1 discovered links deferred by request limit.
@@ -139,9 +139,16 @@ None recorded.
 - Caribbean Cruise Deals | https://www.princess.com/cruise-deals-promotions/caribbean-sailing | Solo wording found; ship/departure match needs manual checking.
 - Princess Cruises: 9 discovered links deferred by request limit.
 - Solo Cruises | https://www.rolcruise.co.uk:443/types-of-cruise/solo-travellers | Solo wording found; ship/departure match needs manual checking.
-- See all featured cruises | https://www.rolcruise.co.uk/our-top-cruise-deals | Solo wording found; ship/departure match needs manual checking.
-- cruise deals | https://www.rolcruise.co.uk/cruise-deals | Solo wording found; ship/departure match needs manual checking.
-- ROL Cruise: 14 discovered links deferred by request limit.
+- save up to 25% 
+                               
+
+          
+
+         
+             Exclusive 2027 Svalbard Discovery Price Drop  All-Inclusive Drinks, Complimentary Wi-Fi & Gratuities INCLUDED | Plus hotel stay in Bergen 
+             Brow | https://www.rolcruise.co.uk:443/cruise-deals/hurtigruten-exclusive-2027-svalbard-discovery-price-drop | Solo wording found; ship/departure match needs manual checking.
+- View Last Minute Cruise Deals | https://www.rolcruise.co.uk/types-of-cruise/last-minute-cruise-deals | Solo wording found; ship/departure match needs manual checking.
+- ROL Cruise: 10 discovered links deferred by request limit.
 - Royal Caribbean: 1 discovered links deferred by request limit.
 - Singles ocean cruises | https://travel.saga.co.uk/cruises/ocean/the-saga-cruise-experience/solo-travellers | Solo wording found; ship/departure match needs manual checking.
 - Solo Travelers | https://www.seabourn.com/en/us/find-a-cruise?dealId=SBNSOLO_101724&csvFileName=SBNSOLO_101724 | Solo wording found; ship/departure match needs manual checking.
@@ -156,16 +163,16 @@ None recorded.
 - Dealz | https://travel-dealz.de/deal/ | Solo wording found; ship/departure match needs manual checking.
 - Luxuskreuzfahrten | https://travel-dealz.de/thema/luxuskreuzfahrten/ | Solo wording found; ship/departure match needs manual checking.
 - Flusskreuzfahrten | https://travel-dealz.de/thema/flusskreuzfahrten/ | Solo wording found; ship/departure match needs manual checking.
+- Ultra-Luxus: 11 Nächte Antarktis-Expeditionskreuzfahrt mit der Scenic Eclipse II ab 15.145€ p.P. (inkl. Vorübernachtung und Inlandsflug) | https://travel-dealz.de/deal/scenic-eclipse-ii-antarktis-februar/ | Solo wording found; ship/departure match needs manual checking.
 - HX Expeditions: 12 Nächte Expeditionskreuzfahrt Reykjavik → Grönland ab 6.781€ p.P. (All-inclusive) | https://travel-dealz.de/deal/hx-expeditions-expedition-island/ | Solo wording found; ship/departure match needs manual checking.
 - MSC Seascape: 7 Nächte Karibik-Kreuzfahrten von Galveston ab 340€ p.P. | https://travel-dealz.de/deal/msc-seacape-galveston-karibik/ | Solo wording found; ship/departure match needs manual checking.
 - Last Minute: 8 Nächte MSC Kreuzfahrt von Rom nach Madeira ab 495€ p.P. in der Balkonkabine | https://travel-dealz.de/deal/msc-fantasia-rom-madeira-kanaren-dezember-2026/ | Solo wording found; ship/departure match needs manual checking.
 - DFDS: Zahlreiche Fährverbindungen mit 50% Rabatt buchen, z.B. Amsterdam-Newcastle ab 61€ p.P. (zzgl. Verpflegung) | https://travel-dealz.de/deal/dfds-black-friday-sale/ | Solo wording found; ship/departure match needs manual checking.
 - MS Sans Souci: 7 Nächte Weihnachts-Flusskreuzfahrt von Hamburg nach Potsdam ab 749€ p.P. (inkl. Getränkepaket) | https://travel-dealz.de/deal/ms-sans-souci-weihnachtsglanz-hamburg-potsdam/ | Solo wording found; ship/departure match needs manual checking.
 - MSC World Europa: 14 Nächte Karibik Kreuzfahrten mit Flügen & Transfers ab 1.699€ p.P. | https://travel-dealz.de/deal/mscworld-europa-kreuzfahrt-von-martinique-2026/ | Solo wording found; ship/departure match needs manual checking.
+- MSC Black Friday Sale: Bis zu 30% Rabatt auf viele Kreuzfahrten sichern (Reisezeitraum bis Ende März 2028) | https://travel-dealz.de/deal/msc-black-friday-2026/ | Solo wording found; ship/departure match needs manual checking.
 - Mein Schiff 4: Eine Woche Mittelmeer von Mallorca in der Balkonkabine ab 629€ p.P. | https://travel-dealz.de/deal/meinschiff4-ab-palma-blackweek/ | Solo wording found; ship/departure match needs manual checking.
 - AIDAprima: 24 Nächte Kanaren-Kreuzfahrt von Kiel ab 1.999€ p.P. | https://travel-dealz.de/deal/aidaprima-winterpause-kanaren-kiel-2027/ | Solo wording found; ship/departure match needs manual checking.
-- MS Sans Souci: 4 Nächte Advents-Flusskreuzfahrten von Hamburg ab 249€ p.P. (inkl. Getränkepaket) | https://travel-dealz.de/deal/ms-sans-souci-adventszauber-hamburg/ | Solo wording found; ship/departure match needs manual checking.
-- Hanseatic Inspiration: 11 Nächte Luxuskreuzfahrt von Brasilien nach Portugal ab 2.214€ p.P. | https://travel-dealz.de/deal/hanseatic-transatlantik-brasilien-porto/ | Solo wording found; ship/departure match needs manual checking.
 - Travel Dealz: 23 discovered links deferred by request limit.
 - Hosted Singles Cruises | https://www.VacationsToGo.com/login.cfm?retp=%2Fsingles%5Fcruises%2Ecfm | Solo wording found; ship/departure match needs manual checking.
 - Hosted Singles Cruises | https://www.vacationstogo.com/singles_newsletter.cfm | Solo wording found; ship/departure match needs manual checking.
@@ -177,6 +184,8 @@ None recorded.
 - Celebrity Apex Transatlantic Cruise: A Solo Traveler’s Trip Report | https://carryontravelsolo.com/celebrity-apex-transatlantic-cruise-a-solo-travelers-trip-report/ | Solo wording found; ship/departure match needs manual checking.
 - Is Cruising Safe for Solo Travelers? | https://carryontravelsolo.com/is-cruising-safe-for-solo-travelers/ | Solo wording found; ship/departure match needs manual checking.
 - MSC Seashore Yacht Club: A 3-Night Solo Birthday Cruise | https://carryontravelsolo.com/msc-seashore-yacht-club-review-a-3-night-solo-birthday-cruise/ | Solo wording found; ship/departure match needs manual checking.
+- CheckMyDeal: 1 discovered links deferred by request limit.
+- Seven Safety Tips for Solo Cruising | https://www.cruisingforone.com/post/seven-safety-tips-for-solo-cruising | Solo wording found; ship/departure match needs manual checking.
 - Start Here — New to Solo Cruising? | https://solocruising.co.uk/start-here/ | Solo wording found; ship/departure match needs manual checking.
 - Supplement & Money · 07 Jun 2026 
          Cheap Solo Cruises  UK : How to Find Genuine Value (2026 Guide) 
@@ -186,9 +195,8 @@ None recorded.
 - New Solo Cruise Book | https://thesolocruise.com/new-solo-cruise-book | Solo wording found; ship/departure match needs manual checking.
 - Solo Adventures | https://thesolocruise.com/solo-adventures | Solo wording found; ship/departure match needs manual checking.
 - Read More  Best Solo Travel Tips for Women | https://trulysherry.com/best-solo-travel-tips-for-women/ | Solo wording found; ship/departure match needs manual checking.
-- 44 Important Lessons I’ve Learned Traveling Solo | https://trulysherry.com/lessons-learned-from-traveling-solo/ | Solo wording found; ship/departure match needs manual checking.
 - Solo Travel | https://trulysherry.com/category/solo-travel/ | Solo wording found; ship/departure match needs manual checking.
-- Truly Sherry: 1 discovered links deferred by request limit.
+- My Best 14 Tips for Cruising Solo | https://trulysherry.com/solo-cruise-tips/ | Solo wording found; ship/departure match needs manual checking.
 
 ## Assessment
 All expected main sources were accounted for within the operational baseline. Offer quality still requires manual verification.
@@ -196,12 +204,12 @@ No offers have been approved for publication by this report.
 
 ## Comparison and reliability
 Operational baseline passed: YES
-Consecutive baseline passes: 91/3
+Consecutive baseline passes: 92/3
 Three-run reliability test complete: YES
 Changes from previous run:
 - attempted: 63 (previous 63, change +0)
 - checked: 63 (previous 63, change +0)
 - blocked: 0 (previous 0, change +0)
 - failed: 0 (previous 0, change +0)
-- potential: 278 (previous 275, change +3)
+- potential: 276 (previous 278, change -2)
 Baseline uses 63 main sources; Problem Sources are excluded. It allows at most one blocked source and one other source failure. This does not verify offer accuracy.
