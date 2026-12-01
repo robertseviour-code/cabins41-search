@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/extended-seller-review.yml']
+    paths: ['.github/workflows/extended-seller-review.yml', 'extended-seller-review.py']
 permissions:
   contents: read
 jobs:
