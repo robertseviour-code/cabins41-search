@@ -1,0 +1,63 @@
+name: Panache solo cruise check
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/panache-solo.yml']
+permissions:
+  contents: read
+jobs:
+  panache:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Read Panache itinerary pages
+        run: |
+          python - <<'PY' | tee panache-report.md
+          from playwright.sync_api import sync_playwright, TimeoutError
+          from urllib.parse import urlsplit
+          import re
+          print('# Panache solo cruise check')
+          with sync_playwright() as playwright:
+              browser = playwright.chromium.launch()
+              page = browser.new_page()
+              index = 'https://www.panachecruises.com/en-gb/latest-deals/solo-cruises'
+              response = page.goto(index, wait_until='domcontentloaded', timeout=25000)
+              print(f'Solo page HTTP status: {response.status}')
+              links = page.locator('#cruise-results a[href*="/cruise-itineraries/"], .cruise-results a[href*="/cruise-itineraries/"], a[href*="/cruise-itineraries/"]')
+              try:
+                  links.first.wait_for(state='visible', timeout=20000)
+              except TimeoutError:
+                  print('No visible itinerary links after waiting 20 seconds.')
+                  raise
+              records = links.evaluate_all("(links) => links.filter(a => a.getClientRects().length).map(a => [a.href, a.innerText])")
+              offers = {url: label for url, label in records if urlsplit(url).hostname in {'panachecruises.com', 'www.panachecruises.com'}}
+              print(f'Individual links: {len(offers)}')
+              for url, label in offers.items():
+                  print(f'\n## {" ".join(label.split())}\n{url}')
+                  try:
+                      response = page.goto(url, wait_until='domcontentloaded', timeout=20000)
+                      print(f'HTTP status: {response.status}')
+                      if not response.ok:
+                          continue
+                      page.locator('h1').first.wait_for(state='visible', timeout=8000)
+                      print('Itinerary:', page.locator('h1').first.inner_text())
+                      lines = [' '.join(line.split()) for line in page.locator('body').inner_text().splitlines()]
+                      evidence = list(dict.fromkeys(line for line in lines if re.search(r'£|single supplement|solo pricing|solo only|single occupancy|\b\d{1,2} [A-Za-z]+ 20\d{2}\b', line, re.I)))
+                      for line in evidence[:24]:
+                          print('-', line)
+                  except TimeoutError:
+                      print('Itinerary page timed out.')
+              print('\nPrices are seller wording. Solo totals and supplements require separate verification.')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: panache-solo-report
+          path: panache-report.md
