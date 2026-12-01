@@ -1,13 +1,13 @@
 {
   "date": "2026-12-01",
-  "sources_attempted": 3,
-  "sources_checked": 3,
+  "sources_attempted": 4,
+  "sources_checked": 4,
   "sources_blocked": 0,
   "sources_failed": 0,
-  "qualified_candidates": 0,
-  "candidate_sailings": 0,
+  "qualified_candidates": 1,
+  "candidate_sailings": 1,
   "duplicate_check_required": false,
-  "duplicate_sailings_excluded": 0,
+  "duplicate_sailings_excluded": 14,
   "existing_listings_status": {
     "status": "loaded",
     "url": "https://cabins41.com/",
@@ -16,7 +16,24 @@
   },
   "verified_offers": 0,
   "publication_status": "REVIEW ONLY - DO NOT AUTO-PUBLISH",
-  "offers": [],
+  "offers": [
+    {
+      "source_name": "Atlantis Reisen and Seereisen",
+      "source_id": 6,
+      "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende",
+      "ship": "AIDAblu",
+      "departure_date": "2026-12-20",
+      "solo_evidence": "Zuschlag nur 9%",
+      "evidence": "Kanaren & Madeira Deutschsprachig Inklusive Servicegebühr mit Flug buchbar ab 1.189 € Zuschlag nur 9% 7 Nächte an Bord der AIDAblu 20. Dez. 2026 – 27. Dez. 2026 Kanaren Routenverlauf ansehen Gran Canaria → Gran Canaria Innenkabine ab 639 € Meerblickkabine ab 719 € Balkonkabine ab 989 € Suite ab 2.420 € Zum Angebot | Sailing: Kanaren & Madeira Deutschsprachig Inklusive Servicegebühr mit Flug buchbar ab 1.189 € Zuschlag nur 9% 7 Nächte an Bord der AIDAblu 20. Dez. 2026 – 27. Dez. 2026 Kanaren Routenverlauf ansehen Gran Canaria → Gran Canaria Innenkabine ab 639 € Meerblickkabine ab 719 € Balkonkabine ab 989 € Suite ab 2.420 € Zum Angebot",
+      "prices_mentioned": [],
+      "durations_mentioned": [
+        "7 Nächte"
+      ],
+      "classification": "qualified_for_manual_review",
+      "review_status": "needs_manual_check",
+      "warning": "Check the seller page and solo price before publishing."
+    }
+  ],
   "blocked_sources": [],
   "blocked_candidate_pages": [],
   "failed_sources": []
