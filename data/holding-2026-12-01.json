@@ -161,45 +161,29 @@
           ]
         },
         {
-          "url": "https://www.seereisen.de/reederei/costa",
-          "label": "",
-          "keyword_count": 4,
+          "url": "https://www.seereisen.de/kreuzfahrt-angebote-seereisen-special",
+          "label": "Seereisen Deals Ihre Traumreise beginnt hier – mit exklusiven Rabatten, Sonderpreisen und tollen Extras wie Bordguthaben, Gratis Upgrades und noch mehr. Jetzt entdecken",
+          "keyword_count": 0,
+          "snippets": []
+        },
+        {
+          "url": "https://www.seereisen.de/reederei/aida",
+          "label": "AIDA Cruises",
+          "keyword_count": 5,
           "snippets": [
-            "ine entspannte Urlaubsatmosphäre, die Gäste jeden Alters anspricht. Ob Paar, Familie oder Alleinreisende – Costa Kreuzfahrten bietet für jeden Geschmack die passende Reise. Aktuelle Aktionen Unsere Costa Top Angebote Costa Toscana Mittelmeerzauber: Entdeckungskreu",
-            "derem auch im Peppa-Wutz-Außenbereich. Costa Kreuzfahrten hat auch besondere Angebote für Alleinreisende mit Kind. Aus Sicherheitsgründen und bedingt durch die eingeschränkte medizinische Versorgung an Bord der Schiffe ist die Beförderung von werdenden Müttern, di",
-            "ür wen eignen sich Costa Kreuzfahrten? Costa Kreuzfahrten sind ideal für Paare, Familien, Alleinreisende und Gruppen, die einen abwechslungsreichen Urlaub mit viel Unterhaltung, gutem Service und vielfältigen Freizeitmöglichkeiten genießen möchten. Sind Costa Kreu",
+            "Kreuzfahrten zu besonders attraktiven Preisen. Alle Angebote AIDA Angebote für Singles & Alleinreisende Entdecken Sie jetzt spezielle Angebote für Alleinreisende mit gesenktem Zuschlag und Verfügbarkeiten zu besonderen Terminen. Alle Angebote Auf nach Nordeuropa",
+            "ote AIDA Angebote für Singles & Alleinreisende Entdecken Sie jetzt spezielle Angebote für Alleinreisende mit gesenktem Zuschlag und Verfügbarkeiten zu besonderen Terminen. Alle Angebote Auf nach Nordeuropa Entdecken Sie unsere schönsten Coolcation-Kreuzfahrten nac",
+            "genießen. Gerade Familien schätzen das umfangreiche Freizeitangebot ebenso wie Paare und Alleinreisende, die auf den Schiffen schnell Anschluss finden und ihren Urlaub individuell gestalten können. AIDA Kleiderordnung Auf den Schiffen von AIDA Cruises gibt es gru",
+            "ielfältige Freizeitmöglichkeiten. Das Clubschiff-Konzept richtet sich an Familien, Paare, Alleinreisende und Kreuzfahrt-Einsteiger gleichermaßen. Welche Reiseziele bietet AIDA an? Zum Angebot gehören unter anderem Kreuzfahrten ins Mittelmeer, nach Nordeuropa, in d",
             "Flusskreuzfahrten Plantours Flusskreuzfahr… VIVA Cruises Personenanzahl in Kabine Kinder Einzelkabinenzuschlag Reisedauer Schiff Max. Anzahl Passagiere Abfahrtshafen Zwischenhafen Zielhafen Anreise Kabinen Reisethemen Inklusivleistungen Preis pro Person Bordsprache Lädt"
           ],
           "review_required": true,
           "review_reason": "Solo wording found; ship/departure match needs manual checking."
-        },
-        {
-          "url": "https://www.seereisen.de/reedereien/explora-journeys-kreuzfahrten",
-          "label": "",
-          "keyword_count": 0,
-          "snippets": []
         }
       ],
-      "candidate_links_found": 83,
-      "candidate_links_deferred": 80,
-      "possible_offers": [
-        {
-          "source_name": "Atlantis Reisen and Seereisen",
-          "source_id": 6,
-          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende",
-          "ship": "AIDAblu",
-          "departure_date": "2026-12-20",
-          "solo_evidence": "Zuschlag nur 9%",
-          "evidence": "Kanaren & Madeira Deutschsprachig Inklusive Servicegebühr mit Flug buchbar ab 1.189 € Zuschlag nur 9% 7 Nächte an Bord der AIDAblu 20. Dez. 2026 – 27. Dez. 2026 Kanaren Routenverlauf ansehen Gran Canaria → Gran Canaria Innenkabine ab 639 € Meerblickkabine ab 719 € Balkonkabine ab 989 € Suite ab 2.420 € Zum Angebot | Sailing: Kanaren & Madeira Deutschsprachig Inklusive Servicegebühr mit Flug buchbar ab 1.189 € Zuschlag nur 9% 7 Nächte an Bord der AIDAblu 20. Dez. 2026 – 27. Dez. 2026 Kanaren Routenverlauf ansehen Gran Canaria → Gran Canaria Innenkabine ab 639 € Meerblickkabine ab 719 € Balkonkabine ab 989 € Suite ab 2.420 € Zum Angebot",
-          "prices_mentioned": [],
-          "durations_mentioned": [
-            "7 Nächte"
-          ],
-          "classification": "qualified_for_manual_review",
-          "review_status": "needs_manual_check",
-          "warning": "Check the seller page and solo price before publishing."
-        }
-      ],
+      "candidate_links_found": 84,
+      "candidate_links_deferred": 81,
+      "possible_offers": [],
       "duplicates_excluded": [
         {
           "ship": "Norwegian Breakaway",
@@ -270,13 +254,18 @@
           "ship": "Costa Smeralda",
           "departure_date": "2026-12-20",
           "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende"
+        },
+        {
+          "ship": "AIDAnova",
+          "departure_date": "2026-12-12",
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende"
         }
       ],
       "blocked_candidate_pages": [],
       "note": "Candidates require explicit solo offer wording, ship and departure date; prices still need manual verification.",
       "source_name": "Atlantis Reisen and Seereisen",
       "checker_version": 21,
-      "checked_at": "2026-12-01T09:58:25.696656+00:00"
+      "checked_at": "2026-12-01T19:39:11.839717+00:00"
     },
     "7": {
       "status": "checked",
