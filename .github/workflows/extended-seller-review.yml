@@ -1,0 +1,32 @@
+name: Extended solo cruise seller review
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/extended-seller-review.yml']
+permissions:
+  contents: read
+jobs:
+  seller:
+    name: Review ${{ matrix.source }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        source: [aquotic, seereisen, ehoi, kreuzfahrtberater, cruise118]
+    env:
+      SOURCE: ${{ matrix.source }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install lxml
+      - run: python extended-seller-review.py "$SOURCE"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: seller-review-${{ matrix.source }}
+          path: '*-seller-review.json'
+          if-no-files-found: error
