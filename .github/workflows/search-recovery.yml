@@ -1,8 +1,7 @@
 name: Cabins41 search recovery
 on:
   schedule:
-    - cron: '53 3 * * *'
-    - cron: '19 4 * * *'
+    - cron: '53 3-23/2 * * *'
   workflow_dispatch:
   push:
     branches: [main]
