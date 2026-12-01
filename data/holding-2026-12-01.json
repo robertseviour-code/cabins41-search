@@ -6235,12 +6235,13 @@
           "review_reason": "Solo wording found; ship/departure match needs manual checking."
         },
         {
-          "url": "https://www.iglucruise.com:443/freedom-of-the-seas/30th-may-2027_c454816",
+          "url": "https://www.iglucruise.com:443/iona/26th-november-2027_c427886",
           "label": "DEAL OF THE DAY! \r\n                         \r\n\r\n\r\n\r\n                                 \r\n                                     \r\n                                     \r\n\r\n                                     \r\n                                  ",
-          "keyword_count": 2,
+          "keyword_count": 3,
           "snippets": [
             "inute Short Breaks Mini Cruises All Inclusive Cruises Family Cruises Cheap Luxury Cruises Solo Cruise & Stay Fly Cruises Adult Only Cruises Repositioning Cruises River Cruises All Cruise Deals By year 2026 cruises 2027 cruises 2028 cruises Cruise calendar Cruis",
-            "verpool From Newcastle From Tilbury From Greenock From Dover From Scotland No fly cruises Single cruises from Southampton View all cruises from UK Cruise ships Cruise ships Arvia Celebrity Millennium MSC Virtuosa Celebrity Solstice Anthem of the Seas Enchanted Pri"
+            "verpool From Newcastle From Tilbury From Greenock From Dover From Scotland No fly cruises Single cruises from Southampton View all cruises from UK Cruise ships Cruise ships Arvia Celebrity Millennium MSC Virtuosa Celebrity Solstice Anthem of the Seas Enchanted Pri",
+            "ke sure you’re closer to all the action onboard, these cosy inside cabins are perfect for solo travellers. 101 square feet Virtual tour Iona deck plan Deck 5 Deck 8 Deck 9 Deck 12 Deck 14 Key SZ Single inside View images Suite from £2,895 per person With ample seat"
           ],
           "review_required": true,
           "review_reason": "Solo wording found; ship/departure match needs manual checking."
@@ -6254,7 +6255,7 @@
       "note": "Candidates require explicit solo offer wording, ship and departure date; prices still need manual verification.",
       "source_name": "Iglu Cruise",
       "checker_version": 21,
-      "checked_at": "2026-12-01T10:09:43.151889+00:00"
+      "checked_at": "2026-12-01T19:50:25.741558+00:00"
     },
     "36": {
       "status": "checked",
