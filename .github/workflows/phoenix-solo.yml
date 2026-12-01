@@ -1,0 +1,92 @@
+name: Phoenix Reisen solo cruise check
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/phoenix-solo.yml']
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Review Phoenix solo search results
+        run: |
+          set -o pipefail
+          python -u - <<'PY' | tee phoenix-solo-report.md
+          import re
+          import time
+          from urllib.parse import urlsplit
+          from playwright.sync_api import sync_playwright, Error
+          print('# Phoenix Reisen solo cruise check')
+          solo = re.compile(r'Einzelkabine|Einzelzuschlag|Einzelbelegung|Alleinreisende|Doppelkabine|Doppelbelegung', re.I)
+          with sync_playwright() as pw:
+              browser = pw.chromium.launch()
+              page = browser.new_page()
+              url = 'https://www.phoenixreisen.com/?pm=uebersicht&searchSpecialOfferIds=5&searchMetaTravelTypeIds=575'
+              response = page.goto(url, wait_until='domcontentloaded', timeout=30000)
+              print(f'Phoenix solo search HTTP {response.status}')
+              if not response.ok:
+                  raise SystemExit('Phoenix solo search failed')
+              print(page.locator('h2.block-title.views').inner_text(timeout=15000))
+              ids = page.evaluate('() => window.objectsJSON?.DATA?.ID || []')
+              print(f'Product IDs in search response: {len(ids)}')
+              records = {}
+              idle = 0
+              for attempt in range(max(4, len(ids) // 4 + 5)):
+                  links = page.locator('#objects-wrap a[href]').evaluate_all(
+                      "(links) => links.map(a => [a.href, a.innerText.trim()])")
+                  previous = len(records)
+                  for link, label in links:
+                      parts = urlsplit(link)
+                      if parts.hostname != 'www.phoenixreisen.com' or not parts.path.endswith('.html'):
+                          continue
+                      if not re.search(r'Reise|Details|Buchen|Angebot|Termin|€', label, re.I) and not re.search(r'searchProductIds|[?&]pm=', link):
+                          continue
+                      records.setdefault(link, label)
+                  page.locator('#objects-wrap').evaluate('(el) => el.lastElementChild?.scrollIntoView({block:"end"})')
+                  time.sleep(1)
+                  if len(records) == previous:
+                      idle += 1
+                      if idle >= 4:
+                          break
+                  else:
+                      idle = 0
+              print(f'Distinct itinerary link candidates: {len(records)}')
+              print('Search products and distinct links can differ where an itinerary has multiple departures.')
+              stop = False
+              for link, label in records.items():
+                  if stop:
+                      print(f'UNCHECKED after seller restriction: {link}')
+                      continue
+                  print(f'\n## {" ".join(label.split())}\n{link}')
+                  try:
+                      response = page.goto(link, wait_until='domcontentloaded', timeout=18000)
+                      print(f'HTTP {response.status}')
+                      if response.status in (403, 429):
+                          stop = True
+                      if not response.ok:
+                          continue
+                      title = page.locator('h1').first
+                      if title.count():
+                          print(title.inner_text(timeout=5000))
+                      lines = [' '.join(x.split()) for x in page.locator('body').inner_text(timeout=5000).splitlines()]
+                      evidence = list(dict.fromkeys(x for x in lines if solo.search(x) or re.search(r'\d{2}\.\d{2}\.20\d{2}|€', x)))
+                      print('\n'.join(evidence[:24]) or 'No fare evidence captured')
+                  except Error as exc:
+                      print(f'Page check failed: {exc.message.splitlines()[0]}')
+                  time.sleep(1)
+              print('\nSeller wording only. Confirm ship, departure, cabin and comparable fare terms before listing.')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: phoenix-solo-report
+          path: phoenix-solo-report.md
