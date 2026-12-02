@@ -5,7 +5,9 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/search-recovery.yml']
+    paths:
+      - '.github/workflows/search-recovery.yml'
+      - '.github/cabins41-recovery-request.txt'
 
 permissions:
   actions: write
