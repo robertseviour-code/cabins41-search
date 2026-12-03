@@ -1,10 +1,10 @@
 # Cabins41 — test report
-Run: 2026-12-02T08:19:52+00:00 to 2026-12-02T08:46:56.390492+00:00
-GitHub: https://github.com/robertseviour-code/cabins41-search/actions/runs/46840259702
+Run: 2026-12-03T02:31:21+00:00 to 2026-12-03T02:57:54.942431+00:00
+GitHub: https://github.com/robertseviour-code/cabins41-search/actions/runs/47020349145
 **Search exit code:** 0
 **Sources freshly attempted:** 63 of 63
 **Checked:** 63; **blocked:** 0; **other failures:** 0
-**Potential solo sailings (unverified):** 275; **verified fares:** 0 (not independently checked)
+**Potential solo sailings (unverified):** 274; **verified fares:** 0 (not independently checked)
 
 ## Blocked and failed sources
 None recorded.
@@ -22,7 +22,7 @@ None recorded.
 - Carnival Conquest | 2026-12-14 | Cruise118 | https://www.cruise118.com/cruise-deals/single-passengers | solo evidence: Solo Prices
 - Borealis | 2026-12-13 | Get That Cruise | https://www.getthatcruise.co.uk/fred-olsen/s2631a | solo evidence: Solo fare
 - Borealis | 2026-12-18 | Get That Cruise | https://www.getthatcruise.co.uk/fred-olsen/s2632 | solo evidence: Solo fare
-- Renaissance | 2026-12-20 | Get That Cruise | https://www.getthatcruise.co.uk/ambassador/a32653m | solo evidence: Solo fare
+- Renaissance | 2026-12-20 | Get That Cruise | https://www.getthatcruise.co.uk/ambassador/a32653 | solo evidence: Solo fare
 - Bolette | 2026-12-21 | Get That Cruise | https://www.getthatcruise.co.uk/fred-olsen/t2630 | solo evidence: Solo fare
 - Balmoral | 2026-12-22 | Get That Cruise | https://www.getthatcruise.co.uk/fred-olsen/l2642 | solo evidence: Solo fare
 - Bolette | 2027-01-05 | Get That Cruise | https://www.getthatcruise.co.uk/fred-olsen/t2701 | solo evidence: Solo fare
@@ -64,82 +64,97 @@ None recorded.
 ## Solo articles requiring ship/date review
 - Solo Travelers | https://www.amawaterways.com/offers/solo-travelers | Solo wording found; ship/departure match needs manual checking.
 - Explore our latest solo cruise deals Enjoy Great-Value Fares View Solo Deals | https://www.ambassadorcruiseline.com/deals/solo-cruisers/ | Solo wording found; ship/departure match needs manual checking.
-- Ambassador Gift Vouchers | https://www.ambassadorcruiseline.com/deals/cruise-vouchers/ | Solo wording found; ship/departure match needs manual checking.
-- Solo Cruisers | https://www.ambassadorcruiseline.com/deals/solo-cruisers/ | Solo wording found; ship/departure match needs manual checking.
+- Affordable Quality An authentic and traditional cruise experience offering fantastically affordable quality and price. | https://www.ambassadorcruiseline.com/deals/late-deals/ | Solo wording found; ship/departure match needs manual checking.
+- Deals | https://www.ambassadorcruiseline.com/deals/ | Solo wording found; ship/departure match needs manual checking.
 - Ambassador Cruise Line: 5 discovered links deferred by request limit.
 - Aquotic: 86 discovered links deferred by request limit.
-- Mein Schiff  ® | https://www.seereisen.de/reederei/mein-schiff | Solo wording found; ship/departure match needs manual checking.
-- MSC Cruises | https://www.seereisen.de/reederei/msc-cruises | Solo wording found; ship/departure match needs manual checking.
+- Cunard | https://www.seereisen.de/reederei/cunard | Solo wording found; ship/departure match needs manual checking.
+- Mein Schiff Flow | https://www.seereisen.de/hochseeschiffe/mein-schiff-flow-kreuzfahrten | Solo wording found; ship/departure match needs manual checking.
 - Atlantis Reisen and Seereisen: 81 discovered links deferred by request limit.
 - View All Deals | https://www.azamara.com/deals | Solo wording found; ship/departure match needs manual checking.
-- Flights | https://barrheadtravel.co.uk/flightdeals | Solo wording found; ship/departure match needs manual checking.
+-  | https://barrheadtravel.co.uk/holiday/solo-holidays | Solo wording found; ship/departure match needs manual checking.
+- Emirates Airlines | https://barrheadtravel.co.uk/flightdeals/emirates-airlines | Solo wording found; ship/departure match needs manual checking.
 - Barrhead Travel: 6 discovered links deferred by request limit.
 - BEA Kreuzfahrten: 1 discovered links deferred by request limit.
 - Single | https://www.celebritycruises.com/things-to-do-onboard/staterooms/single-stateroom | Solo wording found; ship/departure match needs manual checking.
 - Celebrity Cruises: 6 discovered links deferred by request limit.
 - /content/celestyal/intl/en/solo-cruises | https://celestyal.com/solo-cruises | Solo wording found; ship/departure match needs manual checking.
-- Solo Cruising | https://www.cruisespecialists.com/solo-cruising.aspx | Solo wording found; ship/departure match needs manual checking.
-- May Cruises | https://www.cruise118.com/cruise-deals/may | Solo wording found; ship/departure match needs manual checking.
-- June Cruises | https://www.cruise118.com/cruise-deals/june | Solo wording found; ship/departure match needs manual checking.
+- July Cruises | https://www.cruise118.com/cruise-deals/july | Solo wording found; ship/departure match needs manual checking.
+- August Cruises | https://www.cruise118.com/cruise-deals/august | Solo wording found; ship/departure match needs manual checking.
 - Cruise118: 66 discovered links deferred by request limit.
 - Is Regent Seven Seas Good for Solo Travelers? 2027 Solo... | https://www.cruisebooking.com/articles/regent-seven-seas-cruise-tips/regent-seven-seas-solo-travelers-guide | Solo wording found; ship/departure match needs manual checking.
+- Black Friday Cruise Deals | https://www.cruisebooking.com/cruise-deals/black-friday | Solo wording found; ship/departure match needs manual checking.
 - CruiseBooking: 43 discovered links deferred by request limit.
 -  | https://www.cunard.com/en-us/cruise-deals/black-friday-sale | Solo wording found; ship/departure match needs manual checking.
 - Solo Supplement Deals | https://deluxecruises.co.uk/promotion/solo-supplement-deals/ | Solo wording found; ship/departure match needs manual checking.
 - Kreuzfahrten für Alleinreisende | https://www.e-hoi.de/single-kreuzfahrten.html | Solo wording found; ship/departure match needs manual checking.
-- Japan | https://www.e-hoi.de/kreuzfahrt/japan-61.html | Solo wording found; ship/departure match needs manual checking.
-- Portugal | https://www.e-hoi.de/kreuzfahrt/portugal-32.html | Solo wording found; ship/departure match needs manual checking.
-- e-hoi: 77 discovered links deferred by request limit.
+- Kreuzfahrten ab Deutschland | https://www.e-hoi.de/kreuzfahrt/deutschland-21.html | Solo wording found; ship/departure match needs manual checking.
+- Kreuzfahrten mit deutscher Bordsprache | https://www.e-hoi.de/kreuzfahrten-bordsprache-deutsch.html | Solo wording found; ship/departure match needs manual checking.
+- e-hoi: 76 discovered links deferred by request limit.
 - Free Solo Supplement | https://emerald.cruises/US/en-US/offers/solo-travelers | Solo wording found; ship/departure match needs manual checking.
 - A Journey of One | https://explorajourneys.com/us/en/info/special-offers/solo-travellers | Solo wording found; ship/departure match needs manual checking.
 - Solo Traveller Cruises Discover More | https://www.fredolsencruises.com/cruise-deals/singles | Solo wording found; ship/departure match needs manual checking.
-- Singles Cruise Information | https://www.fredolsencruises.com/cruising-information/cruising-solo | Solo wording found; ship/departure match needs manual checking.
+- Discover our Cruise Deals | https://www.fredolsencruises.com/cruise-deals | Solo wording found; ship/departure match needs manual checking.
+- Cruise Deal of the Week Explore Now | https://www.fredolsencruises.com/cruise-deals | Solo wording found; ship/departure match needs manual checking.
 - Fred Olsen Cruise Lines: 3 discovered links deferred by request limit.
 - Solo Cruise Holidays | https://www.friendshiptravel.com/holiday-type/cruise/ | Solo wording found; ship/departure match needs manual checking.
-- How to enjoy a luxury solo holiday: Tips for the single traveller | https://www.friendshiptravel.com/blog/how-to-enjoy-a-luxury-solo-holiday/ | Solo wording found; ship/departure match needs manual checking.
-- Solo Holidays | https://www.friendshiptravel.com/solo-holidays/ | Solo wording found; ship/departure match needs manual checking.
+- Houseparty: Group Holidays for Singles | https://www.friendshiptravel.com/holiday-type/houseparty/ | Solo wording found; ship/departure match needs manual checking.
+- New Year & Christmas Breaks for Singles | https://www.friendshiptravel.com/holiday-type/christmas-new-year/ | Solo wording found; ship/departure match needs manual checking.
 - Friendship Travel: 28 discovered links deferred by request limit.
 - Solo fares | https://www.getthatcruise.co.uk/cruises/solo-fares | Solo wording found; ship/departure match needs manual checking.
 - Read more :  Up to 40% solo discount | https://www.havilavoyages.com/en/offers/solo | Solo wording found; ship/departure match needs manual checking.
 - Holland America Line: 11 discovered links deferred by request limit.
 - Reduced single supplement | https://www.hurtigruten.com/en-us/deals/solo-travel | Solo wording found; ship/departure match needs manual checking.
-- Solo cruises | https://www.hurtigruten.com/en-us/why-hurtigruten/cruise-types/solo-cruises-in-norway | Solo wording found; ship/departure match needs manual checking.
-- Black Friday | Up to 50% off | https://www.hurtigruten.com/en-us/deals/black-friday | Solo wording found; ship/departure match needs manual checking.
+- Our Northern Lights Promise | https://www.hurtigruten.com/en-us/deals/northern-lights-promise | Solo wording found; ship/departure match needs manual checking.
+- All cruise offers | https://www.hurtigruten.com/en-us/deals | Solo wording found; ship/departure match needs manual checking.
 - Hurtigruten: 2 discovered links deferred by request limit.
 - Single cruises from Southampton | https://www.iglucruise.com:443/cruises/single/from-southampton | Solo wording found; ship/departure match needs manual checking.
-- Cyber Week Deals | https://www.iglucruise.com/black-friday-cruise-deals | Solo wording found; ship/departure match needs manual checking.
-- Single Passenger Offers | https://www.iglucruise.com:443/cruises/single | Solo wording found; ship/departure match needs manual checking.
+- All Cruise Deals | https://www.iglucruise.com:443/cruise-deals | Solo wording found; ship/departure match needs manual checking.
+- DEAL OF THE DAY! 
+                         
+
+
+
+                                 
+                                     
+                                     
+
+                                     
+                                   | https://www.iglucruise.com:443/britannia/27th-october-2028_c481873 | Solo wording found; ship/departure match needs manual checking.
 - Iglu Cruise: 2 discovered links deferred by request limit.
 - Kreuzfahrtberater: 72 discovered links deferred by request limit.
 - Morr and Meer: 1 discovered links deferred by request limit.
 - Solo Cruises | https://www.ncl.com/cruise-deals/solo-cruising | Solo wording found; ship/departure match needs manual checking.
-- Learn More | https://www.ncl.com/cruise-deals/free-at-sea | Solo wording found; ship/departure match needs manual checking.
-- Nassau
-     
- 
-                             
-     Swim with dolphins, shop for deals, and discover pastel-colored buildings. | https://www.ncl.com/cruises-to/nassau-bahamas | Solo wording found; ship/departure match needs manual checking.
+- 2026-2027 Specials | https://www.ncl.com/cruise-deals/cruises-2026-2027 | Solo wording found; ship/departure match needs manual checking.
+- Military Appreciation Program | https://www.ncl.com/cruise-deals/military | Solo wording found; ship/departure match needs manual checking.
 - Norwegian Cruise Line: 8 discovered links deferred by request limit.
 - Last Minute Cruise Deals | https://www.oceanworldtravel.com/cruise-deals/last-minute/ | Solo wording found; ship/departure match needs manual checking.
-- Latest Cruise Deals | https://www.oceanworldtravel.com/cruise-deals/ | Solo wording found; ship/departure match needs manual checking.
-- 2026 Cruise Deals | https://www.oceanworldtravel.com/cruise-deals/2026-cruises/ | Solo wording found; ship/departure match needs manual checking.
-- Ocean World Travel: 23 discovered links deferred by request limit.
-- Odysia Cruise: 29 discovered links deferred by request limit.
+- View Deal | https://www.oceanworldtravel.com/cruises/2278519/greek-isles/ | Solo wording found; ship/departure match needs manual checking.
+- View Deal | https://www.oceanworldtravel.com/cruises/2340418/icons-of-the-mediterranean/ | Solo wording found; ship/departure match needs manual checking.
+- Ocean World Travel: 22 discovered links deferred by request limit.
+- Odysia Cruise: 28 discovered links deferred by request limit.
 - Solo Cruises | https://www.panachecruises.com/en-us/latest-deals/solo-cruises | Solo wording found; ship/departure match needs manual checking.
+- Solo Supplement: All Offers | https://www.pgcruises.com/promotions/solo-supplement | Solo wording found; ship/departure match needs manual checking.
+- Solo Supplement 25% | https://www.pgcruises.com/promotions/solo-supplement-25 | Solo wording found; ship/departure match needs manual checking.
+- Solo Supplement 50% | https://www.pgcruises.com/promotions/solo-supplement-50 | Solo wording found; ship/departure match needs manual checking.
+- Paul Gauguin Cruises: 2 discovered links deferred by request limit.
 - See 
 												 Seereisen | https://www.phoenixreisen.com/kreuzfahrten.html | Solo wording found; ship/departure match needs manual checking.
 - Phoenix Reisen: 130 discovered links deferred by request limit.
-- Standby Program | https://www.princess.com/cruise-deals-promotions/standby-program | Solo wording found; ship/departure match needs manual checking.
+- Solo travellers: all the offers | https://en.ponant.com/solo-travellers | Solo wording found; ship/departure match needs manual checking.
+- Solo supplement 25% | https://en.ponant.com/solo-travellers/solo-supplement-25 | Solo wording found; ship/departure match needs manual checking.
+- Solo supplement 50% | https://en.ponant.com/solo-travellers/solo-supplement-50 | Solo wording found; ship/departure match needs manual checking.
+- PONANT: 2 discovered links deferred by request limit.
+- Cruise Deals Terms & Conditions | https://www.princess.com/cruise-deals-promotions/terms-and-conditions | Solo wording found; ship/departure match needs manual checking.
 - Princess Cruises: 9 discovered links deferred by request limit.
 - Solo Cruises | https://www.rolcruise.co.uk:443/types-of-cruise/solo-travellers | Solo wording found; ship/departure match needs manual checking.
-- View Cruise Istanbul to Rome Deal | https://www.rolcruise.co.uk:443/cruise-detail/2260824-istanbul-to-rome-2027-07-09 | Solo wording found; ship/departure match needs manual checking.
-- View Cruise Exclusive 5★ Luxury 2027 Venice to Barcelona Deal | https://www.rolcruise.co.uk:443/cruise-detail/2260815-venice-to-barcelona-2027-04-17 | Solo wording found; ship/departure match needs manual checking.
+- View Cruise 2028 No-Fly Islands of Bermuda, Bahamas & Puerto Rico Deal | https://www.rolcruise.co.uk:443/cruise-detail/2367522-bahamas-puerto-rico-bermuda-the-virg-2028-02-13 | Solo wording found; ship/departure match needs manual checking.
+- View Cruise 2029 No-Fly Grand Caribbean Deal | https://www.rolcruise.co.uk:443/cruise-detail/2371154-caribbean-2029-01-12 | Solo wording found; ship/departure match needs manual checking.
 - ROL Cruise: 10 discovered links deferred by request limit.
 - Royal Caribbean: 1 discovered links deferred by request limit.
 - Singles ocean cruises | https://travel.saga.co.uk/cruises/ocean/the-saga-cruise-experience/solo-travellers | Solo wording found; ship/departure match needs manual checking.
 - Solo Travelers | https://www.seabourn.com/en/us/find-a-cruise?dealId=SBNSOLO_101724&csvFileName=SBNSOLO_101724 | Solo wording found; ship/departure match needs manual checking.
 - AIDA Kreuzfahrten | https://www.seereisedienst.de/reedereien/aida-kreuzfahrten/ | Solo wording found; ship/departure match needs manual checking.
-- Experten-Wissen für Ihre gelungene Kreuzfahrt | https://www.seereisedienst.de/kreuzfahrt-expertenwissen/ | Solo wording found; ship/departure match needs manual checking.
 - Seereisedienst: 38 discovered links deferred by request limit.
 - Alleinreisende | https://travel-dealz.de/thema/alleinreisende/ | Solo wording found; ship/departure match needs manual checking.
 - WhatsApp | https://www.whatsapp.com/channel/0029VayIEui9cDDfsXxxNG08 | Solo wording found; ship/departure match needs manual checking.
@@ -150,17 +165,15 @@ None recorded.
 - Dealz | https://travel-dealz.de/deal/ | Solo wording found; ship/departure match needs manual checking.
 - Luxuskreuzfahrten | https://travel-dealz.de/thema/luxuskreuzfahrten/ | Solo wording found; ship/departure match needs manual checking.
 - Flusskreuzfahrten | https://travel-dealz.de/thema/flusskreuzfahrten/ | Solo wording found; ship/departure match needs manual checking.
-- 2 | https://travel-dealz.de/kategorie/kreuzfahrten/page/2/ | Solo wording found; ship/departure match needs manual checking.
-- 84 | https://travel-dealz.de/kategorie/kreuzfahrten/page/84/ | Solo wording found; ship/departure match needs manual checking.
-- Shareholder Benefits | https://travel-dealz.de/deal/shareholder-benefits/ | Solo wording found; ship/departure match needs manual checking.
-- Travel-Dealz.de | https://travel-dealz.de/ | Solo wording found; ship/departure match needs manual checking.
-- Expeditionskreuzfahrten | https://travel-dealz.de/thema/expeditionskreuzfahrten/ | Solo wording found; ship/departure match needs manual checking.
-- Transatlanktik-Kreuzfahrten | https://travel-dealz.de/thema/transatlantik-kreuzfahrt/ | Solo wording found; ship/departure match needs manual checking.
-- Schnupperkreuzfahrten | https://travel-dealz.de/thema/schnupperkreuzfahrt/ | Solo wording found; ship/departure match needs manual checking.
+- MSC Yacht Club: 8 Nächte Kiel → Teneriffa Kreuzfahrt für 1.729€ p.P. | https://travel-dealz.de/deal/msc-yacht-club-kiel-teneriffa/ | Solo wording found; ship/departure match needs manual checking.
+- MSC Preziosa: 7 Nächte Nordeuropa-Kreuzfahrten von Hamburg ab 505€ p.P. (inkl. Easy-Getränkepaket) | https://travel-dealz.de/deal/msc-preziosa-hamburg-easy-paket/ | Solo wording found; ship/departure match needs manual checking.
+- Celebrity Infinity: 11 Nächte Mittelmeer-Kreuzfahrten von Piräus ab 744€ p.P. | https://travel-dealz.de/deal/celebrityinfinity-mittelmeer-von-athen-2027/ | Solo wording found; ship/departure match needs manual checking.
+- MSC Lirica: 10 Nächte Adria, Griechenland & Ägypten ab 489€ p. P. | https://travel-dealz.de/ticker/491407/ | Solo wording found; ship/departure match needs manual checking.
+- Costa Serena: 19 Nächte Kreuzfahrt Transatlantik und Karibik von Barcelona nach Santo Domingo ab 855€ p.P. (Nov. 2027) | https://travel-dealz.de/deal/costaserena-barcelona-santo-domingo/ | Solo wording found; ship/departure match needs manual checking.
+- Costa Serena: 15 Nächte Mittelmeer-Kreuzfahrt von Civitavecchia ab 1.194€ p.P. (inkl. Griechenland-Steuer) | https://travel-dealz.de/deal/costa-serena-mittelmeer-civitavecchia/ | Solo wording found; ship/departure match needs manual checking.
 - Travel Dealz: 23 discovered links deferred by request limit.
 - Hosted Singles Cruises | https://www.VacationsToGo.com/login.cfm?retp=%2Fsingles%5Fcruises%2Ecfm | Solo wording found; ship/departure match needs manual checking.
-- Singles | https://www.VacationsToGo.com/singles_discounts.cfm | Solo wording found; ship/departure match needs manual checking.
-- Singles Cruises | https://www.VacationsToGo.com/cruises_for_singles.cfm | Solo wording found; ship/departure match needs manual checking.
+- Hosted Singles Cruises | https://www.vacationstogo.com/singles_newsletter.cfm | Solo wording found; ship/departure match needs manual checking.
 - Vacations To Go: 3 discovered links deferred by request limit.
 - Virgin Voyages: 1 discovered links deferred by request limit.
 - Solo Traveller | https://viva-holidays.co.uk/type/solo-traveller/ | Solo wording found; ship/departure match needs manual checking.
@@ -169,17 +182,16 @@ None recorded.
 - Is Cruising Safe for Solo Travelers? | https://carryontravelsolo.com/is-cruising-safe-for-solo-travelers/ | Solo wording found; ship/departure match needs manual checking.
 - MSC Seashore Yacht Club: A 3-Night Solo Birthday Cruise | https://carryontravelsolo.com/msc-seashore-yacht-club-review-a-3-night-solo-birthday-cruise/ | Solo wording found; ship/departure match needs manual checking.
 - CheckMyDeal: 1 discovered links deferred by request limit.
-- Seven Safety Tips for Solo Cruising | https://www.cruisingforone.com/post/seven-safety-tips-for-solo-cruising | Solo wording found; ship/departure match needs manual checking.
+- Seven Safety Tips for Solo Cruising Rated 5 out of 5 stars. (1) | https://www.cruisingforone.com/post/seven-safety-tips-for-solo-cruising | Solo wording found; ship/departure match needs manual checking.
 - Start Here — New to Solo Cruising? | https://solocruising.co.uk/start-here/ | Solo wording found; ship/departure match needs manual checking.
-- Saga Cruises | https://solocruising.co.uk/cruise-lines/saga-cruises-solo-travellers/ | Solo wording found; ship/departure match needs manual checking.
-- Fred. Olsen Cruises | https://solocruising.co.uk/cruise-lines/fred-olsen-cruises-solo-travellers/ | Solo wording found; ship/departure match needs manual checking.
+- P&O Cruises | https://solocruising.co.uk/cruise-lines/po-cruises-solo-travellers/ | Solo wording found; ship/departure match needs manual checking.
+- Cunard Cruises | https://solocruising.co.uk/cruise-lines/cunard-cruises-solo-travellers/ | Solo wording found; ship/departure match needs manual checking.
 - Solo Cruising UK: 19 discovered links deferred by request limit.
 - New Solo Cruise Book | https://thesolocruise.com/new-solo-cruise-book | Solo wording found; ship/departure match needs manual checking.
 - Solo Adventures | https://thesolocruise.com/solo-adventures | Solo wording found; ship/departure match needs manual checking.
 - Read More  Best Solo Travel Tips for Women | https://trulysherry.com/best-solo-travel-tips-for-women/ | Solo wording found; ship/departure match needs manual checking.
+- Solo Travel | https://trulysherry.com/category/solo-travel/ | Solo wording found; ship/departure match needs manual checking.
 - My Best 14 Tips for Cruising Solo | https://trulysherry.com/solo-cruise-tips/ | Solo wording found; ship/departure match needs manual checking.
-- 44 Important Lessons I’ve Learned Traveling Solo | https://trulysherry.com/lessons-learned-from-traveling-solo/ | Solo wording found; ship/departure match needs manual checking.
-- Truly Sherry: 1 discovered links deferred by request limit.
 
 ## Assessment
 All expected main sources were accounted for within the operational baseline. Offer quality still requires manual verification.
@@ -187,12 +199,12 @@ No offers have been approved for publication by this report.
 
 ## Comparison and reliability
 Operational baseline passed: YES
-Consecutive baseline passes: 93/3
+Consecutive baseline passes: 94/3
 Three-run reliability test complete: YES
 Changes from previous run:
 - attempted: 63 (previous 63, change +0)
 - checked: 63 (previous 63, change +0)
 - blocked: 0 (previous 0, change +0)
 - failed: 0 (previous 0, change +0)
-- potential: 275 (previous 276, change -1)
+- potential: 274 (previous 275, change -1)
 Baseline uses 63 main sources; Problem Sources are excluded. It allows at most one blocked source and one other source failure. This does not verify offer accuracy.
