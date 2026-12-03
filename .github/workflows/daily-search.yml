@@ -1,8 +1,6 @@
 name: Cabins41 daily source check
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '30 1-23/2 * * *'
 permissions:
   contents: write
 concurrency:
