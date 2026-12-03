@@ -6407,8 +6407,8 @@
           "review_reason": "Solo wording found; ship/departure match needs manual checking."
         },
         {
-          "url": "https://www.oceanworldtravel.com/cruises/2278519/greek-isles/",
-          "label": "View Deal",
+          "url": "https://www.oceanworldtravel.com/cruise-deals/2027-cruises/",
+          "label": "2027 Cruise Deals",
           "keyword_count": 4,
           "snippets": [
             "s Awe-Inspiring Adventures Antarctica Arctic Galapagos Alaska Greenland Solo Popular with Solo Travellers Fred. Olsen Cruise Lines Ambassador Cruise Line Norwegian Cruise Line Riviera Travel Virgin Voyages View Our Solo Page Solo Tips & Advice What is a solo supple",
@@ -6420,8 +6420,8 @@
           "review_reason": "Solo wording found; ship/departure match needs manual checking."
         },
         {
-          "url": "https://www.oceanworldtravel.com/cruises/2340418/icons-of-the-mediterranean/",
-          "label": "View Deal",
+          "url": "https://www.oceanworldtravel.com/cruise-deals/2028-cruises/",
+          "label": "2028 Cruise Deals",
           "keyword_count": 4,
           "snippets": [
             "s Awe-Inspiring Adventures Antarctica Arctic Galapagos Alaska Greenland Solo Popular with Solo Travellers Fred. Olsen Cruise Lines Ambassador Cruise Line Norwegian Cruise Line Riviera Travel Virgin Voyages View Our Solo Page Solo Tips & Advice What is a solo supple",
@@ -6433,15 +6433,15 @@
           "review_reason": "Solo wording found; ship/departure match needs manual checking."
         }
       ],
-      "candidate_links_found": 25,
-      "candidate_links_deferred": 22,
+      "candidate_links_found": 26,
+      "candidate_links_deferred": 23,
       "possible_offers": [],
       "duplicates_excluded": [],
       "blocked_candidate_pages": [],
       "note": "Candidates require explicit solo offer wording, ship and departure date; prices still need manual verification.",
       "source_name": "Ocean World Travel",
       "checker_version": 21,
-      "checked_at": "2026-12-03T02:45:57.785714+00:00"
+      "checked_at": "2026-12-03T12:11:38.457396+00:00"
     },
     "46": {
       "status": "checked",
