@@ -1368,9 +1368,9 @@
       "status": "checked",
       "url": "https://www.getthatcruise.co.uk/cruises?chips=solo",
       "lead_snippets": [
-        "ibia ( 5 ) Sort by Departing soonest Fare, lowest first Fare, highest first Longest first Solo fare published 333 Short break (5 nights or fewer) 114 Drinks package offer 119 Under £600 per person 149 1218 sailing s on the site — fares are the line’s publishe",
+        "ibia ( 5 ) Sort by Departing soonest Fare, lowest first Fare, highest first Longest first Solo fare published 333 Short break (5 nights or fewer) 113 Drinks package offer 93 Under £600 per person 150 1220 sailing s on the site — fares are the line’s published",
         "confirmed before you commit, never after. Offers shown as chips — onboard credit, drinks, solo fares — are the ones the line publishes on that sailing. Where a line publishes no offers, the site claims none: P&O, for instance, publishes none through the feed I",
-        "own fares on it. Ways to go No-fly cruises Fly-cruises Short breaks Under £600 per person Solo fares Drinks offers Long voyages Where it goes Spain Norway Barbados Saint Kitts and Nevis Portugal France Saint Lucia Belgium Germany Italy Martinique Malta Netherl"
+        "own fares on it. Ways to go No-fly cruises Fly-cruises Short breaks Under £600 per person Solo fares Drinks offers Long voyages Where it goes Spain Barbados Norway Saint Kitts and Nevis Portugal France Saint Lucia Belgium Germany Italy Martinique Malta Netherl"
       ],
       "lead_count": 3,
       "candidate_pages": [
@@ -1416,13 +1416,13 @@
           "ship": "Borealis",
           "departure_date": "2026-12-18",
           "solo_evidence": "Solo fare",
-          "evidence": "Borealis 2026-12-18 Solo fare 17148 | Sailing: Borealis 2026-12-18 Solo fare 17148",
+          "evidence": "Borealis 2026-12-18 Solo fare 8453 | Sailing: Borealis 2026-12-18 Solo fare 8453",
           "prices_mentioned": [],
           "durations_mentioned": [],
           "classification": "qualified_for_manual_review",
           "review_status": "needs_manual_check",
           "warning": "Check the seller page and solo price before publishing.",
-          "advertised_solo_from": 17148,
+          "advertised_solo_from": 8453,
           "fare_verification": "Published finder fare; final availability and total not independently verified.",
           "extraction_basis": "Ship, departure date and soloFrom in the same structured sailing record."
         },
@@ -1484,13 +1484,13 @@
           "ship": "Bolette",
           "departure_date": "2027-01-05",
           "solo_evidence": "Solo fare",
-          "evidence": "Bolette 2027-01-05 Solo fare 2299 | Sailing: Bolette 2027-01-05 Solo fare 2299",
+          "evidence": "Bolette 2027-01-05 Solo fare 2679 | Sailing: Bolette 2027-01-05 Solo fare 2679",
           "prices_mentioned": [],
           "durations_mentioned": [],
           "classification": "qualified_for_manual_review",
           "review_status": "needs_manual_check",
           "warning": "Check the seller page and solo price before publishing.",
-          "advertised_solo_from": 2299,
+          "advertised_solo_from": 2679,
           "fare_verification": "Published finder fare; final availability and total not independently verified.",
           "extraction_basis": "Ship, departure date and soloFrom in the same structured sailing record."
         },
@@ -1535,13 +1535,13 @@
           "ship": "Bolette",
           "departure_date": "2027-01-18",
           "solo_evidence": "Solo fare",
-          "evidence": "Bolette 2027-01-18 Solo fare 4623 | Sailing: Bolette 2027-01-18 Solo fare 4623",
+          "evidence": "Bolette 2027-01-18 Solo fare 2798 | Sailing: Bolette 2027-01-18 Solo fare 2798",
           "prices_mentioned": [],
           "durations_mentioned": [],
           "classification": "qualified_for_manual_review",
           "review_status": "needs_manual_check",
           "warning": "Check the seller page and solo price before publishing.",
-          "advertised_solo_from": 4623,
+          "advertised_solo_from": 2798,
           "fare_verification": "Published finder fare; final availability and total not independently verified.",
           "extraction_basis": "Ship, departure date and soloFrom in the same structured sailing record."
         },
@@ -1824,13 +1824,13 @@
           "ship": "Bolette",
           "departure_date": "2027-05-01",
           "solo_evidence": "Solo fare",
-          "evidence": "Bolette 2027-05-01 Solo fare 2183 | Sailing: Bolette 2027-05-01 Solo fare 2183",
+          "evidence": "Bolette 2027-05-01 Solo fare 1993 | Sailing: Bolette 2027-05-01 Solo fare 1993",
           "prices_mentioned": [],
           "durations_mentioned": [],
           "classification": "qualified_for_manual_review",
           "review_status": "needs_manual_check",
           "warning": "Check the seller page and solo price before publishing.",
-          "advertised_solo_from": 2183,
+          "advertised_solo_from": 1993,
           "fare_verification": "Published finder fare; final availability and total not independently verified.",
           "extraction_basis": "Ship, departure date and soloFrom in the same structured sailing record."
         },
@@ -2538,13 +2538,13 @@
           "ship": "Ambition",
           "departure_date": "2027-07-27",
           "solo_evidence": "Solo fare",
-          "evidence": "Ambition 2027-07-27 Solo fare 5289 | Sailing: Ambition 2027-07-27 Solo fare 5289",
+          "evidence": "Ambition 2027-07-27 Solo fare 4499 | Sailing: Ambition 2027-07-27 Solo fare 4499",
           "prices_mentioned": [],
           "durations_mentioned": [],
           "classification": "qualified_for_manual_review",
           "review_status": "needs_manual_check",
           "warning": "Check the seller page and solo price before publishing.",
-          "advertised_solo_from": 5289,
+          "advertised_solo_from": 4499,
           "fare_verification": "Published finder fare; final availability and total not independently verified.",
           "extraction_basis": "Ship, departure date and soloFrom in the same structured sailing record."
         },
@@ -3378,6 +3378,23 @@
           "review_status": "needs_manual_check",
           "warning": "Check the seller page and solo price before publishing.",
           "advertised_solo_from": 8548,
+          "fare_verification": "Published finder fare; final availability and total not independently verified.",
+          "extraction_basis": "Ship, departure date and soloFrom in the same structured sailing record."
+        },
+        {
+          "source_name": "Get That Cruise",
+          "source_id": 30,
+          "seller_url": "https://www.getthatcruise.co.uk/ambassador/a12728",
+          "ship": "Ambience",
+          "departure_date": "2027-12-04",
+          "solo_evidence": "Solo fare",
+          "evidence": "Ambience 2027-12-04 Solo fare 899 | Sailing: Ambience 2027-12-04 Solo fare 899",
+          "prices_mentioned": [],
+          "durations_mentioned": [],
+          "classification": "qualified_for_manual_review",
+          "review_status": "needs_manual_check",
+          "warning": "Check the seller page and solo price before publishing.",
+          "advertised_solo_from": 899,
           "fare_verification": "Published finder fare; final availability and total not independently verified.",
           "extraction_basis": "Ship, departure date and soloFrom in the same structured sailing record."
         },
@@ -4595,13 +4612,13 @@
           "ship": "Bolette",
           "departure_date": "2028-05-30",
           "solo_evidence": "Solo fare",
-          "evidence": "Bolette 2028-05-30 Solo fare 6725 | Sailing: Bolette 2028-05-30 Solo fare 6725",
+          "evidence": "Bolette 2028-05-30 Solo fare 5948 | Sailing: Bolette 2028-05-30 Solo fare 5948",
           "prices_mentioned": [],
           "durations_mentioned": [],
           "classification": "qualified_for_manual_review",
           "review_status": "needs_manual_check",
           "warning": "Check the seller page and solo price before publishing.",
-          "advertised_solo_from": 6725,
+          "advertised_solo_from": 5948,
           "fare_verification": "Published finder fare; final availability and total not independently verified.",
           "extraction_basis": "Ship, departure date and soloFrom in the same structured sailing record."
         },
@@ -5888,11 +5905,6 @@
           "seller_url": "https://www.getthatcruise.co.uk/fred-olsen/l2640"
         },
         {
-          "ship": "Ambience",
-          "departure_date": "2026-12-13",
-          "seller_url": "https://www.getthatcruise.co.uk/ambassador/a12634"
-        },
-        {
           "ship": "Balmoral",
           "departure_date": "2026-12-16",
           "seller_url": "https://www.getthatcruise.co.uk/fred-olsen/l2641"
@@ -6012,7 +6024,7 @@
       "note": "Candidates require explicit solo offer wording, ship and departure date; prices still need manual verification.",
       "source_name": "Get That Cruise",
       "checker_version": 21,
-      "checked_at": "2026-12-03T02:41:53.989755+00:00"
+      "checked_at": "2026-12-03T12:07:31.154262+00:00"
     },
     "31": {
       "status": "checked",
