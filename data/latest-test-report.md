@@ -1,10 +1,10 @@
 # Cabins41 — test report
-Run: 2026-12-03T02:31:21+00:00 to 2026-12-03T02:57:54.942431+00:00
-GitHub: https://github.com/robertseviour-code/cabins41-search/actions/runs/47020349145
+Run: 2026-12-03T11:55:44+00:00 to 2026-12-03T12:24:40.203316+00:00
+GitHub: https://github.com/robertseviour-code/cabins41-search/actions/runs/47100579200
 **Search exit code:** 0
 **Sources freshly attempted:** 63 of 63
 **Checked:** 63; **blocked:** 0; **other failures:** 0
-**Potential solo sailings (unverified):** 274; **verified fares:** 0 (not independently checked)
+**Potential solo sailings (unverified):** 276; **verified fares:** 0 (not independently checked)
 
 ## Blocked and failed sources
 None recorded.
@@ -13,6 +13,7 @@ None recorded.
 - MSC Sinfonia | 2027-01-07 | Cruise118 | https://www.cruise118.com/cruise-deals/single-passengers | solo evidence: Solo Prices
 - Carnival Conquest | 2028-09-04 | Cruise118 | https://www.cruise118.com/cruise-deals/single-passengers | solo evidence: Solo Prices
 - Carnival Conquest | 2027-01-25 | Cruise118 | https://www.cruise118.com/cruise-deals/single-passengers | solo evidence: Solo Prices
+- Norwegian Dawn | 2027-01-29 | Cruise118 | https://www.cruise118.com/cruise-deals/single-passengers | solo evidence: Solo Prices
 - Carnival Sunrise | 2027-02-06 | Cruise118 | https://www.cruise118.com/cruise-deals/single-passengers | solo evidence: Solo Prices
 - Carnival Conquest | 2027-02-15 | Cruise118 | https://www.cruise118.com/cruise-deals/single-passengers | solo evidence: Solo Prices
 - Carnival Elation | 2027-01-18 | Cruise118 | https://www.cruise118.com/cruise-deals/single-passengers | solo evidence: Solo Prices
@@ -59,7 +60,6 @@ None recorded.
 - Ambience | 2027-05-17 | Get That Cruise | https://www.getthatcruise.co.uk/ambassador/a12712 | solo evidence: Solo fare
 - Bolette | 2027-05-18 | Get That Cruise | https://www.getthatcruise.co.uk/fred-olsen/t2714 | solo evidence: Solo fare
 - Balmoral | 2027-05-18 | Get That Cruise | https://www.getthatcruise.co.uk/fred-olsen/l2713 | solo evidence: Solo fare
-- Ambition | 2027-05-24 | Get That Cruise | https://www.getthatcruise.co.uk/ambassador/a22711lv | solo evidence: Solo fare
 
 ## Solo articles requiring ship/date review
 - Solo Travelers | https://www.amawaterways.com/offers/solo-travelers | Solo wording found; ship/departure match needs manual checking.
@@ -98,16 +98,16 @@ None recorded.
 - Cruise Deal of the Week Explore Now | https://www.fredolsencruises.com/cruise-deals | Solo wording found; ship/departure match needs manual checking.
 - Fred Olsen Cruise Lines: 3 discovered links deferred by request limit.
 - Solo Cruise Holidays | https://www.friendshiptravel.com/holiday-type/cruise/ | Solo wording found; ship/departure match needs manual checking.
-- Houseparty: Group Holidays for Singles | https://www.friendshiptravel.com/holiday-type/houseparty/ | Solo wording found; ship/departure match needs manual checking.
 - New Year & Christmas Breaks for Singles | https://www.friendshiptravel.com/holiday-type/christmas-new-year/ | Solo wording found; ship/departure match needs manual checking.
+- Reading Holidays for Singles | https://www.friendshiptravel.com/holiday-type/reading-holidays/ | Solo wording found; ship/departure match needs manual checking.
 - Friendship Travel: 28 discovered links deferred by request limit.
 - Solo fares | https://www.getthatcruise.co.uk/cruises/solo-fares | Solo wording found; ship/departure match needs manual checking.
 - Read more :  Up to 40% solo discount | https://www.havilavoyages.com/en/offers/solo | Solo wording found; ship/departure match needs manual checking.
 - Holland America Line: 11 discovered links deferred by request limit.
 - Reduced single supplement | https://www.hurtigruten.com/en-us/deals/solo-travel | Solo wording found; ship/departure match needs manual checking.
+- Book limited-time offer | https://www.hurtigruten.com/en-us/deals/discount-norway-cruise | Solo wording found; ship/departure match needs manual checking.
 - Our Northern Lights Promise | https://www.hurtigruten.com/en-us/deals/northern-lights-promise | Solo wording found; ship/departure match needs manual checking.
-- All cruise offers | https://www.hurtigruten.com/en-us/deals | Solo wording found; ship/departure match needs manual checking.
-- Hurtigruten: 2 discovered links deferred by request limit.
+- Hurtigruten: 3 discovered links deferred by request limit.
 - Single cruises from Southampton | https://www.iglucruise.com:443/cruises/single/from-southampton | Solo wording found; ship/departure match needs manual checking.
 - All Cruise Deals | https://www.iglucruise.com:443/cruise-deals | Solo wording found; ship/departure match needs manual checking.
 - DEAL OF THE DAY! 
@@ -129,9 +129,9 @@ None recorded.
 - Military Appreciation Program | https://www.ncl.com/cruise-deals/military | Solo wording found; ship/departure match needs manual checking.
 - Norwegian Cruise Line: 8 discovered links deferred by request limit.
 - Last Minute Cruise Deals | https://www.oceanworldtravel.com/cruise-deals/last-minute/ | Solo wording found; ship/departure match needs manual checking.
-- View Deal | https://www.oceanworldtravel.com/cruises/2278519/greek-isles/ | Solo wording found; ship/departure match needs manual checking.
-- View Deal | https://www.oceanworldtravel.com/cruises/2340418/icons-of-the-mediterranean/ | Solo wording found; ship/departure match needs manual checking.
-- Ocean World Travel: 22 discovered links deferred by request limit.
+- 2027 Cruise Deals | https://www.oceanworldtravel.com/cruise-deals/2027-cruises/ | Solo wording found; ship/departure match needs manual checking.
+- 2028 Cruise Deals | https://www.oceanworldtravel.com/cruise-deals/2028-cruises/ | Solo wording found; ship/departure match needs manual checking.
+- Ocean World Travel: 23 discovered links deferred by request limit.
 - Odysia Cruise: 28 discovered links deferred by request limit.
 - Solo Cruises | https://www.panachecruises.com/en-us/latest-deals/solo-cruises | Solo wording found; ship/departure match needs manual checking.
 - Solo Supplement: All Offers | https://www.pgcruises.com/promotions/solo-supplement | Solo wording found; ship/departure match needs manual checking.
@@ -165,12 +165,12 @@ None recorded.
 - Dealz | https://travel-dealz.de/deal/ | Solo wording found; ship/departure match needs manual checking.
 - Luxuskreuzfahrten | https://travel-dealz.de/thema/luxuskreuzfahrten/ | Solo wording found; ship/departure match needs manual checking.
 - Flusskreuzfahrten | https://travel-dealz.de/thema/flusskreuzfahrten/ | Solo wording found; ship/departure match needs manual checking.
+- Explora II: 10 Nächte Luxuskreuzfahrt ab Rom über Sizilien, Malta & Tunesien im Januar 2027 | https://travel-dealz.de/deal/explora-ii-rom-malta-tunesien-jan27/ | Solo wording found; ship/departure match needs manual checking.
+- MS Compass Cara: 6 Nächte Flusskreuzfahrt auf der Donau von Passau ab 699€ p.P. (All-inclusive) | https://travel-dealz.de/deal/compasscara-donau-flusskreuzfahrt-2027/ | Solo wording found; ship/departure match needs manual checking.
+- MSC Black Friday Sale: Bis zu 30% Rabatt auf viele Kreuzfahrten sichern (Reisezeitraum bis Ende März 2028) | https://travel-dealz.de/deal/msc-black-friday-2026/ | Solo wording found; ship/departure match needs manual checking.
 - MSC Yacht Club: 8 Nächte Kiel → Teneriffa Kreuzfahrt für 1.729€ p.P. | https://travel-dealz.de/deal/msc-yacht-club-kiel-teneriffa/ | Solo wording found; ship/departure match needs manual checking.
 - MSC Preziosa: 7 Nächte Nordeuropa-Kreuzfahrten von Hamburg ab 505€ p.P. (inkl. Easy-Getränkepaket) | https://travel-dealz.de/deal/msc-preziosa-hamburg-easy-paket/ | Solo wording found; ship/departure match needs manual checking.
 - Celebrity Infinity: 11 Nächte Mittelmeer-Kreuzfahrten von Piräus ab 744€ p.P. | https://travel-dealz.de/deal/celebrityinfinity-mittelmeer-von-athen-2027/ | Solo wording found; ship/departure match needs manual checking.
-- MSC Lirica: 10 Nächte Adria, Griechenland & Ägypten ab 489€ p. P. | https://travel-dealz.de/ticker/491407/ | Solo wording found; ship/departure match needs manual checking.
-- Costa Serena: 19 Nächte Kreuzfahrt Transatlantik und Karibik von Barcelona nach Santo Domingo ab 855€ p.P. (Nov. 2027) | https://travel-dealz.de/deal/costaserena-barcelona-santo-domingo/ | Solo wording found; ship/departure match needs manual checking.
-- Costa Serena: 15 Nächte Mittelmeer-Kreuzfahrt von Civitavecchia ab 1.194€ p.P. (inkl. Griechenland-Steuer) | https://travel-dealz.de/deal/costa-serena-mittelmeer-civitavecchia/ | Solo wording found; ship/departure match needs manual checking.
 - Travel Dealz: 23 discovered links deferred by request limit.
 - Hosted Singles Cruises | https://www.VacationsToGo.com/login.cfm?retp=%2Fsingles%5Fcruises%2Ecfm | Solo wording found; ship/departure match needs manual checking.
 - Hosted Singles Cruises | https://www.vacationstogo.com/singles_newsletter.cfm | Solo wording found; ship/departure match needs manual checking.
@@ -199,12 +199,12 @@ No offers have been approved for publication by this report.
 
 ## Comparison and reliability
 Operational baseline passed: YES
-Consecutive baseline passes: 94/3
+Consecutive baseline passes: 95/3
 Three-run reliability test complete: YES
 Changes from previous run:
 - attempted: 63 (previous 63, change +0)
 - checked: 63 (previous 63, change +0)
 - blocked: 0 (previous 0, change +0)
 - failed: 0 (previous 0, change +0)
-- potential: 274 (previous 275, change -1)
+- potential: 276 (previous 274, change +2)
 Baseline uses 63 main sources; Problem Sources are excluded. It allows at most one blocked source and one other source failure. This does not verify offer accuracy.
