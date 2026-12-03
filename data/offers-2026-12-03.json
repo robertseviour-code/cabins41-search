@@ -4,8 +4,8 @@
   "sources_checked": 63,
   "sources_blocked": 0,
   "sources_failed": 0,
-  "qualified_candidates": 274,
-  "candidate_sailings": 274,
+  "qualified_candidates": 275,
+  "candidate_sailings": 275,
   "duplicate_check_required": false,
   "duplicate_sailings_excluded": 58,
   "existing_listings_status": {
@@ -329,6 +329,24 @@
       "prices_mentioned": [
         "£274",
         "£265"
+      ],
+      "durations_mentioned": [
+        "5 Nights"
+      ],
+      "classification": "qualified_for_manual_review",
+      "review_status": "needs_manual_check",
+      "warning": "Check the seller page and solo price before publishing."
+    },
+    {
+      "source_name": "Cruise118",
+      "source_id": 17,
+      "seller_url": "https://www.cruise118.com/cruise-deals/single-passengers",
+      "ship": "Norwegian Dawn",
+      "departure_date": "2027-01-29",
+      "solo_evidence": "Solo Prices",
+      "evidence": "Solo Prices From: £249 £249 Bahamas: Great Stirrup Cay Jacksonville | Freeport | Great Stirrup Cay | Nassau | Jacksonville 29 Jan 2027 5 Nights Norwegian Dawn Bahamas 29 Jan 2027 5 Nights Norwegian Dawn Bahamas Upgrade to Free at S | Sailing: Solo Prices From: £249 £249 Bahamas: Great Stirrup Cay Jacksonville | Freeport | Great Stirrup Cay | Nassau | Jacksonville 29 Jan 2027 5 Nights Norwegian Dawn Bahamas 29 Jan 2027 5 Nights Norwegian Dawn Bahamas Upgrade to Free at Sea from £249pp and receive Premium Beverages, Wi-Fi, Speciality Dining and more! Solo Prices From: £249 £249 View cruise CRUISE ONLY BOOK ONLINE Holiday ID: 051347",
+      "prices_mentioned": [
+        "£249"
       ],
       "durations_mentioned": [
         "5 Nights"
