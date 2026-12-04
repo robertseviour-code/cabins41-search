@@ -1,13 +1,13 @@
 {
   "date": "2026-12-04",
-  "sources_attempted": 3,
-  "sources_checked": 3,
+  "sources_attempted": 4,
+  "sources_checked": 4,
   "sources_blocked": 0,
   "sources_failed": 0,
-  "qualified_candidates": 0,
-  "candidate_sailings": 0,
+  "qualified_candidates": 4,
+  "candidate_sailings": 4,
   "duplicate_check_required": false,
-  "duplicate_sailings_excluded": 0,
+  "duplicate_sailings_excluded": 11,
   "existing_listings_status": {
     "status": "loaded",
     "url": "https://cabins41.com/",
@@ -16,7 +16,72 @@
   },
   "verified_offers": 0,
   "publication_status": "REVIEW ONLY - DO NOT AUTO-PUBLISH",
-  "offers": [],
+  "offers": [
+    {
+      "source_name": "Atlantis Reisen and Seereisen",
+      "source_id": 6,
+      "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende",
+      "ship": "AIDAcosma",
+      "departure_date": "2026-12-09",
+      "solo_evidence": "Zuschlag nur 10%",
+      "evidence": "naren & Madeira ab Gran Canaria 2 Deutschsprachig Inklusive Servicegebühr mit Flug buchbar ab 929 € Zuschlag nur 10% 7 Nächte an Bord der AIDAcosma 09. Dez. 2026 – 16. Dez. 2026 Kanaren Routenverlauf ansehen Gran Canaria → Santa Cruz de Tenerife Innenkabine ab 609 € Meerblickkabine ab 659 € Balkonkabine ab 769 € Suite Nicht verfügbar | Sailing: Kanaren & Madeira ab Gran Canaria 2 Deutschsprachig Inklusive Servicegebühr mit Flug buchbar ab 929 € Zuschlag nur 10% 7 Nächte an Bord der AIDAcosma 09. Dez. 2026 – 16. Dez. 2026 Kanaren Routenverlauf ansehen Gran Canaria → Santa Cruz de Tenerife Innenkabine ab 609 € Meerblickkabine ab 659 € Balkonkabine ab 769 € Suite Nicht verfügbar Zum Angebot",
+      "prices_mentioned": [],
+      "durations_mentioned": [
+        "7 Nächte"
+      ],
+      "classification": "qualified_for_manual_review",
+      "review_status": "needs_manual_check",
+      "warning": "Check the seller page and solo price before publishing."
+    },
+    {
+      "source_name": "Atlantis Reisen and Seereisen",
+      "source_id": 6,
+      "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende",
+      "ship": "Costa Smeralda",
+      "departure_date": "2026-12-10",
+      "solo_evidence": "Zuschlag nur 0%",
+      "evidence": "Atlantische Inselträume und Marokkanischer Zauber Inklusive Servicegebühr inkl. Flug Zuschlag nur 0% 7 Nächte an Bord der Costa Smeralda 10. Dez. 2026 – 17. Dez. 2026 Kanaren Routenverlauf ansehen Gran Canaria → Gran Canaria Innenkabine ab 699 € Meerblickkabine ab 799 € Balkonkabine ab 899 € Suite Nicht verfügbar Zum A | Sailing: Atlantische Inselträume und Marokkanischer Zauber Inklusive Servicegebühr inkl. Flug Zuschlag nur 0% 7 Nächte an Bord der Costa Smeralda 10. Dez. 2026 – 17. Dez. 2026 Kanaren Routenverlauf ansehen Gran Canaria → Gran Canaria Innenkabine ab 699 € Meerblickkabine ab 799 € Balkonkabine ab 899 € Suite Nicht verfügbar Zum Angebot",
+      "prices_mentioned": [],
+      "durations_mentioned": [
+        "7 Nächte"
+      ],
+      "classification": "qualified_for_manual_review",
+      "review_status": "needs_manual_check",
+      "warning": "Check the seller page and solo price before publishing."
+    },
+    {
+      "source_name": "Atlantis Reisen and Seereisen",
+      "source_id": 6,
+      "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende",
+      "ship": "Costa Smeralda",
+      "departure_date": "2027-01-08",
+      "solo_evidence": "Zuschlag nur 0%",
+      "evidence": "Atlantische Inselträume Inklusive Servicegebühr inkl. Flug Zuschlag nur 0% 7 Nächte an Bord der Costa Smeralda 08. Jan. 2027 – 15. Jan. 2027 Kanaren Routenverlauf ansehen Gran Canaria → Gran Canaria Innenkabine ab 699 € Meerblickkabine ab 799 € Balkonkabine ab 899 € Suite Nicht verfügbar Zum A | Sailing: Atlantische Inselträume Inklusive Servicegebühr inkl. Flug Zuschlag nur 0% 7 Nächte an Bord der Costa Smeralda 08. Jan. 2027 – 15. Jan. 2027 Kanaren Routenverlauf ansehen Gran Canaria → Gran Canaria Innenkabine ab 699 € Meerblickkabine ab 799 € Balkonkabine ab 899 € Suite Nicht verfügbar Zum Angebot",
+      "prices_mentioned": [],
+      "durations_mentioned": [
+        "7 Nächte"
+      ],
+      "classification": "qualified_for_manual_review",
+      "review_status": "needs_manual_check",
+      "warning": "Check the seller page and solo price before publishing."
+    },
+    {
+      "source_name": "Atlantis Reisen and Seereisen",
+      "source_id": 6,
+      "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende",
+      "ship": "Costa Smeralda",
+      "departure_date": "2027-01-29",
+      "solo_evidence": "Zuschlag nur 0%",
+      "evidence": "Inselträume im Atlantik Inklusive Servicegebühr inkl. Flug Zuschlag nur 0% 7 Nächte an Bord der Costa Smeralda 29. Jan. 2027 – 05. Feb. 2027 Kanaren Routenverlauf ansehen Gran Canaria → Gran Canaria Innenkabine ab 699 € Meerblickkabine ab 829 € Balkonkabine ab 879 € Suite Nicht verfügbar Zum A | Sailing: Inselträume im Atlantik Inklusive Servicegebühr inkl. Flug Zuschlag nur 0% 7 Nächte an Bord der Costa Smeralda 29. Jan. 2027 – 05. Feb. 2027 Kanaren Routenverlauf ansehen Gran Canaria → Gran Canaria Innenkabine ab 699 € Meerblickkabine ab 829 € Balkonkabine ab 879 € Suite Nicht verfügbar Zum Angebot",
+      "prices_mentioned": [],
+      "durations_mentioned": [
+        "7 Nächte"
+      ],
+      "classification": "qualified_for_manual_review",
+      "review_status": "needs_manual_check",
+      "warning": "Check the seller page and solo price before publishing."
+    }
+  ],
   "blocked_sources": [],
   "blocked_candidate_pages": [],
   "failed_sources": []
