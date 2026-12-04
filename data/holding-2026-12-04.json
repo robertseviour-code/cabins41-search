@@ -6830,6 +6830,19 @@
       "source_name": "Royal Caribbean",
       "checker_version": 21,
       "checked_at": "2026-12-04T02:49:13.926161+00:00"
+    },
+    "58": {
+      "status": "blocked",
+      "error": "HTTP Error 403: Forbidden",
+      "lead_snippets": [],
+      "lead_count": 0,
+      "candidate_pages": [],
+      "possible_offers": [],
+      "duplicates_excluded": [],
+      "blocked_candidate_pages": [],
+      "source_name": "Saga Cruises",
+      "checker_version": 21,
+      "checked_at": "2026-12-04T02:49:35.424622+00:00"
     }
   },
   "description": "Qualified solo offer candidates; not verified offers"
