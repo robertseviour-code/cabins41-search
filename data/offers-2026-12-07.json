@@ -1,13 +1,13 @@
 {
   "date": "2026-12-07",
-  "sources_attempted": 3,
-  "sources_checked": 3,
+  "sources_attempted": 4,
+  "sources_checked": 4,
   "sources_blocked": 0,
   "sources_failed": 0,
-  "qualified_candidates": 0,
-  "candidate_sailings": 0,
+  "qualified_candidates": 4,
+  "candidate_sailings": 4,
   "duplicate_check_required": false,
-  "duplicate_sailings_excluded": 0,
+  "duplicate_sailings_excluded": 12,
   "existing_listings_status": {
     "status": "loaded",
     "url": "https://cabins41.com/",
@@ -16,7 +16,72 @@
   },
   "verified_offers": 0,
   "publication_status": "REVIEW ONLY - DO NOT AUTO-PUBLISH",
-  "offers": [],
+  "offers": [
+    {
+      "source_name": "Atlantis Reisen and Seereisen",
+      "source_id": 6,
+      "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende",
+      "ship": "Costa Pacifica",
+      "departure_date": "2026-12-18",
+      "solo_evidence": "Zuschlag nur 0%",
+      "evidence": "iterrane Erlebnisreise: Kultur und Küstenzauber Inklusive Servicegebühr mit Flug buchbar ab 1.079 € Zuschlag nur 0% 7 Nächte an Bord der Costa Pacifica 18. Dez. 2026 – 25. Dez. 2026 Mittelmeer Routenverlauf ansehen Barcelona → Barcelona Innenkabine ab 569 € Meerblickkabine ab 679 € Balkonkabine ab 779 € Suite Nicht verfügbar Zum Ange | Sailing: Mediterrane Erlebnisreise: Kultur und Küstenzauber Inklusive Servicegebühr mit Flug buchbar ab 1.079 € Zuschlag nur 0% 7 Nächte an Bord der Costa Pacifica 18. Dez. 2026 – 25. Dez. 2026 Mittelmeer Routenverlauf ansehen Barcelona → Barcelona Innenkabine ab 569 € Meerblickkabine ab 679 € Balkonkabine ab 779 € Suite Nicht verfügbar Zum Angebot",
+      "prices_mentioned": [],
+      "durations_mentioned": [
+        "7 Nächte"
+      ],
+      "classification": "qualified_for_manual_review",
+      "review_status": "needs_manual_check",
+      "warning": "Check the seller page and solo price before publishing."
+    },
+    {
+      "source_name": "Atlantis Reisen and Seereisen",
+      "source_id": 6,
+      "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende",
+      "ship": "Costa Pacifica",
+      "departure_date": "2026-12-20",
+      "solo_evidence": "Zuschlag nur 0%",
+      "evidence": "Mediterrane Entdeckungsreise Inklusive Servicegebühr mit Flug buchbar ab 1.189 € Zuschlag nur 0% 7 Nächte an Bord der Costa Pacifica 20. Dez. 2026 – 27. Dez. 2026 Mittelmeer Routenverlauf ansehen Savona → Savona Innenkabine ab 599 € Meerblickkabine ab 749 € Balkonkabine ab 899 € Suite Nicht verfügbar Zum Angebot | Sailing: Mediterrane Entdeckungsreise Inklusive Servicegebühr mit Flug buchbar ab 1.189 € Zuschlag nur 0% 7 Nächte an Bord der Costa Pacifica 20. Dez. 2026 – 27. Dez. 2026 Mittelmeer Routenverlauf ansehen Savona → Savona Innenkabine ab 599 € Meerblickkabine ab 749 € Balkonkabine ab 899 € Suite Nicht verfügbar Zum Angebot",
+      "prices_mentioned": [],
+      "durations_mentioned": [
+        "7 Nächte"
+      ],
+      "classification": "qualified_for_manual_review",
+      "review_status": "needs_manual_check",
+      "warning": "Check the seller page and solo price before publishing."
+    },
+    {
+      "source_name": "Atlantis Reisen and Seereisen",
+      "source_id": 6,
+      "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende",
+      "ship": "Costa Toscana",
+      "departure_date": "2027-01-04",
+      "solo_evidence": "Zuschlag nur 0%",
+      "evidence": "e Entdeckungsreise: Kunst, Kultur und Kulinarik Inklusive Servicegebühr mit Flug buchbar ab 1.259 € Zuschlag nur 0% 7 Nächte an Bord der Costa Toscana 04. Jan. 2027 – 11. Jan. 2027 Mittelmeer Routenverlauf ansehen Barcelona → Barcelona Innenkabine ab 699 € Meerblickkabine ab 799 € Balkonkabine ab 879 € Suite Nicht verfügbar Zum Angeb | Sailing: Mediterrane Entdeckungsreise: Kunst, Kultur und Kulinarik Inklusive Servicegebühr mit Flug buchbar ab 1.259 € Zuschlag nur 0% 7 Nächte an Bord der Costa Toscana 04. Jan. 2027 – 11. Jan. 2027 Mittelmeer Routenverlauf ansehen Barcelona → Barcelona Innenkabine ab 699 € Meerblickkabine ab 799 € Balkonkabine ab 879 € Suite Nicht verfügbar Zum Angebot",
+      "prices_mentioned": [],
+      "durations_mentioned": [
+        "7 Nächte"
+      ],
+      "classification": "qualified_for_manual_review",
+      "review_status": "needs_manual_check",
+      "warning": "Check the seller page and solo price before publishing."
+    },
+    {
+      "source_name": "Atlantis Reisen and Seereisen",
+      "source_id": 6,
+      "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende",
+      "ship": "Costa Toscana",
+      "departure_date": "2027-01-05",
+      "solo_evidence": "Zuschlag nur 0%",
+      "evidence": "Mediterrane Entdeckungsreise Inklusive Servicegebühr Zuschlag nur 0% 7 Nächte an Bord der Costa Toscana 05. Jan. 2027 – 12. Jan. 2027 Mittelmeer Routenverlauf ansehen Palma de Mallorca → Palma de Mallorca Innenkabine ab 699 € Meerblickkabine ab 849 € Balkonkabine ab 929 € Suite Nicht ver | Sailing: Mediterrane Entdeckungsreise Inklusive Servicegebühr Zuschlag nur 0% 7 Nächte an Bord der Costa Toscana 05. Jan. 2027 – 12. Jan. 2027 Mittelmeer Routenverlauf ansehen Palma de Mallorca → Palma de Mallorca Innenkabine ab 699 € Meerblickkabine ab 849 € Balkonkabine ab 929 € Suite Nicht verfügbar Zum Angebot",
+      "prices_mentioned": [],
+      "durations_mentioned": [
+        "7 Nächte"
+      ],
+      "classification": "qualified_for_manual_review",
+      "review_status": "needs_manual_check",
+      "warning": "Check the seller page and solo price before publishing."
+    }
+  ],
   "blocked_sources": [],
   "blocked_candidate_pages": [],
   "failed_sources": []
