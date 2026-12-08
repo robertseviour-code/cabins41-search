@@ -6669,6 +6669,46 @@
       "source_name": "Royal Caribbean",
       "checker_version": 21,
       "checked_at": "2026-12-08T02:50:37.469042+00:00"
+    },
+    "58": {
+      "status": "checked",
+      "url": "https://travel.saga.co.uk/cruises",
+      "lead_snippets": [],
+      "lead_count": 0,
+      "candidate_pages": [
+        {
+          "url": "https://travel.saga.co.uk/cruises/ocean/the-saga-cruise-experience/solo-travellers",
+          "label": "Singles ocean cruises",
+          "keyword_count": 15,
+          "snippets": [
+            "Singles Cruises | 2026/2027 Singles Cruises for Over 50s No surcharges guaranteed For further peace of mind, once you have booked your cruise and we have confirmed your bookin",
+            "Singles Cruises | 2026/2027 Singles Cruises for Over 50s No surcharges guaranteed For further peace of mind, once you have booked your cruise and we have confirmed your booking, we guarantee not to incre",
+            "to MySaga Newsletter sign up Contact us Cruises Ocean Cruises The Saga Cruise Experience Solo travellers Call us on 0800 096 0079 to book We are CLOSED | We open at 9am Solo Traveller Cruises Find your boutique cruise Search Cruise type Ocean Cruise Cruise region",
+            "xperience Solo travellers Call us on 0800 096 0079 to book We are CLOSED | We open at 9am Solo Traveller Cruises Find your boutique cruise Search Cruise type Ocean Cruise Cruise region Any cruise region When Any month Guests 2 Our smaller ships are ideal for a sin",
+            "Cruise region Any cruise region When Any month Guests 2 Our smaller ships are ideal for a singles cruise Thinking about a singles cruise? You’ll experience the warmest of welcomes on our boutique ships. Both Spirit of Adventure and Spirit of Discovery are smaller,",
+            "When Any month Guests 2 Our smaller ships are ideal for a singles cruise Thinking about a singles cruise? You’ll experience the warmest of welcomes on our boutique ships. Both Spirit of Adventure and Spirit of Discovery are smaller, making it so easy to find your",
+            "you do not love it, we will happily refund you. Find out more Look forward to a sociable solo cruise Cruising on our ships is always a friendly experience, whether you’re going solo, or travelling with friends and want a single cabin to enjoy your own space. Y",
+            "s a friendly experience, whether you’re going solo, or travelling with friends and want a single cabin to enjoy your own space. You’re free to join in with as much or as little as you like on board. There’s a wide range of activities , and you’ll be invited to a"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        },
+        {
+          "url": "https://travel.saga.co.uk/cruises/ocean/ocean-cruise-deals",
+          "label": "Ocean cruise offers",
+          "keyword_count": 0,
+          "snippets": []
+        }
+      ],
+      "candidate_links_found": 2,
+      "candidate_links_deferred": 0,
+      "possible_offers": [],
+      "duplicates_excluded": [],
+      "blocked_candidate_pages": [],
+      "note": "Candidates require explicit solo offer wording, ship and departure date; prices still need manual verification.",
+      "source_name": "Saga Cruises",
+      "checker_version": 21,
+      "checked_at": "2026-12-08T02:51:04.029714+00:00"
     }
   },
   "description": "Qualified solo offer candidates; not verified offers"
