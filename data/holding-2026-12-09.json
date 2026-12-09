@@ -6118,6 +6118,41 @@
       "source_name": "Journey Latin America",
       "checker_version": 21,
       "checked_at": "2026-12-09T02:43:36.857850+00:00"
+    },
+    "37": {
+      "status": "checked",
+      "url": "https://www.kreuzfahrtberater.de/",
+      "lead_snippets": [],
+      "lead_count": 0,
+      "candidate_pages": [
+        {
+          "url": "https://www.kreuzfahrtberater.de/reedereien/costa-kreuzfahrten",
+          "label": "Costa Kreuzfahrten",
+          "keyword_count": 0,
+          "snippets": []
+        },
+        {
+          "url": "https://www.kreuzfahrtberater.de/karibik-vs-kanaren-kreuzfahrt",
+          "label": "weiterlesen",
+          "keyword_count": 0,
+          "snippets": []
+        },
+        {
+          "url": "https://www.kreuzfahrtberater.de/kreuzfahrt-mit-hund",
+          "label": "weiterlesen",
+          "keyword_count": 0,
+          "snippets": []
+        }
+      ],
+      "candidate_links_found": 62,
+      "candidate_links_deferred": 59,
+      "possible_offers": [],
+      "duplicates_excluded": [],
+      "blocked_candidate_pages": [],
+      "note": "Candidates require explicit solo offer wording, ship and departure date; prices still need manual verification.",
+      "source_name": "Kreuzfahrtberater",
+      "checker_version": 21,
+      "checked_at": "2026-12-09T02:44:01.336983+00:00"
     }
   },
   "description": "Qualified solo offer candidates; not verified offers"
