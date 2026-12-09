@@ -144,6 +144,91 @@
       "source_name": "Aquotic",
       "checker_version": 21,
       "checked_at": "2026-12-09T02:32:12.334189+00:00"
+    },
+    "6": {
+      "status": "checked",
+      "url": "https://www.seereisen.de/",
+      "lead_snippets": [],
+      "lead_count": 0,
+      "candidate_pages": [
+        {
+          "url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende",
+          "label": "Singles",
+          "keyword_count": 15,
+          "snippets": [
+            "n Cloudflare Turnstile und unsere Datenschutzerklärung . Home Kreuzfahrt Themen Singles & Alleinreisende Kreuzfahrten für Singles & Alleinreisende Reisen ganz ohne Kompromisse Kreuzfahrten für Singles & Alleinreisende Reisen ganz ohne Kompromisse Solo-Kreuzfahrten",
+            "utzerklärung . Home Kreuzfahrt Themen Singles & Alleinreisende Kreuzfahrten für Singles & Alleinreisende Reisen ganz ohne Kompromisse Kreuzfahrten für Singles & Alleinreisende Reisen ganz ohne Kompromisse Solo-Kreuzfahrten buchen Solo-Kreuzfahrten buchen Allein zu",
+            "rten für Singles & Alleinreisende Reisen ganz ohne Kompromisse Kreuzfahrten für Singles & Alleinreisende Reisen ganz ohne Kompromisse Solo-Kreuzfahrten buchen Solo-Kreuzfahrten buchen Allein zu reisen bedeutet maximale Freiheit Sie gestalten jeden Moment genau nac",
+            "en. Alleine reisen, gemeinsam Urlaub machen. Unser Service für Sie: Volle Transparenz bei Einzelkabinen Was viele Alleinreisende kennen: Begrenzte Verfügbarkeiten und oft schwer nachvollziehbare Zuschläge für Kabinen zur Alleinnutzung Wir machen für Sie transpare",
+            "insam Urlaub machen. Unser Service für Sie: Volle Transparenz bei Einzelkabinen Was viele Alleinreisende kennen: Begrenzte Verfügbarkeiten und oft schwer nachvollziehbare Zuschläge für Kabinen zur Alleinnutzung Wir machen für Sie transparent: Welche Kabinen verfüg",
+            "ng Wir machen für Sie transparent: Welche Kabinen verfügbar sind - speziell für Singles & Alleinreisende Welche Preise aktuell gelten - tagesaktuell und immer im besten Tarif Wie hoch der Einzelkabinenzuschlag ist - klar ausgewiesen und nachvollziehbar So sehen Si",
+            "isende Welche Preise aktuell gelten - tagesaktuell und immer im besten Tarif Wie hoch der Einzelkabinenzuschlag ist - klar ausgewiesen und nachvollziehbar So sehen Sie auf einen Blick, welche Angebote wirklich attraktiv sind, ohne versteckte Kosten oder aufwendige Recher",
+            "VIVA Cruises Celebrity Cruises Royal Caribbean Internat… Personenanzahl in Kabine Kinder Einzelkabinenzuschlag Egal max. 50% max. 40% max. 30% max. 20% max. 10% 0% Reisedauer Schiff Max. Anzahl Passagiere Abfahrtshafen Zwischenhafen Zielhafen Anreise Kabinen Reisethemen"
+          ]
+        },
+        {
+          "url": "https://www.seereisen.de/kreuzfahrt-termine/adventszauber-auf-der-elbe?startDates=2026-12-12%2C2026-12-16&uniqueTravelId=DV-261216-8-445-34_10106-4",
+          "label": "MS Sans Souci Adventszauber auf der Elbe Plantours Flusskreuzfahrten 4 Nächte 2 Reisetermine wählbar ab 12.12.2026 Getränkepaket Silber inklusive! Aussen  p.P. ab  749 € 499  €",
+          "keyword_count": 0,
+          "snippets": []
+        },
+        {
+          "url": "https://www.seereisen.de/kreuzfahrt-termine/msc-preziosa-metropolen?startDates=2027-01-03%2C2027-01-03%2C2027-01-10%2C2027-01-10%2C2027-01-17%2C2027-01-17%2C2027-01-24%2C2027-01-24%2C2027-01-31%2C2027-01-31%2C2027-02-28%2C2027-02-28%2C2027-03-07%2C2027-03-07%2C2027-03-14%2C2027-03-14%2C2027-03-21%2C2027-03-21%2C2027-03-28%2C2027-03-28%2C2027-04-04%2C2027-04-04%2C2027-04-11%2C2027-04-11%2C2027-04-18%2C2027-04-18&uniqueTravelId=DV-270117-15-118-21_12-7",
+          "label": "MSC Preziosa Metropolen MSC Cruises 7 Nächte 13 Reisetermine wählbar ab 03.01.2027   p.P. ab  399  €",
+          "keyword_count": 0,
+          "snippets": []
+        }
+      ],
+      "candidate_links_found": 83,
+      "candidate_links_deferred": 80,
+      "possible_offers": [],
+      "duplicates_excluded": [
+        {
+          "ship": "Costa Smeralda",
+          "departure_date": "2026-12-13",
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende"
+        },
+        {
+          "ship": "Costa Smeralda",
+          "departure_date": "2026-12-14",
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende"
+        },
+        {
+          "ship": "Costa Smeralda",
+          "departure_date": "2027-01-17",
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende"
+        },
+        {
+          "ship": "Costa Smeralda",
+          "departure_date": "2027-01-18",
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende"
+        },
+        {
+          "ship": "Costa Smeralda",
+          "departure_date": "2027-01-25",
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende"
+        },
+        {
+          "ship": "Norwegian Epic",
+          "departure_date": "2026-12-13",
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende"
+        },
+        {
+          "ship": "Costa Smeralda",
+          "departure_date": "2027-02-01",
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende"
+        },
+        {
+          "ship": "Costa Smeralda",
+          "departure_date": "2027-01-31",
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende"
+        }
+      ],
+      "blocked_candidate_pages": [],
+      "note": "Candidates require explicit solo offer wording, ship and departure date; prices still need manual verification.",
+      "source_name": "Atlantis Reisen and Seereisen",
+      "checker_version": 21,
+      "checked_at": "2026-12-09T02:32:48.550834+00:00"
     }
   },
   "description": "Qualified solo offer candidates; not verified offers"
