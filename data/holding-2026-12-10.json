@@ -6603,6 +6603,61 @@
       "source_name": "P and O Cruises",
       "checker_version": 21,
       "checked_at": "2026-12-10T02:45:42.794052+00:00"
+    },
+    "48": {
+      "status": "checked",
+      "url": "https://www.panachecruises.com/en-gb/latest-deals/solo-cruises",
+      "lead_snippets": [
+        "Solo Cruises | Panache Cruises Solo Cruises Solo Deals Solo Cruise FAQs Close View Deals Home > Solo Cruises Solo Cruises As cruise holidays have become increasingly popula",
+        "Solo Cruises | Panache Cruises Solo Cruises Solo Deals Solo Cruise FAQs Close View Deals Home > Solo Cruises Solo Cruises As cruise holidays have become increasingly popular, with the industry booming, s",
+        "Solo Cruises | Panache Cruises Solo Cruises Solo Deals Solo Cruise FAQs Close View Deals Home > Solo Cruises Solo Cruises As cruise holidays have become increasingly popular, with the industry booming, so have the",
+        "Solo Cruises | Panache Cruises Solo Cruises Solo Deals Solo Cruise FAQs Close View Deals Home > Solo Cruises Solo Cruises As cruise holidays have become increasingly popular, with the industry booming, so have the number of so",
+        "ruises | Panache Cruises Solo Cruises Solo Deals Solo Cruise FAQs Close View Deals Home > Solo Cruises Solo Cruises As cruise holidays have become increasingly popular, with the industry booming, so have the number of solo travellers opting to take to the seas a",
+        "che Cruises Solo Cruises Solo Deals Solo Cruise FAQs Close View Deals Home > Solo Cruises Solo Cruises As cruise holidays have become increasingly popular, with the industry booming, so have the number of solo travellers opting to take to the seas alone. If you",
+        "lidays have become increasingly popular, with the industry booming, so have the number of solo travellers opting to take to the seas alone. If you want to experience an ocean, river or expedition cruise but you're anxious about taking the leap on your own, don't wo",
+        "your own, don't worry! Find out more - call a Connoisseur on 0161 513 8200 today! Our top solo cruise deals What are Solo Cruises? As cruise holidays have become increasingly popular, with the industry booming, so have the number of solo travellers opting to ta"
+      ],
+      "lead_count": 19,
+      "candidate_pages": [
+        {
+          "url": "https://www.panachecruises.com/en-us/latest-deals/solo-cruises",
+          "label": "Solo Cruises",
+          "keyword_count": 43,
+          "snippets": [
+            "Solo Cruises | Panache Cruises Solo Cruises Solo cruise vacations are becoming a popular travel choice for American travelers looking for relaxation and adventure. One of t",
+            "Solo Cruises | Panache Cruises Solo Cruises Solo cruise vacations are becoming a popular travel choice for American travelers looking for relaxation and adventure. One of the biggest benefits of taking a",
+            "Solo Cruises | Panache Cruises Solo Cruises Solo cruise vacations are becoming a popular travel choice for American travelers looking for relaxation and adventure. One of the biggest benefits of taking a solo cruise",
+            "n travelers looking for relaxation and adventure. One of the biggest benefits of taking a solo cruise is freedom of choice. Traveling alone allows you to create your own schedule, whether that means spending the day at the spa, reading in the observation lounge",
+            "while exploring new destinations in a safe and well-organized environment. For first-time solo travelers in the US, cruise vacations offer convenience, with accommodations, dining and entertainment all included in one package. This reduces any stress around planni",
+            "ws you to focus on enjoying the cruise. Many major cruise lines now cater specifically to solo cruisers, offering single-occupancy cabins, social meet-ups and group activities. These features make it easy to connect with other travelers if you so choose, while st",
+            "th other travelers if you so choose, while still enjoying your personal space. Overall, a solo cruise vacation provides a great way to travel safely and confidently for those you enjoy your own company as well as those who seek travel companions and social oppo",
+            "those who seek travel companions and social opportunities. Here's a selection of our top solo deals What sort of solo cruises are available? In the past, there were very few cruise vacations options, but in today’s travel-friendly world you have so many diffe"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        },
+        {
+          "url": "https://www.panachecruises.com/en-us/solo-cruises/deals",
+          "label": "Solo Deals",
+          "keyword_count": 0,
+          "snippets": []
+        },
+        {
+          "url": "https://www.panachecruises.com/en-us/solo-cruises/faqs",
+          "label": "Solo Cruise FAQs",
+          "keyword_count": 0,
+          "snippets": []
+        }
+      ],
+      "candidate_links_found": 3,
+      "candidate_links_deferred": 0,
+      "possible_offers": [],
+      "duplicates_excluded": [],
+      "blocked_candidate_pages": [],
+      "note": "Candidates require explicit solo offer wording, ship and departure date; prices still need manual verification.",
+      "source_name": "Panache Cruises",
+      "checker_version": 21,
+      "checked_at": "2026-12-10T02:46:05.971473+00:00"
     }
   },
   "description": "Qualified solo offer candidates; not verified offers"
