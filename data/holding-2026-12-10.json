@@ -144,6 +144,152 @@
       "source_name": "Aquotic",
       "checker_version": 21,
       "checked_at": "2026-12-10T02:32:11.149812+00:00"
+    },
+    "6": {
+      "status": "checked",
+      "url": "https://www.seereisen.de/",
+      "lead_snippets": [],
+      "lead_count": 0,
+      "candidate_pages": [
+        {
+          "url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende",
+          "label": "Singles",
+          "keyword_count": 15,
+          "snippets": [
+            "n Cloudflare Turnstile und unsere Datenschutzerklärung . Home Kreuzfahrt Themen Singles & Alleinreisende Kreuzfahrten für Singles & Alleinreisende Reisen ganz ohne Kompromisse Kreuzfahrten für Singles & Alleinreisende Reisen ganz ohne Kompromisse Solo-Kreuzfahrten",
+            "utzerklärung . Home Kreuzfahrt Themen Singles & Alleinreisende Kreuzfahrten für Singles & Alleinreisende Reisen ganz ohne Kompromisse Kreuzfahrten für Singles & Alleinreisende Reisen ganz ohne Kompromisse Solo-Kreuzfahrten buchen Solo-Kreuzfahrten buchen Allein zu",
+            "rten für Singles & Alleinreisende Reisen ganz ohne Kompromisse Kreuzfahrten für Singles & Alleinreisende Reisen ganz ohne Kompromisse Solo-Kreuzfahrten buchen Solo-Kreuzfahrten buchen Allein zu reisen bedeutet maximale Freiheit Sie gestalten jeden Moment genau nac",
+            "en. Alleine reisen, gemeinsam Urlaub machen. Unser Service für Sie: Volle Transparenz bei Einzelkabinen Was viele Alleinreisende kennen: Begrenzte Verfügbarkeiten und oft schwer nachvollziehbare Zuschläge für Kabinen zur Alleinnutzung Wir machen für Sie transpare",
+            "insam Urlaub machen. Unser Service für Sie: Volle Transparenz bei Einzelkabinen Was viele Alleinreisende kennen: Begrenzte Verfügbarkeiten und oft schwer nachvollziehbare Zuschläge für Kabinen zur Alleinnutzung Wir machen für Sie transparent: Welche Kabinen verfüg",
+            "ng Wir machen für Sie transparent: Welche Kabinen verfügbar sind - speziell für Singles & Alleinreisende Welche Preise aktuell gelten - tagesaktuell und immer im besten Tarif Wie hoch der Einzelkabinenzuschlag ist - klar ausgewiesen und nachvollziehbar So sehen Si",
+            "isende Welche Preise aktuell gelten - tagesaktuell und immer im besten Tarif Wie hoch der Einzelkabinenzuschlag ist - klar ausgewiesen und nachvollziehbar So sehen Sie auf einen Blick, welche Angebote wirklich attraktiv sind, ohne versteckte Kosten oder aufwendige Recher",
+            "VIVA Cruises Celebrity Cruises Royal Caribbean Internat… Personenanzahl in Kabine Kinder Einzelkabinenzuschlag Egal max. 50% max. 40% max. 30% max. 20% max. 10% 0% Reisedauer Schiff Max. Anzahl Passagiere Abfahrtshafen Zwischenhafen Zielhafen Anreise Kabinen Reisethemen"
+          ]
+        },
+        {
+          "url": "https://www.seereisen.de/kreuzfahrten/britische-inseln",
+          "label": "Britische Inseln",
+          "keyword_count": 0,
+          "snippets": []
+        },
+        {
+          "url": "https://www.seereisen.de/kreuzfahrten-island",
+          "label": "Island",
+          "keyword_count": 1,
+          "snippets": [
+            "Plantours Flusskreuzfahr… Sea Cloud Cruises VIVA Cruises Personenanzahl in Kabine Kinder Einzelkabinenzuschlag Reisedauer Schiff Max. Anzahl Passagiere Abfahrtshafen Zwischenhafen Zielhafen Anreise Kabinen Reisethemen Inklusivleistungen Preis pro Person Bordsprache Lädt"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        }
+      ],
+      "candidate_links_found": 84,
+      "candidate_links_deferred": 81,
+      "possible_offers": [
+        {
+          "source_name": "Atlantis Reisen and Seereisen",
+          "source_id": 6,
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende",
+          "ship": "Costa Smeralda",
+          "departure_date": "2027-01-15",
+          "solo_evidence": "Zuschlag nur 0%",
+          "evidence": "Atlantische Inselwelten und marokkanische Küsten Inklusive Servicegebühr inkl. Flug Zuschlag nur 0% 7 Nächte an Bord der Costa Smeralda 15. Jan. 2027 – 22. Jan. 2027 Kanaren Routenverlauf ansehen Gran Canaria → Gran Canaria Innenkabine ab 749 € Meerblickkabine ab 849 € Balkonkabine ab 949 € Suite Nicht verfügbar Zum A | Sailing: Atlantische Inselwelten und marokkanische Küsten Inklusive Servicegebühr inkl. Flug Zuschlag nur 0% 7 Nächte an Bord der Costa Smeralda 15. Jan. 2027 – 22. Jan. 2027 Kanaren Routenverlauf ansehen Gran Canaria → Gran Canaria Innenkabine ab 749 € Meerblickkabine ab 849 € Balkonkabine ab 949 € Suite Nicht verfügbar Zum Angebot",
+          "prices_mentioned": [],
+          "durations_mentioned": [
+            "7 Nächte"
+          ],
+          "classification": "qualified_for_manual_review",
+          "review_status": "needs_manual_check",
+          "warning": "Check the seller page and solo price before publishing."
+        }
+      ],
+      "duplicates_excluded": [
+        {
+          "ship": "Costa Smeralda",
+          "departure_date": "2026-12-13",
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende"
+        },
+        {
+          "ship": "Costa Smeralda",
+          "departure_date": "2026-12-14",
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende"
+        },
+        {
+          "ship": "Costa Smeralda",
+          "departure_date": "2027-01-17",
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende"
+        },
+        {
+          "ship": "Costa Smeralda",
+          "departure_date": "2027-01-18",
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende"
+        },
+        {
+          "ship": "Costa Smeralda",
+          "departure_date": "2027-01-25",
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende"
+        },
+        {
+          "ship": "Costa Smeralda",
+          "departure_date": "2027-02-01",
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende"
+        },
+        {
+          "ship": "Costa Smeralda",
+          "departure_date": "2027-01-31",
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende"
+        },
+        {
+          "ship": "Costa Smeralda",
+          "departure_date": "2026-12-21",
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende"
+        },
+        {
+          "ship": "Costa Smeralda",
+          "departure_date": "2026-12-20",
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende"
+        },
+        {
+          "ship": "Costa Pacifica",
+          "departure_date": "2026-12-18",
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende"
+        },
+        {
+          "ship": "Costa Pacifica",
+          "departure_date": "2026-12-20",
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende"
+        },
+        {
+          "ship": "AIDAblu",
+          "departure_date": "2026-12-13",
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende"
+        },
+        {
+          "ship": "Costa Smeralda",
+          "departure_date": "2026-12-17",
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende"
+        },
+        {
+          "ship": "Costa Smeralda",
+          "departure_date": "2027-01-08",
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende"
+        },
+        {
+          "ship": "Costa Toscana",
+          "departure_date": "2027-01-05",
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende"
+        },
+        {
+          "ship": "Costa Smeralda",
+          "departure_date": "2027-01-29",
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende"
+        }
+      ],
+      "blocked_candidate_pages": [],
+      "note": "Candidates require explicit solo offer wording, ship and departure date; prices still need manual verification.",
+      "source_name": "Atlantis Reisen and Seereisen",
+      "checker_version": 21,
+      "checked_at": "2026-12-10T02:32:49.230246+00:00"
     }
   },
   "description": "Qualified solo offer candidates; not verified offers"
