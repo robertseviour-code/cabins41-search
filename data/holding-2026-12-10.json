@@ -958,6 +958,59 @@
       "source_name": "Cruise118",
       "checker_version": 21,
       "checked_at": "2026-12-10T02:36:43.782621+00:00"
+    },
+    "18": {
+      "status": "checked",
+      "url": "https://www.cruisebooking.com/",
+      "lead_snippets": [
+        "eBooking.com offers cruise vacation options to suit everyone’s lifestyle and budget. From single travelers to larger families, from luxury to budget-friendly, from shorter cruises to a world cruise. Whether it’s a family getaway, a honeymoon, a river cruise, or a lu",
+        "Grand Turk Cruise Port Guide: Where Ships Dock & What to Do Is Regent Seven Seas Good for Solo Travelers? 2027 Solo... Costa Fascinosa Cabins to Avoid | Full List by Deck Carnival Mardi Gras Cabins to Avoid Which Norwegian Breakaway Cabins Should You Avoid? Carniv"
+      ],
+      "lead_count": 3,
+      "candidate_pages": [
+        {
+          "url": "https://www.cruisebooking.com/articles/regent-seven-seas-cruise-tips/regent-seven-seas-solo-travelers-guide",
+          "label": "Is Regent Seven Seas Good for Solo Travelers? 2027 Solo...",
+          "keyword_count": 45,
+          "snippets": [
+            "Is Regent Seven Seas Good for Solo Travelers? (2027 Guide) Get Exclusive Cruise Deals on Cyber Monday! Find a cruise and book cruises direct - no booking fee! Price Drop Top 10 By Destination By Departure",
+            "ruise Booking Cruise Articles Regent Seven Seas Cruise Tips Is Regent Seven Seas Good for Solo Travelers? 2027 Solo Cruise Guide? Is Regent Seven Seas Good for Solo Travelers? 2027 Solo Cruise Guide? Discover why Regent Seven Seas suits solo travelers: all-inclusi",
+            "Articles Regent Seven Seas Cruise Tips Is Regent Seven Seas Good for Solo Travelers? 2027 Solo Cruise Guide? Is Regent Seven Seas Good for Solo Travelers? 2027 Solo Cruise Guide? Discover why Regent Seven Seas suits solo travelers: all-inclusive fares, included",
+            "Seven Seas Good for Solo Travelers? 2027 Solo Cruise Guide? Is Regent Seven Seas Good for Solo Travelers? 2027 Solo Cruise Guide? Discover why Regent Seven Seas suits solo travelers: all-inclusive fares, included excursions, small ships, spacious suites & reduced",
+            "olo Travelers? 2027 Solo Cruise Guide? Is Regent Seven Seas Good for Solo Travelers? 2027 Solo Cruise Guide? Discover why Regent Seven Seas suits solo travelers: all-inclusive fares, included excursions, small ships, spacious suites & reduced solo supplements.",
+            "eas Good for Solo Travelers? 2027 Solo Cruise Guide? Discover why Regent Seven Seas suits solo travelers: all-inclusive fares, included excursions, small ships, spacious suites & reduced solo supplements. By CruiseBooking.com Editorial Team Updated on: November 30",
+            "30, 2026 Share this on: Yes, Regent Seven Seas is one of the best luxury cruise lines for solo travelers. A suite, dining, drinks, Wi-Fi, gratuities and unlimited shore excursions are included in every fare . Ships normally carry only 496 to 822 passengers. Solo m",
+            "496 to 822 passengers. Solo member need to pay 200% of the per-person fare, but Regent’s Single Supplement offer a special cuts that to 0–50% extra on select 2027 sailings. If Regent still sounds like the right fit despite these caveats, our rundown of the top reaso"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        },
+        {
+          "url": "https://www.cruisebooking.com/cruise-deals/cruise-deal-of-the-week",
+          "label": "Deal of the Week",
+          "keyword_count": 0,
+          "snippets": []
+        },
+        {
+          "url": "https://www.cruisebooking.com/cruise-deals",
+          "label": "Find Lowest \r\n                             Cruise Deals \r\n                             CruiseBooking finds you the best cruise deals available online",
+          "keyword_count": 1,
+          "snippets": [
+            "Deals Vegans Cruise Deals Police Discounts Cruise Deals Grand Voyages Cruise Deals Hosted Singles Cruise Deals Firefighters Discounts Cruise Deals New Year Cruise Deals Black Friday Cruise Deals Travel Tuesday Cruise Deals Women's Day Cruise Deals St. Patrick's Da"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        }
+      ],
+      "candidate_links_found": 46,
+      "candidate_links_deferred": 43,
+      "possible_offers": [],
+      "duplicates_excluded": [],
+      "blocked_candidate_pages": [],
+      "note": "Candidates require explicit solo offer wording, ship and departure date; prices still need manual verification.",
+      "source_name": "CruiseBooking",
+      "checker_version": 21,
+      "checked_at": "2026-12-10T02:37:05.968860+00:00"
     }
   },
   "description": "Qualified solo offer candidates; not verified offers"
