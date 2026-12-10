@@ -1,8 +1,8 @@
 {
   "date": "2026-12-10",
-  "sources_attempted": 34,
+  "sources_attempted": 35,
   "sources_checked": 34,
-  "sources_blocked": 0,
+  "sources_blocked": 1,
   "sources_failed": 0,
   "qualified_candidates": 285,
   "candidate_sailings": 285,
@@ -4887,7 +4887,12 @@
       "extraction_basis": "Ship, departure date and soloFrom in the same structured sailing record."
     }
   ],
-  "blocked_sources": [],
+  "blocked_sources": [
+    {
+      "source": "Ocean World Travel",
+      "reason": "HTTP Error 403: Forbidden"
+    }
+  ],
   "blocked_candidate_pages": [],
   "failed_sources": []
 }
