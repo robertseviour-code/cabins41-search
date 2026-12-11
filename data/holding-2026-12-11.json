@@ -140,6 +140,170 @@
       "source_name": "Aquotic",
       "checker_version": 21,
       "checked_at": "2026-12-11T00:46:26.382077+00:00"
+    },
+    "6": {
+      "status": "checked",
+      "url": "https://www.seereisen.de/",
+      "lead_snippets": [],
+      "lead_count": 0,
+      "candidate_pages": [
+        {
+          "url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende",
+          "label": "Singles",
+          "keyword_count": 15,
+          "snippets": [
+            "n Cloudflare Turnstile und unsere Datenschutzerklärung . Home Kreuzfahrt Themen Singles & Alleinreisende Kreuzfahrten für Singles & Alleinreisende Reisen ganz ohne Kompromisse Kreuzfahrten für Singles & Alleinreisende Reisen ganz ohne Kompromisse Solo-Kreuzfahrten",
+            "utzerklärung . Home Kreuzfahrt Themen Singles & Alleinreisende Kreuzfahrten für Singles & Alleinreisende Reisen ganz ohne Kompromisse Kreuzfahrten für Singles & Alleinreisende Reisen ganz ohne Kompromisse Solo-Kreuzfahrten buchen Solo-Kreuzfahrten buchen Allein zu",
+            "rten für Singles & Alleinreisende Reisen ganz ohne Kompromisse Kreuzfahrten für Singles & Alleinreisende Reisen ganz ohne Kompromisse Solo-Kreuzfahrten buchen Solo-Kreuzfahrten buchen Allein zu reisen bedeutet maximale Freiheit Sie gestalten jeden Moment genau nac",
+            "en. Alleine reisen, gemeinsam Urlaub machen. Unser Service für Sie: Volle Transparenz bei Einzelkabinen Was viele Alleinreisende kennen: Begrenzte Verfügbarkeiten und oft schwer nachvollziehbare Zuschläge für Kabinen zur Alleinnutzung Wir machen für Sie transpare",
+            "insam Urlaub machen. Unser Service für Sie: Volle Transparenz bei Einzelkabinen Was viele Alleinreisende kennen: Begrenzte Verfügbarkeiten und oft schwer nachvollziehbare Zuschläge für Kabinen zur Alleinnutzung Wir machen für Sie transparent: Welche Kabinen verfüg",
+            "ng Wir machen für Sie transparent: Welche Kabinen verfügbar sind - speziell für Singles & Alleinreisende Welche Preise aktuell gelten - tagesaktuell und immer im besten Tarif Wie hoch der Einzelkabinenzuschlag ist - klar ausgewiesen und nachvollziehbar So sehen Si",
+            "isende Welche Preise aktuell gelten - tagesaktuell und immer im besten Tarif Wie hoch der Einzelkabinenzuschlag ist - klar ausgewiesen und nachvollziehbar So sehen Sie auf einen Blick, welche Angebote wirklich attraktiv sind, ohne versteckte Kosten oder aufwendige Recher",
+            "VIVA Cruises Celebrity Cruises Royal Caribbean Internat… Personenanzahl in Kabine Kinder Einzelkabinenzuschlag Egal max. 50% max. 40% max. 30% max. 20% max. 10% 0% Reisedauer Schiff Max. Anzahl Passagiere Abfahrtshafen Zwischenhafen Zielhafen Anreise Kabinen Reisethemen"
+          ]
+        },
+        {
+          "url": "https://www.seereisen.de/kreuzfahrt-termine/aidacosma-mediterrane-schaetze-mit-korsika?startDates=2027-05-01%2C2027-05-15%2C2027-05-29%2C2027-06-12%2C2027-06-26%2C2027-07-10%2C2027-07-24%2C2027-08-07%2C2027-08-21%2C2027-09-04%2C2027-09-18%2C2027-10-02%2C2027-10-16%2C2027-10-30&uniqueTravelId=DV-270529-1-505-10-7&pmc=INDAI%2CVARIOAI%2CCLAAI%2CPAUAI%2CCOMAI",
+          "label": "AIDAcosma Mediterrane Schätze mit Korsika AIDA Cruises 7 Nächte 14 Reisetermine wählbar ab 01.05.2027 Inklusive Getränkepaket ALL IN  inkl. Flug  p.P. ab  1.450  €",
+          "keyword_count": 0,
+          "snippets": []
+        },
+        {
+          "url": "https://www.seereisen.de/kreuzfahrt-termine/amsterdam-das-ijsselmeer-zur-tulpenzeit-1?startDates=2027-03-21%2C2027-03-31%2C2027-04-04%2C2027-04-08%2C2027-04-12%2C2027-04-23&uniqueTravelId=DV-270321-8-507-29_36_10106-4",
+          "label": "MS LADY DILETTA Amsterdam & das Ijsselmeer zur Tulpenzeit Plantours Flusskreuzfahrten 4 Nächte 6 Reisetermine wählbar ab 21.03.2027 Getränkepaket Silber inklusive Aussen  p.P. ab  659  €",
+          "keyword_count": 1,
+          "snippets": [
+            "bean Internat… Sea Cloud Cruises TUI Cruises VIVA Cruises Personenanzahl in Kabine Kinder Einzelkabinenzuschlag Reisedauer Schiff Max. Anzahl Passagiere Abfahrtshafen Zwischenhafen Zielhafen Anreise Kabinen Reisethemen Inklusivleistungen Preis pro Person Bordsprache Lädt"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        }
+      ],
+      "candidate_links_found": 83,
+      "candidate_links_deferred": 80,
+      "possible_offers": [
+        {
+          "source_name": "Atlantis Reisen and Seereisen",
+          "source_id": 6,
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende",
+          "ship": "AIDAcosma",
+          "departure_date": "2026-12-16",
+          "solo_evidence": "Zuschlag nur 10%",
+          "evidence": "Kanaren & Madeira ab Teneriffa Deutschsprachig Inklusive Servicegebühr mit Flug buchbar ab 909 € Zuschlag nur 10% 7 Nächte an Bord der AIDAcosma 16. Dez. 2026 – 23. Dez. 2026 Kanaren Routenverlauf ansehen Santa Cruz de Tenerife → Santa Cruz de Tenerife Innenkabine ab 589 € Meerblickkabine Nicht verfügbar Balkonkabine ab 809 € Suite | Sailing: Kanaren & Madeira ab Teneriffa Deutschsprachig Inklusive Servicegebühr mit Flug buchbar ab 909 € Zuschlag nur 10% 7 Nächte an Bord der AIDAcosma 16. Dez. 2026 – 23. Dez. 2026 Kanaren Routenverlauf ansehen Santa Cruz de Tenerife → Santa Cruz de Tenerife Innenkabine ab 589 € Meerblickkabine Nicht verfügbar Balkonkabine ab 809 € Suite Nicht verfügbar Zum Angebot",
+          "prices_mentioned": [],
+          "durations_mentioned": [
+            "7 Nächte"
+          ],
+          "classification": "qualified_for_manual_review",
+          "review_status": "needs_manual_check",
+          "warning": "Check the seller page and solo price before publishing."
+        },
+        {
+          "source_name": "Atlantis Reisen and Seereisen",
+          "source_id": 6,
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende",
+          "ship": "AIDAblu",
+          "departure_date": "2027-01-03",
+          "solo_evidence": "Zuschlag nur 20%",
+          "evidence": "Kanaren & Madeira Deutschsprachig Inklusive Servicegebühr mit Flug buchbar ab 1.214 € Zuschlag nur 20% 7 Nächte an Bord der AIDAblu 03. Jan. 2027 – 10. Jan. 2027 Kanaren Routenverlauf ansehen Gran Canaria → Gran Canaria Innenkabine ab 689 € Meerblickkabine ab 919 € Balkonkabine ab 1.039 € Suite ab 2.630 € Zum Angebot | Sailing: Kanaren & Madeira Deutschsprachig Inklusive Servicegebühr mit Flug buchbar ab 1.214 € Zuschlag nur 20% 7 Nächte an Bord der AIDAblu 03. Jan. 2027 – 10. Jan. 2027 Kanaren Routenverlauf ansehen Gran Canaria → Gran Canaria Innenkabine ab 689 € Meerblickkabine ab 919 € Balkonkabine ab 1.039 € Suite ab 2.630 € Zum Angebot",
+          "prices_mentioned": [],
+          "durations_mentioned": [
+            "7 Nächte"
+          ],
+          "classification": "qualified_for_manual_review",
+          "review_status": "needs_manual_check",
+          "warning": "Check the seller page and solo price before publishing."
+        },
+        {
+          "source_name": "Atlantis Reisen and Seereisen",
+          "source_id": 6,
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende",
+          "ship": "AIDAnova",
+          "departure_date": "2027-02-06",
+          "solo_evidence": "Zuschlag nur 20%",
+          "evidence": "Metropolen ab Hamburg Deutschsprachig Inklusive Servicegebühr mit Flug buchbar ab 1.359 € Zuschlag nur 20% 7 Nächte an Bord der AIDAnova 06. Feb. 2027 – 13. Feb. 2027 Nordeuropa Routenverlauf ansehen Hamburg → Hamburg Innenkabine ab 789 € Meerblickkabine Nicht verfügbar Balkonkabine ab 1.219 € Suite ab 1.999 € Zum Angebot | Sailing: Metropolen ab Hamburg Deutschsprachig Inklusive Servicegebühr mit Flug buchbar ab 1.359 € Zuschlag nur 20% 7 Nächte an Bord der AIDAnova 06. Feb. 2027 – 13. Feb. 2027 Nordeuropa Routenverlauf ansehen Hamburg → Hamburg Innenkabine ab 789 € Meerblickkabine Nicht verfügbar Balkonkabine ab 1.219 € Suite ab 1.999 € Zum Angebot",
+          "prices_mentioned": [],
+          "durations_mentioned": [
+            "7 Nächte"
+          ],
+          "classification": "qualified_for_manual_review",
+          "review_status": "needs_manual_check",
+          "warning": "Check the seller page and solo price before publishing."
+        },
+        {
+          "source_name": "Atlantis Reisen and Seereisen",
+          "source_id": 6,
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende",
+          "ship": "MSC Euribia",
+          "departure_date": "2027-01-10",
+          "solo_evidence": "Zuschlag nur 0%",
+          "evidence": "Mediterranes Wundermeer-Abenteuer Inklusive Servicegebühr Zuschlag nur 0% 7 Nächte an Bord der MSC Euribia 10. Jan. 2027 – 17. Jan. 2027 Mittelmeer Routenverlauf ansehen Marseille → Marseille Innenkabine Nicht verfügbar Meerblickkabine Nicht verfügbar Balkonkabine ab 823 € Suite Nicht verfügb | Sailing: Mediterranes Wundermeer-Abenteuer Inklusive Servicegebühr Zuschlag nur 0% 7 Nächte an Bord der MSC Euribia 10. Jan. 2027 – 17. Jan. 2027 Mittelmeer Routenverlauf ansehen Marseille → Marseille Innenkabine Nicht verfügbar Meerblickkabine Nicht verfügbar Balkonkabine ab 823 € Suite Nicht verfügbar Zum Angebot",
+          "prices_mentioned": [],
+          "durations_mentioned": [
+            "7 Nächte"
+          ],
+          "classification": "qualified_for_manual_review",
+          "review_status": "needs_manual_check",
+          "warning": "Check the seller page and solo price before publishing."
+        }
+      ],
+      "duplicates_excluded": [
+        {
+          "ship": "Costa Smeralda",
+          "departure_date": "2027-01-25",
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende"
+        },
+        {
+          "ship": "Costa Smeralda",
+          "departure_date": "2026-12-14",
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende"
+        },
+        {
+          "ship": "Costa Smeralda",
+          "departure_date": "2027-01-17",
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende"
+        },
+        {
+          "ship": "Costa Smeralda",
+          "departure_date": "2027-01-18",
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende"
+        },
+        {
+          "ship": "Costa Smeralda",
+          "departure_date": "2027-01-31",
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende"
+        },
+        {
+          "ship": "Costa Smeralda",
+          "departure_date": "2027-02-01",
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende"
+        },
+        {
+          "ship": "Costa Pacifica",
+          "departure_date": "2026-12-18",
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende"
+        },
+        {
+          "ship": "Costa Pacifica",
+          "departure_date": "2026-12-20",
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende"
+        },
+        {
+          "ship": "Costa Toscana",
+          "departure_date": "2027-01-05",
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende"
+        },
+        {
+          "ship": "Costa Toscana",
+          "departure_date": "2027-01-04",
+          "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende"
+        }
+      ],
+      "blocked_candidate_pages": [],
+      "note": "Candidates require explicit solo offer wording, ship and departure date; prices still need manual verification.",
+      "source_name": "Atlantis Reisen and Seereisen",
+      "checker_version": 21,
+      "checked_at": "2026-12-11T00:47:03.014545+00:00"
     }
   },
   "description": "Qualified solo offer candidates; not verified offers"
