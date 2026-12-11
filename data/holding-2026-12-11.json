@@ -6969,6 +6969,77 @@
       "source_name": "Phoenix Reisen",
       "checker_version": 21,
       "checked_at": "2026-12-11T01:02:34.523645+00:00"
+    },
+    "53": {
+      "status": "checked",
+      "url": "https://en.ponant.com",
+      "lead_snippets": [
+        "all the offers Early booking bonus -30% Early booking bonus -25% Early booking bonus -20% Solo travellers Solo travellers Solo travellers: all the offers Solo travellers Solo supplement 0% Solo supplement 15% Solo supplement 25% Solo supplement 50% Current offers C",
+        "arly booking bonus -30% Early booking bonus -25% Early booking bonus -20% Solo travellers Solo travellers Solo travellers: all the offers Solo travellers Solo supplement 0% Solo supplement 15% Solo supplement 25% Solo supplement 50% Current offers Current offers Cu",
+        "us -30% Early booking bonus -25% Early booking bonus -20% Solo travellers Solo travellers Solo travellers: all the offers Solo travellers Solo supplement 0% Solo supplement 15% Solo supplement 25% Solo supplement 50% Current offers Current offers Current offers : a",
+        "Early booking bonus -20% Solo travellers Solo travellers Solo travellers: all the offers Solo travellers Solo supplement 0% Solo supplement 15% Solo supplement 25% Solo supplement 50% Current offers Current offers Current offers : all the offers Festive offer Spec"
+      ],
+      "lead_count": 4,
+      "candidate_pages": [
+        {
+          "url": "https://en.ponant.com/solo-travellers",
+          "label": "Solo travellers: all the offers",
+          "keyword_count": 11,
+          "snippets": [
+            "Solo travellers | PONANT Go to main content Go to footer Go to search Voyages By destinations New and exclusive All our new departures and exclusive journeys Polar regions Arc",
+            "all the offers Early booking bonus -30% Early booking bonus -25% Early booking bonus -20% Solo travellers Solo travellers Solo travellers: all the offers Solo travellers Solo supplement 0% Solo supplement 15% Solo supplement 25% Solo supplement 50% Current offers C",
+            "arly booking bonus -30% Early booking bonus -25% Early booking bonus -20% Solo travellers Solo travellers Solo travellers: all the offers Solo travellers Solo supplement 0% Solo supplement 15% Solo supplement 25% Solo supplement 50% Current offers Current offers Cu",
+            "us -30% Early booking bonus -25% Early booking bonus -20% Solo travellers Solo travellers Solo travellers: all the offers Solo travellers Solo supplement 0% Solo supplement 15% Solo supplement 25% Solo supplement 50% Current offers Current offers Current offers : a",
+            "Early booking bonus -20% Solo travellers Solo travellers Solo travellers: all the offers Solo travellers Solo supplement 0% Solo supplement 15% Solo supplement 25% Solo supplement 50% Current offers Current offers Current offers : all the offers Festive offer Spec",
+            "Request a quote Menu Market Search Account Need help ? Need help ? Request a quote Home / Solo Travellers Back Solo travellers: all the offers Scroll down Travelling alone? Enjoy the elegance and space of a double stateroom at a special rate for single occupancy. D",
+            "Market Search Account Need help ? Need help ? Request a quote Home / Solo Travellers Back Solo travellers: all the offers Scroll down Travelling alone? Enjoy the elegance and space of a double stateroom at a special rate for single occupancy. Depending on the cruis",
+            "ravelling alone? Enjoy the elegance and space of a double stateroom at a special rate for single occupancy. Depending on the cruise, the single supplement applied will be 50%, 25% or 15%, and it is even waived on many departures*. Travelling alone? Enjoy the eleganc"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        },
+        {
+          "url": "https://en.ponant.com/solo-travellers/solo-supplement-25",
+          "label": "Solo supplement 25%",
+          "keyword_count": 10,
+          "snippets": [
+            "all the offers Early booking bonus -30% Early booking bonus -25% Early booking bonus -20% Solo travellers Solo travellers Solo travellers: all the offers Solo travellers Solo supplement 0% Solo supplement 15% Solo supplement 25% Solo supplement 50% Current offers C",
+            "arly booking bonus -30% Early booking bonus -25% Early booking bonus -20% Solo travellers Solo travellers Solo travellers: all the offers Solo travellers Solo supplement 0% Solo supplement 15% Solo supplement 25% Solo supplement 50% Current offers Current offers Cu",
+            "us -30% Early booking bonus -25% Early booking bonus -20% Solo travellers Solo travellers Solo travellers: all the offers Solo travellers Solo supplement 0% Solo supplement 15% Solo supplement 25% Solo supplement 50% Current offers Current offers Current offers : a",
+            "Early booking bonus -20% Solo travellers Solo travellers Solo travellers: all the offers Solo travellers Solo supplement 0% Solo supplement 15% Solo supplement 25% Solo supplement 50% Current offers Current offers Current offers : all the offers Festive offer Spec",
+            "Request a quote Menu Market Search Account Need help ? Need help ? Request a quote Home / Solo Travellers / Solo Supplement 25 Back Solo supplement 25% Scroll down For any stateroom or suite booked for single occupancy on the cruises listed below, the single supple",
+            "Supplement 25 Back Solo supplement 25% Scroll down For any stateroom or suite booked for single occupancy on the cruises listed below, the single supplement is only 25%*. For any stateroom or suite booked for single occupancy on the cruises listed below, the single",
+            "n For any stateroom or suite booked for single occupancy on the cruises listed below, the single supplement is only 25%*. For any stateroom or suite booked for single occupancy on the cruises listed below, the single supplement is only 25%*. Destinations : All Depart",
+            "s listed below, the single supplement is only 25%*. For any stateroom or suite booked for single occupancy on the cruises listed below, the single supplement is only 25%*. Destinations : All Departures : All Durations : All Filters 1 20 cruises Emblematic Antarctica"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        },
+        {
+          "url": "https://en.ponant.com/solo-travellers/solo-supplement-50",
+          "label": "Solo supplement 50%",
+          "keyword_count": 6,
+          "snippets": [
+            "all the offers Early booking bonus -30% Early booking bonus -25% Early booking bonus -20% Solo travellers Solo travellers Solo travellers: all the offers Solo travellers Solo supplement 0% Solo supplement 15% Solo supplement 25% Solo supplement 50% Current offers C",
+            "arly booking bonus -30% Early booking bonus -25% Early booking bonus -20% Solo travellers Solo travellers Solo travellers: all the offers Solo travellers Solo supplement 0% Solo supplement 15% Solo supplement 25% Solo supplement 50% Current offers Current offers Cu",
+            "us -30% Early booking bonus -25% Early booking bonus -20% Solo travellers Solo travellers Solo travellers: all the offers Solo travellers Solo supplement 0% Solo supplement 15% Solo supplement 25% Solo supplement 50% Current offers Current offers Current offers : a",
+            "Early booking bonus -20% Solo travellers Solo travellers Solo travellers: all the offers Solo travellers Solo supplement 0% Solo supplement 15% Solo supplement 25% Solo supplement 50% Current offers Current offers Current offers : all the offers Festive offer Spec",
+            "Request a quote Menu Market Search Account Need help ? Need help ? Request a quote Home / Solo Travellers / Solo Supplement 50 Back Solo supplement 50% Scroll down Travel solo to numerous destinations with the “50% solo supplement” offer*. Eligible cruises are deta",
+            "removed at any time without prior notice. Other restrictions may apply. See more voyages Solo travellers See details *This offer does not apply to the Owner’s Suite. Back to top Contacts We are here to listen to your requests and respond to them by email or phone."
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        }
+      ],
+      "candidate_links_found": 5,
+      "candidate_links_deferred": 2,
+      "possible_offers": [],
+      "duplicates_excluded": [],
+      "blocked_candidate_pages": [],
+      "note": "Candidates require explicit solo offer wording, ship and departure date; prices still need manual verification.",
+      "source_name": "PONANT",
+      "checker_version": 21,
+      "checked_at": "2026-12-11T01:03:00.586067+00:00"
     }
   },
   "description": "Qualified solo offer candidates; not verified offers"
