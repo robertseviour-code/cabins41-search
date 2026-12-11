@@ -1,11 +1,11 @@
 {
   "date": "2026-12-11",
-  "sources_attempted": 49,
-  "sources_checked": 49,
+  "sources_attempted": 50,
+  "sources_checked": 50,
   "sources_blocked": 0,
   "sources_failed": 0,
-  "qualified_candidates": 294,
-  "candidate_sailings": 294,
+  "qualified_candidates": 295,
+  "candidate_sailings": 295,
   "duplicate_check_required": false,
   "duplicate_sailings_excluded": 41,
   "existing_listings_status": {
@@ -17,6 +17,22 @@
   "verified_offers": 0,
   "publication_status": "REVIEW ONLY - DO NOT AUTO-PUBLISH",
   "offers": [
+    {
+      "source_name": "Travel Dealz",
+      "source_id": 61,
+      "seller_url": "https://travel-dealz.de/deal/aidadiva-karibik-12-2026/",
+      "ship": "AIDAdiva",
+      "departure_date": "2026-12-12",
+      "solo_evidence": "Solo fare",
+      "evidence": "AIDAdiva 2026-12-12 Solo fare: Alleinreisende kommen diesmal zum Zug: Für sie kostet die Innenkabine ab 1.949€ | Sailing: AIDAdiva 2026-12-12 Solo fare: Alleinreisende kommen diesmal zum Zug: Für sie kostet die Innenkabine ab 1.949€",
+      "prices_mentioned": [],
+      "durations_mentioned": [],
+      "classification": "qualified_for_manual_review",
+      "review_status": "needs_manual_check",
+      "warning": "Check the seller page and solo price before publishing.",
+      "extraction_basis": "Single article opening offer plus explicit departure statement.",
+      "article_offer_evidence": "Die AIDAdiva ist in der kommenden Wintersaison wieder in der Karibik ab La Romana im Einsatz. Die Reise mit Abfahrt am 12. Dezember 2026 ist einschließlich Flug ab/bis Düsseldorf und Transfers in der Innenkabine derzeit ab 1.749€ pro Person buchbar. Für die Außenkabine zahlt ihr 1.849€, für eine Balkonkabine 2.099€ (jeweils pro Person bei Doppelbelegung). Mit All-inclusive im Tarif CLASSIC ALL IN beginnen die Preise bei 2.219€ pro Person. Auch Alleinreisende kommen diesmal zum Zug: Für sie kostet die Innenkabine ab 1.949€ und damit nur rund 11 Prozent mehr als der Preis pro Person bei Doppelbelegung. Abflüge ab Frankfurt sind gegen einen Aufpreis von 350€ pro Person möglich, ab Berlin gegen 650€ pro Person. Die günstigsten Preise gelten im Tarif LIGHT des Aktionsangebots Black Week - Last Minute . Dabei bucht ihr eine Garantiekabine, die konkrete Kabine teilt AIDA zu."
+    },
     {
       "source_name": "Atlantis Reisen and Seereisen",
       "source_id": 6,
