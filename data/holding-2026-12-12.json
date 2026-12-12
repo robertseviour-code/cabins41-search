@@ -6553,6 +6553,19 @@
       "source_name": "Norwegian Cruise Line",
       "checker_version": 21,
       "checked_at": "2026-12-12T02:44:31.409986+00:00"
+    },
+    "44": {
+      "status": "blocked",
+      "error": "HTTP Error 403: Forbidden",
+      "lead_snippets": [],
+      "lead_count": 0,
+      "candidate_pages": [],
+      "possible_offers": [],
+      "duplicates_excluded": [],
+      "blocked_candidate_pages": [],
+      "source_name": "Ocean World Travel",
+      "checker_version": 21,
+      "checked_at": "2026-12-12T02:44:52.966709+00:00"
     }
   },
   "description": "Qualified solo offer candidates; not verified offers"
