@@ -1346,6 +1346,64 @@
       "source_name": "Fjord Line",
       "checker_version": 21,
       "checked_at": "2026-12-12T02:39:54.371399+00:00"
+    },
+    "28": {
+      "status": "checked",
+      "url": "https://www.fredolsencruises.com/",
+      "lead_snippets": [
+        "Close Find your cruise Cruises Collections Last Minute Cruises 2027 Cruises 2028 Cruises Solo Traveller Cruises Grand Voyage Cruises Mediterranean Fly Cruise First Cruises Winter Cruises Northern Lights Cruises Christmas Cruises Search All Cruises Long Cruises UK",
+        "e brochure Where we sail from Order a brochure 2027 World Cruise with Japan Find out more Solo Traveller Cruises Discover More Northern Lights Cruises Read More Mediterranean Fly Cruises Read More 2027 cruises Find out more Winter Sun Cruises Find out more Search",
+        "te Cruises Discover our on last minute deals Find out more Fly Cruise Deals Discover More Solo Traveller Offers Find out more Explore our 2027 cruises A taste of Spain & Portugal, prices from £1,149pp Tulip Season in the Netherlands, prices from £949pp Iconic Isla",
+        "uise × Find your cruise Cruises Collections Last Minute Cruises 2027 Cruises 2028 Cruises Solo Traveller Cruises Grand Voyage Cruises Mediterranean Fly Cruise First Cruises Winter Cruises Northern Lights Cruises Christmas Cruises Search All Cruises Long Cruises UK",
+        "inter Warmth L2701 Sail from Southampton Balmoral 06 Jan 2027 14 nights Available Offers: Solo traveller offer available From £1,449 pp Belgium Mini Cruise S2701 Sail from Southampton Borealis 18 Jan 2027 3 nights Available Offers: Cabin Upgrade Available 1 more o",
+        "pan & Hawaii S2702 Sail from Southampton Borealis 21 Jan 2027 98 nights Available Offers: Solo traveller offer available From £13,499 pp Hawaii, Japan & the Wonders of Asia S2702S1 Sail from Southampton Borealis 21 Jan 2027 58 nights Available Offers: Solo travell"
+      ],
+      "lead_count": 13,
+      "candidate_pages": [
+        {
+          "url": "https://www.fredolsencruises.com/cruise-deals/singles",
+          "label": "Solo Traveller Cruises Discover More",
+          "keyword_count": 35,
+          "snippets": [
+            "Singles Cruises, 2027 & 2028 | Solo Cruise Deals Skip to Keys Main content Alt + Shift + S Shortcut Keys Show or hide shortcuts Alt + Shift + 0 Homepage Alt + Shift + 1 Ocean",
+            "Singles Cruises, 2027 & 2028 | Solo Cruise Deals Skip to Keys Main content Alt + Shift + S Shortcut Keys Show or hide shortcuts Alt + Shift + 0 Homepage Alt + Shift + 1 Ocean Cruises Alt + Shift + P Des",
+            "Close Find your cruise Cruises Collections Last Minute Cruises 2027 Cruises 2028 Cruises Solo Traveller Cruises Grand Voyage Cruises Mediterranean Fly Cruise First Cruises Winter Cruises Northern Lights Cruises Christmas Cruises Search All Cruises Long Cruises UK",
+            "e brochure Where we sail from Order a brochure 2027 World Cruise with Japan Find out more Solo Traveller Cruises Discover More Northern Lights Cruises Read More Mediterranean Fly Cruises Read More 2027 cruises Find out more Winter Sun Cruises Find out more Search",
+            "te Cruises Discover our on last minute deals Find out more Fly Cruise Deals Discover More Solo Traveller Offers Find out more Explore our 2027 cruises A taste of Spain & Portugal, prices from £1,149pp Tulip Season in the Netherlands, prices from £949pp Iconic Isla",
+            "uise × Find your cruise Cruises Collections Last Minute Cruises 2027 Cruises 2028 Cruises Solo Traveller Cruises Grand Voyage Cruises Mediterranean Fly Cruise First Cruises Winter Cruises Northern Lights Cruises Christmas Cruises Search All Cruises Long Cruises UK"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        },
+        {
+          "url": "https://www.fredolsencruises.com/cruises?DeparturePort=Fly%20Cruise&Offer=Coach%20Transfers&Offer=Solo%20Traveller&Offer=Free%20Flight%2Fs&Offer=£150%20On%20Board%20Credit&Offer=£25%20On%20Board%20Credit&Offer=£50%20On%20Board%20Credit",
+          "error": "'ascii' codec can't encode character '\\xa3' in position 117: ordinal not in range(128)"
+        },
+        {
+          "url": "https://www.fredolsencruises.com/cruising-information/cruising-solo",
+          "label": "Singles Cruise Information",
+          "keyword_count": 51,
+          "snippets": [
+            "Singles Cruise Information | Solo Travelling Skip to Keys Main content Alt + Shift + S Shortcut Keys Show or hide shortcuts Alt + Shift + 0 Homepage Alt + Shift + 1 Ocean Cru",
+            "Singles Cruise Information | Solo Travelling Skip to Keys Main content Alt + Shift + S Shortcut Keys Show or hide shortcuts Alt + Shift + 0 Homepage Alt + Shift + 1 Ocean Cruises Alt + Shift + P Destinati",
+            "Close Find your cruise Cruises Collections Last Minute Cruises 2027 Cruises 2028 Cruises Solo Traveller Cruises Grand Voyage Cruises Mediterranean Fly Cruise First Cruises Winter Cruises Northern Lights Cruises Christmas Cruises Search All Cruises Long Cruises UK",
+            "e brochure Where we sail from Order a brochure 2027 World Cruise with Japan Find out more Solo Traveller Cruises Discover More Northern Lights Cruises Read More Mediterranean Fly Cruises Read More 2027 cruises Find out more Winter Sun Cruises Find out more Search",
+            "te Cruises Discover our on last minute deals Find out more Fly Cruise Deals Discover More Solo Traveller Offers Find out more Explore our 2027 cruises A taste of Spain & Portugal, prices from £1,149pp Tulip Season in the Netherlands, prices from £949pp Iconic Isla",
+            "uise × Find your cruise Cruises Collections Last Minute Cruises 2027 Cruises 2028 Cruises Solo Traveller Cruises Grand Voyage Cruises Mediterranean Fly Cruise First Cruises Winter Cruises Northern Lights Cruises Christmas Cruises Search All Cruises Long Cruises UK"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        }
+      ],
+      "candidate_links_found": 6,
+      "candidate_links_deferred": 3,
+      "possible_offers": [],
+      "duplicates_excluded": [],
+      "blocked_candidate_pages": [],
+      "note": "Candidates require explicit solo offer wording, ship and departure date; prices still need manual verification.",
+      "source_name": "Fred Olsen Cruise Lines",
+      "checker_version": 21,
+      "checked_at": "2026-12-12T02:40:18.580306+00:00"
     }
   },
   "description": "Qualified solo offer candidates; not verified offers"
