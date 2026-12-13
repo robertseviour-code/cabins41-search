@@ -453,6 +453,19 @@
       "source_name": "Celestyal Cruises",
       "checker_version": 21,
       "checked_at": "2026-12-13T02:34:45.205831+00:00"
+    },
+    "12": {
+      "status": "failed",
+      "error": "HTTP Error 503: Service Unavailable",
+      "lead_snippets": [],
+      "lead_count": 0,
+      "candidate_pages": [],
+      "possible_offers": [],
+      "duplicates_excluded": [],
+      "blocked_candidate_pages": [],
+      "source_name": "Costa Cruises",
+      "checker_version": 21,
+      "checked_at": "2026-12-13T02:36:10.116651+00:00"
     }
   },
   "description": "Qualified solo offer candidates; not verified offers"
