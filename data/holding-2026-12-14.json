@@ -7279,6 +7279,73 @@
       "source_name": "Travel Dealz",
       "checker_version": 21,
       "checked_at": "2026-12-14T02:51:55.011640+00:00"
+    },
+    "63": {
+      "status": "checked",
+      "url": "https://www.VacationsToGo.com/",
+      "lead_snippets": [
+        "e & Land Tours Expedition Cruises Family-Friendly Cruises Grand Voyages Honeymoons Hosted Singles Cruises Inaugural Cruises Luxury Cruises Special Needs Theme Cruises Weddings World Cruises Groups How Group Cruises Work Group Discounts & Deals Company Meetings Frie",
+        "tings Friends and Family Incentives for Employees Organizations and Associations Weddings Singles Cruises Hosted Singles Cruises Cruises with a Low Single Supplement Newsletter We are closed for our year-end employee party and will re-open tomorrow. Happy Holidays!",
+        "y Incentives for Employees Organizations and Associations Weddings Singles Cruises Hosted Singles Cruises Cruises with a Low Single Supplement Newsletter We are closed for our year-end employee party and will re-open tomorrow. Happy Holidays! 90-Day Ticker The worl",
+        "tions and Associations Weddings Singles Cruises Hosted Singles Cruises Cruises with a Low Single Supplement Newsletter We are closed for our year-end employee party and will re-open tomorrow. Happy Holidays! 90-Day Ticker The world's best last-minute cruise markdowns",
+        "acations To Go Reviews Our Newsletters Cruises River Cruises Tours Resorts Safaris Hosted Singles Cruises Newsletter Archive Site Info Privacy Policy Site Map Terms & Conditions Careers with Vacations To Go ❘ Site feedback Copyright © 2026 by Vacations To Go. All r"
+      ],
+      "lead_count": 5,
+      "candidate_pages": [
+        {
+          "url": "https://www.VacationsToGo.com/login.cfm?retp=%2Fsingles%5Fcruises%2Ecfm",
+          "label": "Hosted Singles Cruises",
+          "keyword_count": 5,
+          "snippets": [
+            "e & Land Tours Expedition Cruises Family-Friendly Cruises Grand Voyages Honeymoons Hosted Singles Cruises Inaugural Cruises Luxury Cruises Special Needs Theme Cruises Weddings World Cruises Groups How Group Cruises Work Group Discounts & Deals Company Meetings Frie",
+            "tings Friends and Family Incentives for Employees Organizations and Associations Weddings Singles Cruises Hosted Singles Cruises Cruises with a Low Single Supplement Newsletter We are closed for our year-end employee party and will re-open tomorrow. Happy Holidays!",
+            "y Incentives for Employees Organizations and Associations Weddings Singles Cruises Hosted Singles Cruises Cruises with a Low Single Supplement Newsletter We are closed for our year-end employee party and will re-open tomorrow. Happy Holidays! Please register below",
+            "tions and Associations Weddings Singles Cruises Hosted Singles Cruises Cruises with a Low Single Supplement Newsletter We are closed for our year-end employee party and will re-open tomorrow. Happy Holidays! Please register below to see our specials now Established i",
+            "acations To Go Reviews Our Newsletters Cruises River Cruises Tours Resorts Safaris Hosted Singles Cruises Newsletter Archive Site Info Privacy Policy Site Map Terms & Conditions Careers with Vacations To Go ❘ Site feedback Copyright © 2026 by Vacations To Go. All r"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        },
+        {
+          "url": "https://www.VacationsToGo.com/group_discount_cruises.cfm",
+          "label": "Group Discounts & Deals",
+          "keyword_count": 5,
+          "snippets": [
+            "e & Land Tours Expedition Cruises Family-Friendly Cruises Grand Voyages Honeymoons Hosted Singles Cruises Inaugural Cruises Luxury Cruises Special Needs Theme Cruises Weddings World Cruises Groups How Group Cruises Work Group Discounts & Deals Company Meetings Frie",
+            "tings Friends and Family Incentives for Employees Organizations and Associations Weddings Singles Cruises Hosted Singles Cruises Cruises with a Low Single Supplement Newsletter We are closed for our year-end employee party and will re-open tomorrow. Happy Holidays!",
+            "y Incentives for Employees Organizations and Associations Weddings Singles Cruises Hosted Singles Cruises Cruises with a Low Single Supplement Newsletter We are closed for our year-end employee party and will re-open tomorrow. Happy Holidays! 90-Day Ticker The worl",
+            "tions and Associations Weddings Singles Cruises Hosted Singles Cruises Cruises with a Low Single Supplement Newsletter We are closed for our year-end employee party and will re-open tomorrow. Happy Holidays! 90-Day Ticker The world's best last-minute cruise markdowns",
+            "acations To Go Reviews Our Newsletters Cruises River Cruises Tours Resorts Safaris Hosted Singles Cruises Newsletter Archive Site Info Privacy Policy Site Map Terms & Conditions Careers with Vacations To Go ❘ Site feedback Copyright © 2026 by Vacations To Go. All r"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        },
+        {
+          "url": "https://www.VacationsToGo.com/singles_discounts.cfm",
+          "label": "Singles",
+          "keyword_count": 7,
+          "snippets": [
+            "e & Land Tours Expedition Cruises Family-Friendly Cruises Grand Voyages Honeymoons Hosted Singles Cruises Inaugural Cruises Luxury Cruises Special Needs Theme Cruises Weddings World Cruises Groups How Group Cruises Work Group Discounts & Deals Company Meetings Frie",
+            "tings Friends and Family Incentives for Employees Organizations and Associations Weddings Singles Cruises Hosted Singles Cruises Cruises with a Low Single Supplement Newsletter We are closed for our year-end employee party and will re-open tomorrow. Happy Holidays!",
+            "y Incentives for Employees Organizations and Associations Weddings Singles Cruises Hosted Singles Cruises Cruises with a Low Single Supplement Newsletter We are closed for our year-end employee party and will re-open tomorrow. Happy Holidays! 90-Day Ticker The worl",
+            "tions and Associations Weddings Singles Cruises Hosted Singles Cruises Cruises with a Low Single Supplement Newsletter We are closed for our year-end employee party and will re-open tomorrow. Happy Holidays! 90-Day Ticker The world's best last-minute cruise markdowns",
+            "gle supplements, use the Find a Bargain box on the left. Cruise lines generally charge a \"single supplement\" to passengers traveling solo. From the cruise line's perspective, what they are selling is cabin space, and if there are two or more people in a cabin, they s",
+            "es to identify the lowest single supplements for our customers. In some cases, there's no single supplement at all. Call us at 800-338-4962 or inquire about a cruise here . Open Mon-Fri 7am to 11pm, Sat 8am to 8pm, Sun 8am to 10pm, U.S. Central Time Our office is ope",
+            "acations To Go Reviews Our Newsletters Cruises River Cruises Tours Resorts Safaris Hosted Singles Cruises Newsletter Archive Site Info Privacy Policy Site Map Terms & Conditions Careers with Vacations To Go ❘ Site feedback Copyright © 2026 by Vacations To Go. All r"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        }
+      ],
+      "candidate_links_found": 6,
+      "candidate_links_deferred": 3,
+      "possible_offers": [],
+      "duplicates_excluded": [],
+      "blocked_candidate_pages": [],
+      "note": "Candidates require explicit solo offer wording, ship and departure date; prices still need manual verification.",
+      "source_name": "Vacations To Go",
+      "checker_version": 21,
+      "checked_at": "2026-12-14T02:52:18.882822+00:00"
     }
   },
   "description": "Qualified solo offer candidates; not verified offers"
