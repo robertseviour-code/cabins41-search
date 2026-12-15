@@ -1,9 +1,9 @@
 {
   "date": "2026-12-15",
-  "sources_attempted": 29,
+  "sources_attempted": 30,
   "sources_checked": 29,
   "sources_blocked": 0,
-  "sources_failed": 0,
+  "sources_failed": 1,
   "qualified_candidates": 282,
   "candidate_sailings": 282,
   "duplicate_check_required": false,
@@ -4861,5 +4861,10 @@
   ],
   "blocked_sources": [],
   "blocked_candidate_pages": [],
-  "failed_sources": []
+  "failed_sources": [
+    {
+      "source": "Iglu Cruise",
+      "reason": "HTTP Error 504: Gateway Time-out"
+    }
+  ]
 }

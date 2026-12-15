@@ -6224,6 +6224,19 @@
       "source_name": "HX Expeditions",
       "checker_version": 21,
       "checked_at": "2026-12-15T02:42:45.779691+00:00"
+    },
+    "35": {
+      "status": "failed",
+      "error": "HTTP Error 504: Gateway Time-out",
+      "lead_snippets": [],
+      "lead_count": 0,
+      "candidate_pages": [],
+      "possible_offers": [],
+      "duplicates_excluded": [],
+      "blocked_candidate_pages": [],
+      "source_name": "Iglu Cruise",
+      "checker_version": 21,
+      "checked_at": "2026-12-15T02:44:39.308857+00:00"
     }
   },
   "description": "Qualified solo offer candidates; not verified offers"
