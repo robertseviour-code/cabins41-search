@@ -6255,6 +6255,41 @@
       "source_name": "Journey Latin America",
       "checker_version": 21,
       "checked_at": "2026-12-15T02:45:01.031434+00:00"
+    },
+    "37": {
+      "status": "checked",
+      "url": "https://www.kreuzfahrtberater.de/",
+      "lead_snippets": [],
+      "lead_count": 0,
+      "candidate_pages": [
+        {
+          "url": "https://www.kreuzfahrtberater.de/reedereien/costa-kreuzfahrten",
+          "label": "Costa Kreuzfahrten",
+          "keyword_count": 0,
+          "snippets": []
+        },
+        {
+          "url": "https://www.kreuzfahrtberater.de/fruehbucher",
+          "label": "Die besten Frühbucher-Deals! Kreuzfahrten 2027 für Familien, Paare & Singles zum Bestpreis sichern mehr erfahren",
+          "keyword_count": 0,
+          "snippets": []
+        },
+        {
+          "url": "https://www.kreuzfahrtberater.de/kreuzfahrten?sortierung=6A&geo3=3&special783=783",
+          "label": "Europa-Kreuzfahrten mit bis zu 750 € Ermäßigung pro Kabine Zusätzlich bis zu 60 % Rabatt für den 2. Gast | Bis 01.03.2027 ab 759 € p.P.",
+          "keyword_count": 0,
+          "snippets": []
+        }
+      ],
+      "candidate_links_found": 63,
+      "candidate_links_deferred": 60,
+      "possible_offers": [],
+      "duplicates_excluded": [],
+      "blocked_candidate_pages": [],
+      "note": "Candidates require explicit solo offer wording, ship and departure date; prices still need manual verification.",
+      "source_name": "Kreuzfahrtberater",
+      "checker_version": 21,
+      "checked_at": "2026-12-15T02:45:25.863435+00:00"
     }
   },
   "description": "Qualified solo offer candidates; not verified offers"
