@@ -1122,6 +1122,63 @@
       "source_name": "Deluxe Cruises",
       "checker_version": 21,
       "checked_at": "2026-12-16T02:38:32.953273+00:00"
+    },
+    "24": {
+      "status": "checked",
+      "url": "https://www.e-hoi.de/",
+      "lead_snippets": [
+        "027 Die 80er live Cruise 2027 All Inclusive Kreuzfahrten Flusskreuzfahrt Kreuzfahrten für Alleinreisende Kreuzfahrten mit Flug e-hoi Kombipakete Weihnachten + Silvester-Kreuzfahrten Mini- + Schnupper Kreuzfahrt Familien-Kreuzfahrten Segel-Kreuzfahrten Kreuzfahrten"
+      ],
+      "lead_count": 2,
+      "candidate_pages": [
+        {
+          "url": "https://www.e-hoi.de/single-kreuzfahrten.html",
+          "label": "Kreuzfahrten für Alleinreisende",
+          "keyword_count": 17,
+          "snippets": [
+            "Kreuzfahrten für Alleinreisende - Single Kreuzfahrten auf e-hoi Cookie-Einstellungen e-hoi verwendet Cookies. Einige sind für die Funktionalität der Webseite grundlegend notwendig, andere die",
+            "027 Die 80er live Cruise 2027 All Inclusive Kreuzfahrten Flusskreuzfahrt Kreuzfahrten für Alleinreisende Kreuzfahrten mit Flug e-hoi Kombipakete Weihnachten + Silvester-Kreuzfahrten Mini- + Schnupper Kreuzfahrt Familien-Kreuzfahrten Segel-Kreuzfahrten Kreuzfahrten",
+            "Alle Kontaktmöglichkeiten e-hoi Newsletter Startseite Alle Empfehlungen Kreuzfahrten für Alleinreisende Kreuzfahrt für Alleinreisende Kreuzfahrt für Singles ohne oder nur mit geringem Zuschlag für Einzelkabinen Zu den Angeboten Für Singles, Alleinreisende oder Re",
+            "oi Newsletter Startseite Alle Empfehlungen Kreuzfahrten für Alleinreisende Kreuzfahrt für Alleinreisende Kreuzfahrt für Singles ohne oder nur mit geringem Zuschlag für Einzelkabinen Zu den Angeboten Für Singles, Alleinreisende oder Reisende mit Einzelkabinen-Nutzu",
+            "uzfahrt für Alleinreisende Kreuzfahrt für Singles ohne oder nur mit geringem Zuschlag für Einzelkabinen Zu den Angeboten Für Singles, Alleinreisende oder Reisende mit Einzelkabinen-Nutzung ist es nicht immer einfach, ein gutes Angebot für eine Kreuzfahrt mit güns",
+            "ngles ohne oder nur mit geringem Zuschlag für Einzelkabinen Zu den Angeboten Für Singles, Alleinreisende oder Reisende mit Einzelkabinen-Nutzung ist es nicht immer einfach, ein gutes Angebot für eine Kreuzfahrt mit günstigen Preisen zu finden, da viele Reedereien",
+            "Zuschlag für Einzelkabinen Zu den Angeboten Für Singles, Alleinreisende oder Reisende mit Einzelkabinen-Nutzung ist es nicht immer einfach, ein gutes Angebot für eine Kreuzfahrt mit günstigen Preisen zu finden, da viele Reedereien 50 – 100% Einzelkabinenaufschlag"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        },
+        {
+          "url": "https://www.e-hoi.de/kreuzfahrt-schiffe/msc-euribia-kreuzfahrten/schiffsdaten-1229.html",
+          "label": "MSC Euribia",
+          "keyword_count": 4,
+          "snippets": [
+            "027 Die 80er live Cruise 2027 All Inclusive Kreuzfahrten Flusskreuzfahrt Kreuzfahrten für Alleinreisende Kreuzfahrten mit Flug e-hoi Kombipakete Weihnachten + Silvester-Kreuzfahrten Mini- + Schnupper Kreuzfahrt Familien-Kreuzfahrten Segel-Kreuzfahrten Kreuzfahrten",
+            "Wahl der Tischzeiten (Verfügbarkeit vorausgesetzt) Kabinennummer auswählbar Speziell für Alleinreisende konzipiert IR1 - Deluxe Innenkabine Fantastica Bei diesem Kabinenbild handelt es sich um ein Beispielbild, Änderungen vorbehalten. ca. 17 qm 1 Doppelbett oder",
+            "21 2.000 € - 2.999 € 43 1.000 € - 1.999 € 60 500 € - 999 € 38 weniger als 500 € 6 Themen Alleinreisende 22 e-hoi Kombipaket 2 Familien 62 LNG-Antrieb 62 Schnupperkreuzfahrten 7 Top-Angebote 8 Topseller 3 Inklusivleistungen Trinkgelder 62 62 Angebote anzeigen Bitt"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        },
+        {
+          "url": "https://www.e-hoi.de/kreuzfahrt-schiffe/color-fantasy-kreuzfahrten/schiffsdaten-442.html",
+          "label": "Color Fantasy",
+          "keyword_count": 2,
+          "snippets": [
+            "027 Die 80er live Cruise 2027 All Inclusive Kreuzfahrten Flusskreuzfahrt Kreuzfahrten für Alleinreisende Kreuzfahrten mit Flug e-hoi Kombipakete Weihnachten + Silvester-Kreuzfahrten Mini- + Schnupper Kreuzfahrt Familien-Kreuzfahrten Segel-Kreuzfahrten Kreuzfahrten"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        }
+      ],
+      "candidate_links_found": 79,
+      "candidate_links_deferred": 76,
+      "possible_offers": [],
+      "duplicates_excluded": [],
+      "blocked_candidate_pages": [],
+      "note": "Candidates require explicit solo offer wording, ship and departure date; prices still need manual verification.",
+      "source_name": "e-hoi",
+      "checker_version": 21,
+      "checked_at": "2026-12-16T02:39:06.626993+00:00"
     }
   },
   "description": "Qualified solo offer candidates; not verified offers"
