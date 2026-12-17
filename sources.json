@@ -303,7 +303,7 @@
     "id": 63,
     "category": "supplier",
     "name": "Vacations To Go",
-    "url": "https://vacationstogo.com"
+    "url": "https://www.vacationstogo.com/singles_discounts.cfm"
   },
   {
     "id": 65,
@@ -376,5 +376,11 @@
     "category": "research",
     "name": "Zero or LOW Single Supplement Cruises",
     "url": "https://facebook.com"
+  },
+  {
+    "id": 86,
+    "category": "supplier",
+    "name": "Seascanner",
+    "url": "https://www.seascanner.com/specials?category=7&cruiseline=all"
   }
 ]
