@@ -1,13 +1,13 @@
 {
   "date": "2026-12-18",
-  "sources_attempted": 3,
-  "sources_checked": 3,
+  "sources_attempted": 4,
+  "sources_checked": 4,
   "sources_blocked": 0,
   "sources_failed": 0,
-  "qualified_candidates": 0,
-  "candidate_sailings": 0,
+  "qualified_candidates": 3,
+  "candidate_sailings": 3,
   "duplicate_check_required": false,
-  "duplicate_sailings_excluded": 0,
+  "duplicate_sailings_excluded": 10,
   "existing_listings_status": {
     "status": "loaded",
     "url": "https://cabins41.com/",
@@ -16,7 +16,56 @@
   },
   "verified_offers": 0,
   "publication_status": "REVIEW ONLY - DO NOT AUTO-PUBLISH",
-  "offers": [],
+  "offers": [
+    {
+      "source_name": "Atlantis Reisen and Seereisen",
+      "source_id": 6,
+      "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende",
+      "ship": "Norwegian Escape",
+      "departure_date": "2027-01-06",
+      "solo_evidence": "Zuschlag nur 0%",
+      "evidence": "Karibische Inselträume mit Norwegian Cruise Line auf Wunsch mit Flug buchbar Zuschlag nur 0% 9 Nächte an Bord der Norwegian Escape 06. Jan. 2027 – 15. Jan. 2027 Karibik Routenverlauf ansehen Port Canaveral → Port Canaveral Innenkabine ab 699 € Meerblickkabine Nicht verfügbar Balkonkabine ab 1.164 € Suite Nicht | Sailing: Karibische Inselträume mit Norwegian Cruise Line auf Wunsch mit Flug buchbar Zuschlag nur 0% 9 Nächte an Bord der Norwegian Escape 06. Jan. 2027 – 15. Jan. 2027 Karibik Routenverlauf ansehen Port Canaveral → Port Canaveral Innenkabine ab 699 € Meerblickkabine Nicht verfügbar Balkonkabine ab 1.164 € Suite Nicht verfügbar Zum Angebot",
+      "prices_mentioned": [],
+      "durations_mentioned": [
+        "9 Nächte"
+      ],
+      "classification": "qualified_for_manual_review",
+      "review_status": "needs_manual_check",
+      "warning": "Check the seller page and solo price before publishing."
+    },
+    {
+      "source_name": "Atlantis Reisen and Seereisen",
+      "source_id": 6,
+      "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende",
+      "ship": "Norwegian Star",
+      "departure_date": "2027-02-06",
+      "solo_evidence": "Zuschlag nur 0%",
+      "evidence": "Baja-Küstenzauber auf Wunsch mit Flug buchbar Zuschlag nur 0% 7 Nächte an Bord der Norwegian Star 06. Feb. 2027 – 13. Feb. 2027 Mexiko Routenverlauf ansehen San Diego → San Diego Innenkabine ab 494 € Meerblickkabine Nicht verfügbar Balkonkabine Nicht verfügbar Suite Nicht verfügba | Sailing: Baja-Küstenzauber auf Wunsch mit Flug buchbar Zuschlag nur 0% 7 Nächte an Bord der Norwegian Star 06. Feb. 2027 – 13. Feb. 2027 Mexiko Routenverlauf ansehen San Diego → San Diego Innenkabine ab 494 € Meerblickkabine Nicht verfügbar Balkonkabine Nicht verfügbar Suite Nicht verfügbar Zum Angebot",
+      "prices_mentioned": [],
+      "durations_mentioned": [
+        "7 Nächte"
+      ],
+      "classification": "qualified_for_manual_review",
+      "review_status": "needs_manual_check",
+      "warning": "Check the seller page and solo price before publishing."
+    },
+    {
+      "source_name": "Atlantis Reisen and Seereisen",
+      "source_id": 6,
+      "seller_url": "https://www.seereisen.de/kreuzfahrt-themen/singles-alleinreisende",
+      "ship": "Norwegian Pearl",
+      "departure_date": "2027-02-12",
+      "solo_evidence": "Zuschlag nur 0%",
+      "evidence": "Perlen der Ostküste Entdeckung auf Wunsch mit Flug buchbar Zuschlag nur 0% 8 Nächte an Bord der Norwegian Pearl 12. Feb. 2027 – 20. Feb. 2027 Bahamas Routenverlauf ansehen Unbekannt → Unbekannt Innenkabine ab 619 € Meerblickkabine Nicht verfügbar Balkonkabine Nicht verfügbar Suite Nicht verfüg | Sailing: Perlen der Ostküste Entdeckung auf Wunsch mit Flug buchbar Zuschlag nur 0% 8 Nächte an Bord der Norwegian Pearl 12. Feb. 2027 – 20. Feb. 2027 Bahamas Routenverlauf ansehen Unbekannt → Unbekannt Innenkabine ab 619 € Meerblickkabine Nicht verfügbar Balkonkabine Nicht verfügbar Suite Nicht verfügbar Zum Angebot",
+      "prices_mentioned": [],
+      "durations_mentioned": [
+        "8 Nächte"
+      ],
+      "classification": "qualified_for_manual_review",
+      "review_status": "needs_manual_check",
+      "warning": "Check the seller page and solo price before publishing."
+    }
+  ],
   "blocked_sources": [],
   "blocked_candidate_pages": [],
   "failed_sources": []
