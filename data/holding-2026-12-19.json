@@ -532,6 +532,19 @@
       "source_name": "Cruise Specialists",
       "checker_version": 21,
       "checked_at": "2026-12-19T01:00:27.120570+00:00"
+    },
+    "16": {
+      "status": "failed",
+      "error": "<urlopen error timed out>",
+      "lead_snippets": [],
+      "lead_count": 0,
+      "candidate_pages": [],
+      "possible_offers": [],
+      "duplicates_excluded": [],
+      "blocked_candidate_pages": [],
+      "source_name": "Cruise Travel Netherlands",
+      "checker_version": 21,
+      "checked_at": "2026-12-19T01:04:48.990899+00:00"
     }
   },
   "description": "Qualified solo offer candidates; not verified offers"

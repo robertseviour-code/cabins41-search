@@ -1,9 +1,9 @@
 {
   "date": "2026-12-19",
-  "sources_attempted": 12,
+  "sources_attempted": 13,
   "sources_checked": 12,
   "sources_blocked": 0,
-  "sources_failed": 0,
+  "sources_failed": 1,
   "qualified_candidates": 1,
   "candidate_sailings": 1,
   "duplicate_check_required": false,
@@ -36,5 +36,10 @@
   ],
   "blocked_sources": [],
   "blocked_candidate_pages": [],
-  "failed_sources": []
+  "failed_sources": [
+    {
+      "source": "Cruise Travel Netherlands",
+      "reason": "<urlopen error timed out>"
+    }
+  ]
 }
