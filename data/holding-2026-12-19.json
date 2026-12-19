@@ -7062,6 +7062,22 @@
       "source_name": "Panache Cruises",
       "checker_version": 21,
       "checked_at": "2026-12-19T01:19:00.675938+00:00"
+    },
+    "49": {
+      "status": "checked",
+      "url": "https://www.paramountcruises.com:443/",
+      "lead_snippets": [],
+      "lead_count": 0,
+      "candidate_pages": [],
+      "candidate_links_found": 0,
+      "candidate_links_deferred": 0,
+      "possible_offers": [],
+      "duplicates_excluded": [],
+      "blocked_candidate_pages": [],
+      "note": "Candidates require explicit solo offer wording, ship and departure date; prices still need manual verification.",
+      "source_name": "Paramount Cruises",
+      "checker_version": 21,
+      "checked_at": "2026-12-19T01:19:24.649522+00:00"
     }
   },
   "description": "Qualified solo offer candidates; not verified offers"
