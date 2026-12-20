@@ -1117,6 +1117,19 @@
       "source_name": "Deluxe Cruises",
       "checker_version": 21,
       "checked_at": "2026-12-20T02:37:35.954367+00:00"
+    },
+    "24": {
+      "status": "failed",
+      "error": "<urlopen error timed out>",
+      "lead_snippets": [],
+      "lead_count": 0,
+      "candidate_pages": [],
+      "possible_offers": [],
+      "duplicates_excluded": [],
+      "blocked_candidate_pages": [],
+      "source_name": "e-hoi",
+      "checker_version": 21,
+      "checked_at": "2026-12-20T02:41:57.672882+00:00"
     }
   },
   "description": "Qualified solo offer candidates; not verified offers"
