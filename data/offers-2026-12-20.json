@@ -1,8 +1,8 @@
 {
   "date": "2026-12-20",
-  "sources_attempted": 51,
+  "sources_attempted": 52,
   "sources_checked": 49,
-  "sources_blocked": 0,
+  "sources_blocked": 1,
   "sources_failed": 2,
   "qualified_candidates": 312,
   "candidate_sailings": 312,
@@ -5375,7 +5375,12 @@
       "extraction_basis": "Ship, departure date and soloFrom in the same structured sailing record."
     }
   ],
-  "blocked_sources": [],
+  "blocked_sources": [
+    {
+      "source": "Virgin Voyages",
+      "reason": "HTTP Error 403: Forbidden"
+    }
+  ],
   "blocked_candidate_pages": [],
   "failed_sources": [
     {
