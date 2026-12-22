@@ -1,8 +1,8 @@
 {
   "date": "2026-12-22",
-  "sources_attempted": 29,
+  "sources_attempted": 30,
   "sources_checked": 29,
-  "sources_blocked": 0,
+  "sources_blocked": 1,
   "sources_failed": 0,
   "qualified_candidates": 311,
   "candidate_sailings": 311,
@@ -5359,7 +5359,12 @@
       "extraction_basis": "Ship, departure date and soloFrom in the same structured sailing record."
     }
   ],
-  "blocked_sources": [],
+  "blocked_sources": [
+    {
+      "source": "Iglu Cruise",
+      "reason": "HTTP Error 403: Forbidden"
+    }
+  ],
   "blocked_candidate_pages": [],
   "failed_sources": []
 }
