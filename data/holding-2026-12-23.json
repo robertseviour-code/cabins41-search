@@ -1144,6 +1144,19 @@
       "source_name": "Cunard",
       "checker_version": 21,
       "checked_at": "2026-12-23T02:37:58.034565+00:00"
+    },
+    "22": {
+      "status": "failed",
+      "error": "<urlopen error timed out>",
+      "lead_snippets": [],
+      "lead_count": 0,
+      "candidate_pages": [],
+      "possible_offers": [],
+      "duplicates_excluded": [],
+      "blocked_candidate_pages": [],
+      "source_name": "Deluxe Cruises",
+      "checker_version": 21,
+      "checked_at": "2026-12-23T02:42:20.578565+00:00"
     }
   },
   "description": "Qualified solo offer candidates; not verified offers"
