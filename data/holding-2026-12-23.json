@@ -8325,6 +8325,72 @@
       "source_name": "Zero or LOW Single Supplement Cruises",
       "checker_version": 21,
       "checked_at": "2026-12-23T03:00:38.600214+00:00"
+    },
+    "86": {
+      "status": "checked",
+      "url": "https://www.seascanner.com/specials?category=7&cruiseline=all",
+      "lead_snippets": [
+        "dition Cruises Family Cruises Last Minute Cruises Luxury Cruises Fly Cruises Mini Cruises Singles Cruises Christmas Cruises New Year Cruises TOP Cruise Deals Specials Service Ship finder Newsletter Contact Specials Specials Cabin upgrades Family offers Loyalty Prog",
+        "es Ocean River Ocean + River Single benefits 55 Trips 311 days left AIDA Cruises: Reduced Single Supplement Attractive prices for single travellers 4 Trips 424 days left Explora Journeys: Offers for solo travelers 0 % single supplement for solo travellers 99 Trips Oc",
+        "fits 55 Trips 311 days left AIDA Cruises: Reduced Single Supplement Attractive prices for single travellers 4 Trips 424 days left Explora Journeys: Offers for solo travelers 0 % single supplement for solo travellers 99 Trips Oceania Cruises: Low single supplement Dis",
+        "ttractive prices for single travellers 4 Trips 424 days left Explora Journeys: Offers for solo travelers 0 % single supplement for solo travellers 99 Trips Oceania Cruises: Low single supplement Discountet single supplements on selected voyages 5 Trips Plantours K",
+        "r single travellers 4 Trips 424 days left Explora Journeys: Offers for solo travelers 0 % single supplement for solo travellers 99 Trips Oceania Cruises: Low single supplement Discountet single supplements on selected voyages 5 Trips Plantours Kreuzfahrten: Single Sp",
+        "Trips 424 days left Explora Journeys: Offers for solo travelers 0 % single supplement for solo travellers 99 Trips Oceania Cruises: Low single supplement Discountet single supplements on selected voyages 5 Trips Plantours Kreuzfahrten: Single Specials Lower single",
+        "or solo travelers 0 % single supplement for solo travellers 99 Trips Oceania Cruises: Low single supplement Discountet single supplements on selected voyages 5 Trips Plantours Kreuzfahrten: Single Specials Lower single supplements 33 Trips Regent Seven Seas Cruises:",
+        "gle supplements 33 Trips Regent Seven Seas Cruises: Single offer Special single rates for single travelers 5907 Trips Single Specials Lower single supplements Terms & Conditions Frequently Asked Questions (FAQ) Contact Privacy Policy Whistleblower Accessibility Stat"
+      ],
+      "lead_count": 8,
+      "candidate_pages": [
+        {
+          "url": "https://www.seascanner.com/singles-cruises",
+          "label": "Singles Cruises",
+          "keyword_count": 19,
+          "snippets": [
+            "dition Cruises Family Cruises Last Minute Cruises Luxury Cruises Fly Cruises Mini Cruises Singles Cruises Christmas Cruises New Year Cruises TOP Cruise Deals Specials Service Ship finder Newsletter Contact ... Cruises Single Cruises Single Cruises Do you want to ex",
+            "Year Cruises TOP Cruise Deals Specials Service Ship finder Newsletter Contact ... Cruises Single Cruises Single Cruises Do you want to experience a cruise with unique moments and unforgettable memories? No problem! Here you will find the best offers and routes for",
+            "P Cruise Deals Specials Service Ship finder Newsletter Contact ... Cruises Single Cruises Single Cruises Do you want to experience a cruise with unique moments and unforgettable memories? No problem! Here you will find the best offers and routes for single cruises",
+            "and unforgettable memories? No problem! Here you will find the best offers and routes for single cruises. We will show you where to set sail as a single traveller with the lowest possible single cabin surcharge! In recent years, singles and solo travellers wanting",
+            "nd the best offers and routes for single cruises. We will show you where to set sail as a single traveller with the lowest possible single cabin surcharge! In recent years, singles and solo travellers wanting to book a cruise would often have to pay a single cabin s",
+            "ruises. We will show you where to set sail as a single traveller with the lowest possible single cabin surcharge! In recent years, singles and solo travellers wanting to book a cruise would often have to pay a single cabin surcharge, with some cruise lines charg",
+            "e traveller with the lowest possible single cabin surcharge! In recent years, singles and solo travellers wanting to book a cruise would often have to pay a single cabin surcharge, with some cruise lines charging up to 100% for single occupancy. However, with deman",
+            "ent years, singles and solo travellers wanting to book a cruise would often have to pay a single cabin surcharge, with some cruise lines charging up to 100% for single occupancy. However, with demand steadily rising, the trend is increasingly turning to more att"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        },
+        {
+          "url": "https://www.seascanner.com/cruises?special=1&erw=1",
+          "label": "5907 Trips Single Specials Lower single supplements",
+          "keyword_count": 1,
+          "snippets": [
+            "dition Cruises Family Cruises Last Minute Cruises Luxury Cruises Fly Cruises Mini Cruises Singles Cruises Christmas Cruises New Year Cruises TOP Cruise Deals Specials Service Ship finder Newsletter Contact Cruises Filters Number of Travellers 1 Person Adults From 2"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        },
+        {
+          "url": "https://www.seascanner.com/cruises?special=757&erw=1",
+          "label": "55 Trips 311 days left AIDA Cruises: Reduced Single Supplement Attractive prices for single travellers",
+          "keyword_count": 4,
+          "snippets": [
+            "dition Cruises Family Cruises Last Minute Cruises Luxury Cruises Fly Cruises Mini Cruises Singles Cruises Christmas Cruises New Year Cruises TOP Cruise Deals Specials Service Ship finder Newsletter Contact Cruises Filters Number of Travellers 1 Person Adults From 2",
+            "cabins? Travel Period 6 - 8 days 9 - 13 days 14 - 19 days Special: AIDA Cruises: Reduced Single Supplement Book one of these selected cruises and benefit from reduced single supplement fares. Card view List view 1 Adult AIDA Cruises: Reduced Single Supplement Remove",
+            "es: Reduced Single Supplement Book one of these selected cruises and benefit from reduced single supplement fares. Card view List view 1 Adult AIDA Cruises: Reduced Single Supplement Remove all filters Departure (earliest) Departure (earliest) Departure (latest) Pric",
+            "t from reduced single supplement fares. Card view List view 1 Adult AIDA Cruises: Reduced Single Supplement Remove all filters Departure (earliest) Departure (earliest) Departure (latest) Price (cheapest) Price (most expensive) Customer rating (best) Price per day (c"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        }
+      ],
+      "candidate_links_found": 8,
+      "candidate_links_deferred": 5,
+      "possible_offers": [],
+      "duplicates_excluded": [],
+      "blocked_candidate_pages": [],
+      "note": "Candidates require explicit solo offer wording, ship and departure date; prices still need manual verification.",
+      "source_name": "Seascanner",
+      "checker_version": 21,
+      "checked_at": "2026-12-23T03:01:03.839880+00:00"
     }
   },
   "description": "Qualified solo offer candidates; not verified offers"
