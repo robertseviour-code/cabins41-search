@@ -6681,6 +6681,19 @@
       "source_name": "HX Expeditions",
       "checker_version": 21,
       "checked_at": "2026-12-23T02:46:45.671367+00:00"
+    },
+    "35": {
+      "status": "blocked",
+      "error": "HTTP Error 403: Forbidden",
+      "lead_snippets": [],
+      "lead_count": 0,
+      "candidate_pages": [],
+      "possible_offers": [],
+      "duplicates_excluded": [],
+      "blocked_candidate_pages": [],
+      "source_name": "Iglu Cruise",
+      "checker_version": 21,
+      "checked_at": "2026-12-23T02:47:07.514611+00:00"
     }
   },
   "description": "Qualified solo offer candidates; not verified offers"
