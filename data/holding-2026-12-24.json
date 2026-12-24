@@ -7579,6 +7579,293 @@
       "source_name": "Seereisedienst",
       "checker_version": 21,
       "checked_at": "2026-12-24T02:52:57.147387+00:00"
+    },
+    "61": {
+      "status": "checked",
+      "url": "https://travel-dealz.de/kategorie/kreuzfahrten/",
+      "lead_snippets": [
+        "usskreuzfahrten Expeditionskreuzfahrten Transatlanktik-Kreuzfahrten Schnupperkreuzfahrten Alleinreisende Übersicht Reederein & Schiffe Nachfolgend findet ihr aktuell gültige redaktionell geprüfte Kreuzfahrtschnäppchen und Rabattaktionen von uns. Außerdem könnt ihr",
+        "d verpasst nie wieder ein gutes Angebot: Alle Kreuzfahrtangebote: WhatsApp / Telegram Für Alleinreisende: WhatsApp / Telegram mit geringen oder keinen Zuschlägen Flusskreuzfahrten: WhatsApp / Telegram auf Rhein, Donau, Main… Luxuskreuzfahrten: WhatsApp / Telegram",
+        "ruises: WhatsApp für die Mein Schiff Flotte Weiterlesen Derzeit 108 gültige Angebote Auch Alleinreisende Antarktis & Falklandinseln: 17 Nächte Kreuzfahrt mit HX ab 10.455€ p.P. 23. Dez. Mit Istanbul MSC Lirica: 7 Nächte Mittelmeer Kreuzfahrt von Bari ab 334€ p.P.",
+        ". Last Minute AIDAnova: 7 Nächte Westeuropa-Kreuzfahrt von Hamburg ab 499€ p.P. (549€ für Alleinreisende) 22. Dez. Heimkehr nach Kiel MS Europa: 11 Nächte Ostsee-Kreuzfahrt von Hamburg ab 3.913€ p.P. 22. Dez. Bis 2028 AIDAnova: 14 Nächte Nordsee Kreuzfahrten von H",
+        "MSC Musica: 7 Nächte Brasilien-Kreuzfahrten von Itajaí ab 995€ p.P. 21. Dez. Ticker Auch Alleinreisende Norwegian Getaway: 4 Nächte Bahamas Kreuzfahrten von Miami ab 159€ 21. Dez. Inkl. Flügen & Transfers MSC Opera: 14 Nächte Karibik Kreuzfahrten von La Romana ab",
+        "7 Nächte Mittelmeer-Kreuzfahrt ab Savona inkl. Barcelona, Mallorca & Palermo ab 399€ ohne Einzelzuschlag 19. Dez. Transatlantik zum Schnäppchenpreis Celebrity Constellation: 13 Nächte Kreuzfahrt von San Juan nach Barcelona für 654€ p.P. (Außenkabine) 19. Dez. Bis",
+        "Nächte Luxuskreuzfahrt durch die Ägäis inkl. Istanbul & Mykonos zum Sonderpreis 16. Dez. Alleinreisende ab 894€ Norwegian Viva: 12 Nächte Transatlantik von Barcelona nach San Juan ab 594€ p.P. 16. Dez. Seitennummerierung der Beiträge 1 2 … 85 → Angebote der einze"
+      ],
+      "lead_count": 7,
+      "candidate_pages": [
+        {
+          "url": "https://travel-dealz.de/thema/alleinreisende/",
+          "label": "Alleinreisende",
+          "keyword_count": 19,
+          "snippets": [
+            "Günstige Kreuzfahrten & Pauschalreisen für Alleinreisende » Travel-Dealz.de Language English Deutsch Flüge Economy Business First Prem. Eco Meilen Kreuzfahrten Hotels Kreditkarten Pauschal Bahn Zubehör Bewertungen Dea",
+            "karten Pauschal Bahn Zubehör Bewertungen Dealz Gutscheine Forum Tools Melden Startseite » Alleinreisende Alleinreisende Die meisten Kreuzfahrten und Pauschalreisen sind für zwei Personen, die sich ein Zimmer bzw. Kabine teilen, deutlich preiswerter als für Alleinr",
+            "Bahn Zubehör Bewertungen Dealz Gutscheine Forum Tools Melden Startseite » Alleinreisende Alleinreisende Die meisten Kreuzfahrten und Pauschalreisen sind für zwei Personen, die sich ein Zimmer bzw. Kabine teilen, deutlich preiswerter als für Alleinreisende. Gelege",
+            "d für zwei Personen, die sich ein Zimmer bzw. Kabine teilen, deutlich preiswerter als für Alleinreisende. Gelegentlich gibt es aber Ausnahmen, wo man als Alleinreisender keinen großen Aufpreis zahlen muss. Diese sammeln wir hier: Tipp : Abonniert unseren WhatsApp-",
+            "tlich preiswerter als für Alleinreisende. Gelegentlich gibt es aber Ausnahmen, wo man als Alleinreisender keinen großen Aufpreis zahlen muss. Diese sammeln wir hier: Tipp : Abonniert unseren WhatsApp-Kanal speziell für Alleinreisende ! Derzeit 17 gültige Angebote A",
+            "zahlen muss. Diese sammeln wir hier: Tipp : Abonniert unseren WhatsApp-Kanal speziell für Alleinreisende ! Derzeit 17 gültige Angebote Auch Alleinreisende Antarktis & Falklandinseln: 17 Nächte Kreuzfahrt mit HX ab 10.455€ p.P. 23. Dez. Mit Istanbul MSC Lirica: 7 N",
+            "ert unseren WhatsApp-Kanal speziell für Alleinreisende ! Derzeit 17 gültige Angebote Auch Alleinreisende Antarktis & Falklandinseln: 17 Nächte Kreuzfahrt mit HX ab 10.455€ p.P. 23. Dez. Mit Istanbul MSC Lirica: 7 Nächte Mittelmeer Kreuzfahrt von Bari ab 334€ p.P.",
+            ". Last Minute AIDAnova: 7 Nächte Westeuropa-Kreuzfahrt von Hamburg ab 499€ p.P. (549€ für Alleinreisende) 22. Dez. Ticker Auch Alleinreisende Norwegian Getaway: 4 Nächte Bahamas Kreuzfahrten von Miami ab 159€ 21. Dez. Inkl. Flügen & Transfers MSC Opera: 14 Nächte"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        },
+        {
+          "url": "https://www.whatsapp.com/channel/0029VayIEui9cDDfsXxxNG08",
+          "label": "WhatsApp",
+          "keyword_count": 4,
+          "snippets": [
+            "Kreuzfahrten für Alleinreisende von Travel-Dealz - WhatsApp channel Features Calling Messaging Groups Channels Meta AI Status Security Parental controls Privacy Blog Apps Help Center For Busi",
+            "rols Privacy Blog Apps Help Center For Business Log In Download Download Kreuzfahrten für Alleinreisende von Travel-Dealz Günstige Kreuzfahrten für Alleinreisende ohne oder mit geringem Einzelkabinenzuschlag von Travel-Dealz.de Kontakt per WhatsApp: https://travel",
+            "nload Download Kreuzfahrten für Alleinreisende von Travel-Dealz Günstige Kreuzfahrten für Alleinreisende ohne oder mit geringem Einzelkabinenzuschlag von Travel-Dealz.de Kontakt per WhatsApp: https://travel-dealz.de/whatsapp Kontakt per Email: anfrage@travel-dealz",
+            "reisende von Travel-Dealz Günstige Kreuzfahrten für Alleinreisende ohne oder mit geringem Einzelkabinenzuschlag von Travel-Dealz.de Kontakt per WhatsApp: https://travel-dealz.de/whatsapp Kontakt per Email: anfrage@travel-dealz.de Impressum: https://travel-dealz.de/impres"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        },
+        {
+          "url": "https://t.me/traveldealzde_alleinreisende",
+          "label": "Telegram",
+          "keyword_count": 4,
+          "snippets": [
+            "Telegram: View @traveldealzde_alleinreisende Download Kreuzfahrten für Alleinreisende von Travel-Dealz 138 subscribers Günstige Kreuzfahrten für Alleinreisende ohne oder mit geringem Einzelkabinenzuschlag von Travel-Dealz.de Kontakt per Email: a",
+            "reuzfahrten für Alleinreisende von Travel-Dealz 138 subscribers Günstige Kreuzfahrten für Alleinreisende ohne oder mit geringem Einzelkabinenzuschlag von Travel-Dealz.de Kontakt per Email: anfrage@travel-dealz.de Impressum: https://travel-dealz.de/impressum/ View",
+            "vel-Dealz 138 subscribers Günstige Kreuzfahrten für Alleinreisende ohne oder mit geringem Einzelkabinenzuschlag von Travel-Dealz.de Kontakt per Email: anfrage@travel-dealz.de Impressum: https://travel-dealz.de/impressum/ View in Telegram Preview channel If you have Teleg",
+            "in Telegram Preview channel If you have Telegram , you can view and join Kreuzfahrten für Alleinreisende von Travel-Dealz right away."
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        },
+        {
+          "url": "https://travel-dealz.de/deal/aidanova-westeuropa-hamburg-last-minute/",
+          "label": "AIDAnova: 7 Nächte Westeuropa-Kreuzfahrt von Hamburg ab 499€ p.P. (549€ für Alleinreisende)",
+          "keyword_count": 6,
+          "snippets": [
+            "reuzfahrten » AIDAnova: 7 Nächte Westeuropa-Kreuzfahrt von Hamburg ab 499€ p.P. (549€ für Alleinreisende) Last Minute AIDAnova: 7 Nächte Westeuropa-Kreuzfahrt von Hamburg ab 499€ p.P. (549€ für Alleinreisende) gültig Dez. Jan. Feb. März Apr. Mai Juni Juli Aug. Sep",
+            ") Last Minute AIDAnova: 7 Nächte Westeuropa-Kreuzfahrt von Hamburg ab 499€ p.P. (549€ für Alleinreisende) gültig Dez. Jan. Feb. März Apr. Mai Juni Juli Aug. Sep. Okt. Nov. Die AIDAnova legt am 9. Januar 2027 in Hamburg ab und steuert in sieben Nächten Southampton,",
+            ". Vollpension, Tischgetränke in den Buffetrestaurants und Trinkgelder sind enthalten. Für Alleinreisende ist die Offerte ebenfalls reizvoll, denn der Einzelzuschlag beträgt nur rund 10%: Innen zahlt ihr 549€, mit Balkon 639€. Für Familien : Kinder bis einschließli",
+            "inkgelder sind enthalten. Für Alleinreisende ist die Offerte ebenfalls reizvoll, denn der Einzelzuschlag beträgt nur rund 10%: Innen zahlt ihr 549€, mit Balkon 639€. Für Familien : Kinder bis einschließlich 15 Jahre reisen in der Balkonkabine zweier Erwachsener ko",
+            "nde spezialisierte Kanäle bieten wir an: Alle Kreuzfahrtangebote: WhatsApp / Telegram Für Alleinreisende: WhatsApp / Telegram mit geringen oder keinen Zuschlägen Flusskreuzfahrten: WhatsApp / Telegram auf Rhein, Donau, Main… Luxuskreuzfahrten: WhatsApp / Telegram",
+            "rch keine Mehrkosten. Für das reine Setzen des Links erhalten wir kein Geld. Kreuzfahrten Alleinreisende Last Minute Abreise von Hamburg Ziele Belgien , Hamburg , Le Havre , Rotterdam , Southampton Reedereien: AIDAnova Reisezeiträume: Januar 22. Dez. 2026 2 Kommen"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        },
+        {
+          "url": "https://travel-dealz.de/deal/costa-toscana-savona-mittelmeer-jan27/",
+          "label": "Costa Toscana: 7 Nächte Mittelmeer-Kreuzfahrt ab Savona inkl. Barcelona, Mallorca & Palermo ab 399€ ohne Einzelzuschlag",
+          "keyword_count": 10,
+          "snippets": [
+            "7 Nächte Mittelmeer-Kreuzfahrt ab Savona inkl. Barcelona, Mallorca & Palermo ab 399€ ohne Einzelzuschlag Flüge Economy Business First Prem. Eco Meilen Kreuzfahrten Hotels Kreditkarten Pauschal Bahn Zubehör Bewertungen Dealz Gutscheine Forum Tools Melden Startseite",
+            "7 Nächte Mittelmeer-Kreuzfahrt ab Savona inkl. Barcelona, Mallorca & Palermo ab 399€ ohne Einzelzuschlag 345€ mit C|Club Bronze Costa Toscana: 7 Nächte Mittelmeer-Kreuzfahrt ab Savona inkl. Barcelona, Mallorca & Palermo ab 399€ ohne Einzelzuschlag gültig Dez. Jan.",
+            "7 Nächte Mittelmeer-Kreuzfahrt ab Savona inkl. Barcelona, Mallorca & Palermo ab 399€ ohne Einzelzuschlag gültig Dez. Jan. Feb. März Apr. Mai Juni Juli Aug. Sep. Okt. Nov. Läuft ab Die Costa Toscana fährt Ende Januar auf einer siebentägigen Rundreise durchs westlic",
+            "ist am 30. Januar 2027 . Regulär kostet eine Innenkabine 549€ pro Person – und zwar ohne Einzelzuschlag , Alleinreisende zahlen also genauso viel wie Paare pro Person. Mit dem Costa-Gutscheincode XMAS26 sinkt der Preis um 150€ bei Einzelbelegung bzw. 300€ pro Kab",
+            "r 2027 . Regulär kostet eine Innenkabine 549€ pro Person – und zwar ohne Einzelzuschlag , Alleinreisende zahlen also genauso viel wie Paare pro Person. Mit dem Costa-Gutscheincode XMAS26 sinkt der Preis um 150€ bei Einzelbelegung bzw. 300€ pro Kabine bei zwei Pers",
+            "t es nach Abzug des Gutscheins ab 499€, Balkonkabinen ab 579€ pro Person – ebenfalls ohne Einzelzuschlag. Gutschein Den Gutscheincode XMAS26 gebt ihr im Buchungsschritt Extras in das Feld Costa Cruises Aktionscode ein. Er gilt nur für Neubuchungen bis zum 27. Deze",
+            "nde spezialisierte Kanäle bieten wir an: Alle Kreuzfahrtangebote: WhatsApp / Telegram Für Alleinreisende: WhatsApp / Telegram mit geringen oder keinen Zuschlägen Flusskreuzfahrten: WhatsApp / Telegram auf Rhein, Donau, Main… Luxuskreuzfahrten: WhatsApp / Telegram",
+            "(Außenkabine) AIDAnova: 7 Nächte Westeuropa-Kreuzfahrt von Hamburg ab 499€ p.P. (549€ für Alleinreisende) MS Europa: 11 Nächte Ostsee-Kreuzfahrt von Hamburg ab 3.913€ p.P. AIDAnova: 14 Nächte Nordsee Kreuzfahrten von Hamburg ab 1.185€ p.P. Unsere Ratgeber zum Them"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        },
+        {
+          "url": "https://travel-dealz.de/deal/",
+          "label": "Dealz",
+          "keyword_count": 3,
+          "snippets": [
+            "hier vorbeizuschauen, denn dein nächster Urlaub ist nur ein Reiseangebot entfernt. Accor Alleinreisende All inclusive American Express Basics Black Week Boeing 787 British Airways Club Coronavirus Deutsche Bahn Eilmeldungen Error Fares eSIM EuroBonus Exklusiv Fea",
+            "irlines: Gabelflüge Europa – Südamerika – Deutschland ab 434€ Economy Class 23. Dez. Auch Alleinreisende Antarktis & Falklandinseln: 17 Nächte Kreuzfahrt mit HX ab 10.455€ p.P. Kreuzfahrten 23. Dez. Bis Ende 2027 Welcome Hotel Bad Arolsen ab 162€ pro Nacht (inkl.",
+            ". Last Minute AIDAnova: 7 Nächte Westeuropa-Kreuzfahrt von Hamburg ab 499€ p.P. (549€ für Alleinreisende) Kreuzfahrten 22. Dez. Mai bis Juli 2027 New York ab 1.221€ in der Aer Lingus Business Class von London Business Class 22. Dez. Heimkehr nach Kiel MS Europa: 1"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        },
+        {
+          "url": "https://travel-dealz.de/deal-melden/",
+          "label": "Melden",
+          "keyword_count": 0,
+          "snippets": []
+        },
+        {
+          "url": "https://travel-dealz.de/thema/luxuskreuzfahrten/",
+          "label": "Luxuskreuzfahrten",
+          "keyword_count": 1,
+          "snippets": [
+            "arbados ab 5.890€ p.P. Kreuzfahrten 19. Nov. All Inclusive Ponant: Luxuskreuzfahrten ohne Einzelzuschlag, z.B. 6 Nächte Südamerika ab 1.850€ Kreuzfahrten 8. Nov. SH Vega: 14 Nächte Falklandinseln-Expeditionskreuzfahrt ab 8.400€ p.P. (inkl. Vorübernachtung und Inla"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        },
+        {
+          "url": "https://travel-dealz.de/thema/flusskreuzfahrten/",
+          "label": "Flusskreuzfahrten",
+          "keyword_count": 4,
+          "snippets": [
+            "mpia: 5 Nächte Flusskreuzfahrt über Weihnachten von Lüttich nach Düsseldorf ab 799€ (kein Einzelzuschlag) Kreuzfahrten 5. Nov. Auf dem Rhein Phoenix Reisen: 4 Nächte Flusskreuzfahrten von Köln ab 399€ p.P. Kreuzfahrten 27. Okt. abgelaufen Last Minute MS Lady Dilet",
+            "chten: Bijou du Rhône: 8 Nächte Flusskreuzfahrt von Lyon ab 749€ p.P. in der Außenkabine (Alleinreisende ab 955€) Kreuzfahrten 28. Nov. abgelaufen MS Sans Souci: 7 Nächte Weihnachts-Flusskreuzfahrt von Hamburg nach Potsdam ab 749€ p.P. (inkl. Getränkepaket) Kreuzf",
+            "ast Minute: 4 Nächte Nicko Cruises Flusskreuzfahrt auf der Donau von Passau ab 299€ p.P. (Alleinreisende ab 379€) Kreuzfahrten 28. Okt. abgelaufen MS Compass Opera: 4 Nächte Holland-Flusskreuzfahrten von Köln mit All-inclusive ab 499€ p.P. Kreuzfahrten 20. Okt. ab",
+            "aufen MS Sans Souci: 7 Nächte Flusskreuzfahrt Hamburg → Berlin ab 499€ p.P. bzw. 699€ für Alleinreisende (Last Minute) Kreuzfahrten 15. Okt. abgelaufen A-Rosa Silva: 3 Nächte Flusskreuzfahrt von Köln ab 198€ p.P. (Last Minute im November 2026) Kreuzfahrten 13. Okt"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        },
+        {
+          "url": "https://travel-dealz.de/thema/expeditionskreuzfahrten/",
+          "label": "Expeditionskreuzfahrten",
+          "keyword_count": 8,
+          "snippets": [
+            "ssen. Titelbild: ©️ MarcAndreLeTourneux depositphotos.com Derzeit 5 gültige Angebote Auch Alleinreisende Antarktis & Falklandinseln: 17 Nächte Kreuzfahrt mit HX ab 10.455€ p.P. Kreuzfahrten 23. Dez. All-inclusive Scenic Eclipse: 17 Nächte Expeditionskreuzfahrt dur",
+            "n HX Expeditions: Viele Expeditionskreuzfahrten als Garantiekabine zum Sonderpreis & ohne Einzelzuschlag Kreuzfahrten 28. Aug. abgelaufen Last Minute: 14 Nächte Expeditionskreuzfahrt mit Grönland und Teil der Nordwestpassage für 9.425€ p.P. inkl. Flüge ab Rekjavik",
+            "Aug. abgelaufen HX Expeditions: 14 Nächte Antarktis-Kreuzfahrt von Ushuaia ab 8.754€ für Alleinreisende (inkl. Flug von Buenos Aires & Vorübernachtung) Kreuzfahrten 18. Aug. abgelaufen Grönland-Expeditionskreuzfahrt mit der Ocean Albatros ab 3.778$ (ca. 3.300€) p",
+            "g. abgelaufen HX Expeditions: 17 Nächte Kreuzfahrt von Grönland nach Kanada ab 8.935€ für Alleinreisende (inkl. Hinflug von Kopenhagen) Kreuzfahrten 22. Juli abgelaufen HX Expeditions: 14 Nächte Grönland-Kreuzfahrt + 2 Nächte Kopenhagen und Flug nach Nuuk ab 11.21",
+            "tions: 14 Nächte Grönland-Kreuzfahrt + 2 Nächte Kopenhagen und Flug nach Nuuk ab 11.218€ (Einzelkabine) Kreuzfahrten 22. Juni abgelaufen Alleinreisende: 14 Nächte Antarktis-Kreuzfahrt mit HX Expeditions ab 10.681€ inkl. Vorübernachtung & Flügen ab Buenos Aires (",
+            "Kopenhagen und Flug nach Nuuk ab 11.218€ (Einzelkabine) Kreuzfahrten 22. Juni abgelaufen Alleinreisende: 14 Nächte Antarktis-Kreuzfahrt mit HX Expeditions ab 10.681€ inkl. Vorübernachtung & Flügen ab Buenos Aires (Einzelkabine) Kreuzfahrten 17. Juni abgelaufen Ha",
+            "-Kreuzfahrt mit HX Expeditions ab 10.681€ inkl. Vorübernachtung & Flügen ab Buenos Aires (Einzelkabine) Kreuzfahrten 17. Juni abgelaufen Hanseatic Spirit: 22 Nächte Antarktis-Expeditionskreuzfahrt Kapstadt → Argentinien ab 12.792€ p.P. (über Weihnachten & Silves",
+            "4 Nächte Südamerika-Expeditionskreuzfahrt von Valparaíso nach Buenos Aires ab 7.241€ (für Alleinreisende) Kreuzfahrten 12. Juni Seitennummerierung der Beiträge 1 2 → Suchen Newsletter About Team Prinzipien Presse Partner werden Jobs Impressum Datenschutzerklärung"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        },
+        {
+          "url": "https://travel-dealz.de/deal/msc-musica-brasilien-yacht-club/",
+          "label": "MSC Musica: 7 Nächte Brasilien-Kreuzfahrten von Itajaí ab 995€ p.P.",
+          "keyword_count": 2,
+          "snippets": [
+            "nde spezialisierte Kanäle bieten wir an: Alle Kreuzfahrtangebote: WhatsApp / Telegram Für Alleinreisende: WhatsApp / Telegram mit geringen oder keinen Zuschlägen Flusskreuzfahrten: WhatsApp / Telegram auf Rhein, Donau, Main… Luxuskreuzfahrten: WhatsApp / Telegram",
+            "(Außenkabine) AIDAnova: 7 Nächte Westeuropa-Kreuzfahrt von Hamburg ab 499€ p.P. (549€ für Alleinreisende) MS Europa: 11 Nächte Ostsee-Kreuzfahrt von Hamburg ab 3.913€ p.P. AIDAnova: 14 Nächte Nordsee Kreuzfahrten von Hamburg ab 1.185€ p.P. Unsere Ratgeber zum Them"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        },
+        {
+          "url": "https://travel-dealz.de/ticker/475508/",
+          "label": "Norwegian Getaway: 4 Nächte Bahamas Kreuzfahrten von Miami ab 159€",
+          "keyword_count": 3,
+          "snippets": [
+            "tkarten Pauschal Bahn Zubehör Bewertungen Dealz Gutscheine Forum Tools Melden Ticker Auch Alleinreisende Norwegian Getaway: 4 Nächte Bahamas Kreuzfahrten von Miami ab 159€ Die Norwegian Getaway begibt sich in den kommenden Monaten an allerhand Terminen auf 5-tägig",
+            "ußenkabine oder 329€ in der Balkonkabine buchbar (jeweils pro Person bei Doppelbelegung). Alleinreisende zahlen je nach Termin keinen Aufpreis. Vollpension ist inklusive. Zum Deal Norwegian Cruise Line berechnet auf eurem Bordkonto ein automatisches Crew-Trinkgeld",
+            "Kommentar (1) Stefanie Tremmel sagt: 21. Dezember 2026 um 22:44 Uhr Super der Service für Alleinreisende Antworten Schreibe einen Kommentar Antwort abbrechen Pflichtfelder sind mit * markiert. Nachricht * Hinweis: Sollte dein Kommentar nicht umgehend auf der Seite"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        },
+        {
+          "url": "https://travel-dealz.de/deal/mscopera-karibik-reisen-bw-2027/",
+          "label": "MSC Opera: 14 Nächte Karibik Kreuzfahrten von La Romana ab 1.669€ p.P.",
+          "keyword_count": 4,
+          "snippets": [
+            "und die Balkonkabine (je nach Termin) ab 2.739€ (jeweils pro Person bei Doppelbelegung). Alleinreisende sind ab 1.842€ dabei. Vollpension und Trinkgelder sind inklusive, ebenso die An- und Abreise mit Flügen ab Frankfurt, den Transfers vor Ort sowie Zug zum Flug.",
+            "nde spezialisierte Kanäle bieten wir an: Alle Kreuzfahrtangebote: WhatsApp / Telegram Für Alleinreisende: WhatsApp / Telegram mit geringen oder keinen Zuschlägen Flusskreuzfahrten: WhatsApp / Telegram auf Rhein, Donau, Main… Luxuskreuzfahrten: WhatsApp / Telegram",
+            "(Außenkabine) AIDAnova: 7 Nächte Westeuropa-Kreuzfahrt von Hamburg ab 499€ p.P. (549€ für Alleinreisende) MS Europa: 11 Nächte Ostsee-Kreuzfahrt von Hamburg ab 3.913€ p.P. AIDAnova: 14 Nächte Nordsee Kreuzfahrten von Hamburg ab 1.185€ p.P. Unsere Ratgeber zum Them",
+            "osten. Für das reine Setzen des Links erhalten wir kein Geld. Kreuzfahrten Pauschalreisen Alleinreisende Ziele Karibik Reedereien: MSC Opera Reisezeiträume: Februar , Januar 21. Dez. 2026 Keine Kommentare Jonas Ursprünglich im Garten- und Landschaftsbau tätig, int"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        },
+        {
+          "url": "https://travel-dealz.de/deal/aidasol-warnemuende-kapstadt-2028/",
+          "label": "AIDAsol: 27 Nächte Warnemünde → Kapstadt Kreuzfahrt ab 2.145€ p.P.",
+          "keyword_count": 5,
+          "snippets": [
+            "IN ab 2.765€ pro Person; der Aufpreis von 620€ entspricht knapp 23€ pro Person und Nacht. Alleinreisende zahlen ab 4.015€ in der Innenkabine, der Einzelzuschlag ist mit knapp 90% also beträchtlich. Für Familien ist die Reise dagegen ausgesprochen günstig: Kinder v",
+            "t knapp 23€ pro Person und Nacht. Alleinreisende zahlen ab 4.015€ in der Innenkabine, der Einzelzuschlag ist mit knapp 90% also beträchtlich. Für Familien ist die Reise dagegen ausgesprochen günstig: Kinder von 2 bis 15 Jahren zahlen als dritte und vierte Person i",
+            "nde spezialisierte Kanäle bieten wir an: Alle Kreuzfahrtangebote: WhatsApp / Telegram Für Alleinreisende: WhatsApp / Telegram mit geringen oder keinen Zuschlägen Flusskreuzfahrten: WhatsApp / Telegram auf Rhein, Donau, Main… Luxuskreuzfahrten: WhatsApp / Telegram",
+            "(Außenkabine) AIDAnova: 7 Nächte Westeuropa-Kreuzfahrt von Hamburg ab 499€ p.P. (549€ für Alleinreisende) MS Europa: 11 Nächte Ostsee-Kreuzfahrt von Hamburg ab 3.913€ p.P. AIDAnova: 14 Nächte Nordsee Kreuzfahrten von Hamburg ab 1.185€ p.P. Unsere Ratgeber zum Them",
+            "b 1.109€ p.P. AIDAnova: 7 Nächte Westeuropa-Kreuzfahrt von Hamburg ab 499€ p.P. (549€ für Alleinreisende) MS Europa: 11 Nächte Ostsee-Kreuzfahrt von Hamburg ab 3.913€ p.P. Lufthansa Hotel Seeheim: Übernachtung mit Frühstück ab 101€ Teilen Facebook Twitter Email Wh"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        },
+        {
+          "url": "https://travel-dealz.de/deal/msc-yacht-club-bordguthaben/",
+          "label": "MSC Yacht Club: Bis zu 300€ Bordguthaben pro Suite",
+          "keyword_count": 2,
+          "snippets": [
+            "nde spezialisierte Kanäle bieten wir an: Alle Kreuzfahrtangebote: WhatsApp / Telegram Für Alleinreisende: WhatsApp / Telegram mit geringen oder keinen Zuschlägen Flusskreuzfahrten: WhatsApp / Telegram auf Rhein, Donau, Main… Luxuskreuzfahrten: WhatsApp / Telegram",
+            "(Außenkabine) AIDAnova: 7 Nächte Westeuropa-Kreuzfahrt von Hamburg ab 499€ p.P. (549€ für Alleinreisende) MS Europa: 11 Nächte Ostsee-Kreuzfahrt von Hamburg ab 3.913€ p.P. AIDAnova: 14 Nächte Nordsee Kreuzfahrten von Hamburg ab 1.185€ p.P. Unsere Ratgeber zum Them"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        },
+        {
+          "url": "https://travel-dealz.de/deal/scenic-eclipse-ii-panama-barbados/",
+          "label": "Scenic Eclipse II: 11 Nächte Luxuskreuzfahrt von Panama nach Barbados ab 7.425€ p.P.",
+          "keyword_count": 3,
+          "snippets": [
+            "pa Suite 46-50 m 2 Deck 8/9 Whirlpool-Badewanne & Dampfdusche 10.815€ 10.770€ Anfrage Der Einzelzuschlag beträgt i.d.R. leider 100%. Inklusivleistungen Bei Scenic Cruises genießt ihr auf dieser Reise eine Vielzahl an Inklusivleistungen, damit eure Kreuzfahrt zu ei",
+            "nde spezialisierte Kanäle bieten wir an: Alle Kreuzfahrtangebote: WhatsApp / Telegram Für Alleinreisende: WhatsApp / Telegram mit geringen oder keinen Zuschlägen Flusskreuzfahrten: WhatsApp / Telegram auf Rhein, Donau, Main… Luxuskreuzfahrten: WhatsApp / Telegram",
+            "(Außenkabine) AIDAnova: 7 Nächte Westeuropa-Kreuzfahrt von Hamburg ab 499€ p.P. (549€ für Alleinreisende) MS Europa: 11 Nächte Ostsee-Kreuzfahrt von Hamburg ab 3.913€ p.P. AIDAnova: 14 Nächte Nordsee Kreuzfahrten von Hamburg ab 1.185€ p.P. Unsere Ratgeber zum Them"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        },
+        {
+          "url": "https://travel-dealz.de/deal/celebrity-constellation-sanjuan-barcelona/",
+          "label": "Celebrity Constellation: 13 Nächte Kreuzfahrt von San Juan nach Barcelona für 654€ p.P. (Außenkabine)",
+          "keyword_count": 4,
+          "snippets": [
+            "b 654€ bzw. eine Balkonkabine ab 850€ (jeweils pro Person bei Doppelbelegung) buchen. Für Alleinreisende gilt das Angebot nicht. Info Für die Einreise nach Puerto Rico benötigt ihr entweder ESTA für 40 $ (~37 €) oder ein Visum. Weitere Hinweise zur US-Einreise fin",
+            "nde spezialisierte Kanäle bieten wir an: Alle Kreuzfahrtangebote: WhatsApp / Telegram Für Alleinreisende: WhatsApp / Telegram mit geringen oder keinen Zuschlägen Flusskreuzfahrten: WhatsApp / Telegram auf Rhein, Donau, Main… Luxuskreuzfahrten: WhatsApp / Telegram",
+            "(Außenkabine) AIDAnova: 7 Nächte Westeuropa-Kreuzfahrt von Hamburg ab 499€ p.P. (549€ für Alleinreisende) MS Europa: 11 Nächte Ostsee-Kreuzfahrt von Hamburg ab 3.913€ p.P. AIDAnova: 14 Nächte Nordsee Kreuzfahrten von Hamburg ab 1.185€ p.P. Unsere Ratgeber zum Them",
+            "7 Nächte Mittelmeer-Kreuzfahrt ab Savona inkl. Barcelona, Mallorca & Palermo ab 399€ ohne Einzelzuschlag Oceania Vista: 26 Nächte Kreuzfahrt von Kapstadt nach Rom ab 6.290€ p.P. Norwegian Viva: 12 Nächte Transatlantik von Barcelona nach San Juan ab 594€ p.P. Explo"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        },
+        {
+          "url": "https://travel-dealz.de/deal/aidacosma-kanaren-inseln/",
+          "label": "AIDAcosma: 14 Nächte Kanaren Kreuzfahrten von Gran Canaria ab 1.099€ p.P.",
+          "keyword_count": 4,
+          "snippets": [
+            "hbar. Die Außenkabine gibt es ab 1.499€, die Balkonkabine ab 1.649€ (jeweils pro Person). Alleinreisende müssen mindestens 1.869€ auf den Tisch legen. Info Habt ihr Fragen zu einem Angebot, zu der Buchung oder sucht ihr eine für euch passende Kreuzfahrt? Kontaktie",
+            "nde spezialisierte Kanäle bieten wir an: Alle Kreuzfahrtangebote: WhatsApp / Telegram Für Alleinreisende: WhatsApp / Telegram mit geringen oder keinen Zuschlägen Flusskreuzfahrten: WhatsApp / Telegram auf Rhein, Donau, Main… Luxuskreuzfahrten: WhatsApp / Telegram",
+            "(Außenkabine) AIDAnova: 7 Nächte Westeuropa-Kreuzfahrt von Hamburg ab 499€ p.P. (549€ für Alleinreisende) MS Europa: 11 Nächte Ostsee-Kreuzfahrt von Hamburg ab 3.913€ p.P. AIDAnova: 14 Nächte Nordsee Kreuzfahrten von Hamburg ab 1.185€ p.P. Unsere Ratgeber zum Them",
+            "nteressieren: AIDAnova: 7 Nächte Westeuropa-Kreuzfahrt von Hamburg ab 499€ p.P. (549€ für Alleinreisende) AIDAnova: 14 Nächte Nordsee Kreuzfahrten von Hamburg ab 1.185€ p.P. AIDAsol: 27 Nächte Warnemünde → Kapstadt Kreuzfahrt ab 2.145€ p.P. MSC Yacht Club: Bis zu"
+          ]
+        },
+        {
+          "url": "https://travel-dealz.de/deal/oceania-vista-kapstadt-rom/",
+          "label": "Oceania Vista: 26 Nächte Kreuzfahrt von Kapstadt nach Rom ab 6.290€ p.P.",
+          "keyword_count": 4,
+          "snippets": [
+            "eck ab 8.345€ und Penthouse-Suiten ab 19.469€ pro Person, jeweils bei Doppelbelegung. Für Alleinreisende ist das Angebot kaum geeignet, denn sie zahlen den vollen Kabinenpreis von 12.580€, also 100% Aufschlag. Ein dritter Erwachsener in der Kabine zahlt 7.548€. Fü",
+            "nde spezialisierte Kanäle bieten wir an: Alle Kreuzfahrtangebote: WhatsApp / Telegram Für Alleinreisende: WhatsApp / Telegram mit geringen oder keinen Zuschlägen Flusskreuzfahrten: WhatsApp / Telegram auf Rhein, Donau, Main… Luxuskreuzfahrten: WhatsApp / Telegram",
+            "(Außenkabine) AIDAnova: 7 Nächte Westeuropa-Kreuzfahrt von Hamburg ab 499€ p.P. (549€ für Alleinreisende) MS Europa: 11 Nächte Ostsee-Kreuzfahrt von Hamburg ab 3.913€ p.P. AIDAnova: 14 Nächte Nordsee Kreuzfahrten von Hamburg ab 1.185€ p.P. Unsere Ratgeber zum Them",
+            "b 1.109€ p.P. AIDAnova: 7 Nächte Westeuropa-Kreuzfahrt von Hamburg ab 499€ p.P. (549€ für Alleinreisende) MS Europa: 11 Nächte Ostsee-Kreuzfahrt von Hamburg ab 3.913€ p.P. AIDAsol: 27 Nächte Warnemünde → Kapstadt Kreuzfahrt ab 2.145€ p.P. Teilen Facebook Twitter E"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        },
+        {
+          "url": "https://travel-dealz.de/deal/aidanova-norwegen-offerte-2027/",
+          "label": "AIDAnova: 5 Nächte Norwegen Kreuzfahrt von Hamburg ab 475€ p.P.",
+          "keyword_count": 4,
+          "snippets": [
+            "Außenkabine ab 620€ und die Balkonkabine ab 685€ (jeweils pro Person bei Doppelbelegung). Alleinreisende zahlen mindestens 865€. Vollpension und Trinkgelder sind inklusive. Info Habt ihr Fragen zu einem Angebot, zu der Buchung oder sucht ihr eine für euch passende",
+            "nde spezialisierte Kanäle bieten wir an: Alle Kreuzfahrtangebote: WhatsApp / Telegram Für Alleinreisende: WhatsApp / Telegram mit geringen oder keinen Zuschlägen Flusskreuzfahrten: WhatsApp / Telegram auf Rhein, Donau, Main… Luxuskreuzfahrten: WhatsApp / Telegram",
+            "(Außenkabine) AIDAnova: 7 Nächte Westeuropa-Kreuzfahrt von Hamburg ab 499€ p.P. (549€ für Alleinreisende) MS Europa: 11 Nächte Ostsee-Kreuzfahrt von Hamburg ab 3.913€ p.P. AIDAnova: 14 Nächte Nordsee Kreuzfahrten von Hamburg ab 1.185€ p.P. Unsere Ratgeber zum Them",
+            "en, Transfers AIDAnova: 7 Nächte Westeuropa-Kreuzfahrt von Hamburg ab 499€ p.P. (549€ für Alleinreisende) MS Europa: 11 Nächte Ostsee-Kreuzfahrt von Hamburg ab 3.913€ p.P. AIDAnova: 14 Nächte Nordsee Kreuzfahrten von Hamburg ab 1.185€ p.P. Teilen Facebook Twitter"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        }
+      ],
+      "candidate_links_found": 44,
+      "candidate_links_deferred": 24,
+      "possible_offers": [],
+      "duplicates_excluded": [
+        {
+          "ship": "AIDAcosma",
+          "departure_date": "2027-12-04",
+          "seller_url": "https://travel-dealz.de/deal/aidacosma-kanaren-inseln/"
+        }
+      ],
+      "blocked_candidate_pages": [],
+      "note": "Candidates require explicit solo offer wording, ship and departure date; prices still need manual verification.",
+      "source_name": "Travel Dealz",
+      "checker_version": 21,
+      "checked_at": "2026-12-24T02:53:27.915301+00:00"
     }
   },
   "description": "Qualified solo offer candidates; not verified offers"
