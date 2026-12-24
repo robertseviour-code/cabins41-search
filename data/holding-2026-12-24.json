@@ -104,6 +104,41 @@
       "source_name": "Ambassador Cruise Line",
       "checker_version": 21,
       "checked_at": "2026-12-24T02:31:52.589857+00:00"
+    },
+    "5": {
+      "status": "checked",
+      "url": "https://www.aquotic.com/es-es/",
+      "lead_snippets": [],
+      "lead_count": 0,
+      "candidate_pages": [
+        {
+          "url": "https://www.aquotic.com/es-es/cruceros-con-ninos.6.187",
+          "label": "Cruceros con Niños",
+          "keyword_count": 0,
+          "snippets": []
+        },
+        {
+          "url": "https://www.aquotic.com/es-es/cruceros-star-clippers.1.51",
+          "label": "Ver más",
+          "keyword_count": 0,
+          "snippets": []
+        },
+        {
+          "url": "https://www.aquotic.com/es-es/cruceros-hapag-lloyd.1.50",
+          "label": "Ver más",
+          "keyword_count": 0,
+          "snippets": []
+        }
+      ],
+      "candidate_links_found": 88,
+      "candidate_links_deferred": 85,
+      "possible_offers": [],
+      "duplicates_excluded": [],
+      "blocked_candidate_pages": [],
+      "note": "Candidates require explicit solo offer wording, ship and departure date; prices still need manual verification.",
+      "source_name": "Aquotic",
+      "checker_version": 21,
+      "checked_at": "2026-12-24T02:32:24.028937+00:00"
     }
   },
   "description": "Qualified solo offer candidates; not verified offers"
