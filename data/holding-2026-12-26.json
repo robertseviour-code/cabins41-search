@@ -6709,6 +6709,41 @@
       "source_name": "Journey Latin America",
       "checker_version": 21,
       "checked_at": "2026-12-26T02:43:51.790790+00:00"
+    },
+    "37": {
+      "status": "checked",
+      "url": "https://www.kreuzfahrtberater.de/",
+      "lead_snippets": [],
+      "lead_count": 0,
+      "candidate_pages": [
+        {
+          "url": "https://www.kreuzfahrtberater.de/reedereien/costa-kreuzfahrten",
+          "label": "Costa Kreuzfahrten",
+          "keyword_count": 0,
+          "snippets": []
+        },
+        {
+          "url": "https://www.kreuzfahrtberater.de/kreuzfahrten?gebiet1=1&sortierung=6A&special1019=1019",
+          "label": "Sichern Sie sich zu den Feiertagen bis zu 50 % Ermäßigung im Holiday Sale Zusätzlich bis zu 3 % Kreuzfahrtberater-Bonus erhalten ab 1.827 € p.P.",
+          "keyword_count": 0,
+          "snippets": []
+        },
+        {
+          "url": "https://www.kreuzfahrtberater.de/kreuzfahrten?gebiet5=5&reederei11=11&sortierung=6A&special906=906",
+          "label": "Das klassische Transatlantik-Erlebnis – zum smarten Preis! Im Angebotstarif an Bord der traditionellen Ocean Liner reisen ab 790 € p.P.",
+          "keyword_count": 0,
+          "snippets": []
+        }
+      ],
+      "candidate_links_found": 61,
+      "candidate_links_deferred": 58,
+      "possible_offers": [],
+      "duplicates_excluded": [],
+      "blocked_candidate_pages": [],
+      "note": "Candidates require explicit solo offer wording, ship and departure date; prices still need manual verification.",
+      "source_name": "Kreuzfahrtberater",
+      "checker_version": 21,
+      "checked_at": "2026-12-26T02:44:18.352479+00:00"
     }
   },
   "description": "Qualified solo offer candidates; not verified offers"
