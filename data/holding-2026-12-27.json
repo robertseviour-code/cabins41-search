@@ -6744,6 +6744,41 @@
       "source_name": "Journey Latin America",
       "checker_version": 21,
       "checked_at": "2026-12-27T01:15:46.412261+00:00"
+    },
+    "37": {
+      "status": "checked",
+      "url": "https://www.kreuzfahrtberater.de/",
+      "lead_snippets": [],
+      "lead_count": 0,
+      "candidate_pages": [
+        {
+          "url": "https://www.kreuzfahrtberater.de/reedereien/costa-kreuzfahrten",
+          "label": "Costa Kreuzfahrten",
+          "keyword_count": 0,
+          "snippets": []
+        },
+        {
+          "url": "https://www.kreuzfahrtberater.de/kreuzfahrten?dauer=7-&sortierung=6A&special731=731",
+          "label": "Getränkepakete bei MSC Cruises jetzt schon ab 10 € p.P./Tag sichern! Vielfältige Routen im vorteilhaften Frühbucher-Deal | Bis 31.01.2027 ab 550 € p.P.",
+          "keyword_count": 0,
+          "snippets": []
+        },
+        {
+          "url": "https://www.kreuzfahrtberater.de/kreuzfahrten?booking_type1=1&dauer=4-&sortierung=0A",
+          "label": "Die besten Last-Minute-Deals für Ihre Kreuzfahrt Spontane Auszeiten – jetzt zum absoluten Bestpreis sichern ab 175 € p.P.",
+          "keyword_count": 0,
+          "snippets": []
+        }
+      ],
+      "candidate_links_found": 61,
+      "candidate_links_deferred": 58,
+      "possible_offers": [],
+      "duplicates_excluded": [],
+      "blocked_candidate_pages": [],
+      "note": "Candidates require explicit solo offer wording, ship and departure date; prices still need manual verification.",
+      "source_name": "Kreuzfahrtberater",
+      "checker_version": 21,
+      "checked_at": "2026-12-27T01:16:12.412740+00:00"
     }
   },
   "description": "Qualified solo offer candidates; not verified offers"
