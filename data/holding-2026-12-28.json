@@ -7118,6 +7118,19 @@
       "source_name": "Paul Gauguin Cruises",
       "checker_version": 21,
       "checked_at": "2026-12-28T02:01:39.291551+00:00"
+    },
+    "52": {
+      "status": "failed",
+      "error": "<urlopen error timed out>",
+      "lead_snippets": [],
+      "lead_count": 0,
+      "candidate_pages": [],
+      "possible_offers": [],
+      "duplicates_excluded": [],
+      "blocked_candidate_pages": [],
+      "source_name": "Phoenix Reisen",
+      "checker_version": 21,
+      "checked_at": "2026-12-28T02:06:01.627269+00:00"
     }
   },
   "description": "Qualified solo offer candidates; not verified offers"
