@@ -7771,6 +7771,19 @@
       "source_name": "Vacations To Go",
       "checker_version": 21,
       "checked_at": "2026-12-29T02:53:43.711917+00:00"
+    },
+    "65": {
+      "status": "blocked",
+      "error": "HTTP Error 403: Forbidden",
+      "lead_snippets": [],
+      "lead_count": 0,
+      "candidate_pages": [],
+      "possible_offers": [],
+      "duplicates_excluded": [],
+      "blocked_candidate_pages": [],
+      "source_name": "Virgin Voyages",
+      "checker_version": 21,
+      "checked_at": "2026-12-29T02:54:05.925135+00:00"
     }
   },
   "description": "Qualified solo offer candidates; not verified offers"
