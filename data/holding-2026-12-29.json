@@ -8086,6 +8086,19 @@
       "source_name": "The Solo Cruise",
       "checker_version": 21,
       "checked_at": "2026-12-29T02:57:33.165142+00:00"
+    },
+    "84": {
+      "status": "failed",
+      "error": "HTTP Error 520: <none>",
+      "lead_snippets": [],
+      "lead_count": 0,
+      "candidate_pages": [],
+      "possible_offers": [],
+      "duplicates_excluded": [],
+      "blocked_candidate_pages": [],
+      "source_name": "Truly Sherry",
+      "checker_version": 21,
+      "checked_at": "2026-12-29T02:57:55.232901+00:00"
     }
   },
   "description": "Qualified solo offer candidates; not verified offers"
