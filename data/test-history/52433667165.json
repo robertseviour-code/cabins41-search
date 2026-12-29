@@ -1,0 +1,12 @@
+{
+  "run": "52433667165",
+  "attempted": 64,
+  "checked": 62,
+  "blocked": 1,
+  "failed": 1,
+  "potential": 306,
+  "criteria_version": 2,
+  "passed": true,
+  "streak": 1,
+  "reliability_test_complete": false
+}
