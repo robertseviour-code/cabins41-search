@@ -7247,6 +7247,22 @@
       "source_name": "PONANT",
       "checker_version": 21,
       "checked_at": "2027-01-01T01:15:24.452692+00:00"
+    },
+    "54": {
+      "status": "checked",
+      "url": "https://www.princess.com/",
+      "lead_snippets": [],
+      "lead_count": 0,
+      "candidate_pages": [],
+      "candidate_links_found": 0,
+      "candidate_links_deferred": 0,
+      "possible_offers": [],
+      "duplicates_excluded": [],
+      "blocked_candidate_pages": [],
+      "note": "Candidates require explicit solo offer wording, ship and departure date; prices still need manual verification.",
+      "source_name": "Princess Cruises",
+      "checker_version": 21,
+      "checked_at": "2027-01-01T01:15:46.485829+00:00"
     }
   },
   "description": "Qualified solo offer candidates; not verified offers"
