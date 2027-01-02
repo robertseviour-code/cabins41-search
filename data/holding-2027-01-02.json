@@ -6977,6 +6977,36 @@
       "source_name": "Panache Cruises",
       "checker_version": 21,
       "checked_at": "2027-01-02T02:31:41.305609+00:00"
+    },
+    "49": {
+      "status": "checked",
+      "url": "https://www.paramountcruises.com:443/",
+      "lead_snippets": [],
+      "lead_count": 0,
+      "candidate_pages": [
+        {
+          "url": "https://www.paramountcruises.com:443/cruise-deals",
+          "label": "Explore Our Latest Cruise Deals ➜",
+          "keyword_count": 4,
+          "snippets": [
+            "ort and compare the cost of parking or rail tickets with a fly-cruise to the same region. Solo Cruises Compare the price of a single cabin with a double for sole use, including any reduced single supplement. Mini Cruises Try a new ship over a long weekend or spe",
+            "or rail tickets with a fly-cruise to the same region. Solo Cruises Compare the price of a single cabin with a double for sole use, including any reduced single supplement. Mini Cruises Try a new ship over a long weekend or spend a few nights visiting European po",
+            "ses Compare the price of a single cabin with a double for sole use, including any reduced single supplement. Mini Cruises Try a new ship over a long weekend or spend a few nights visiting European ports on a short break. Cruise & Stay Packages Add a few nights in Mia",
+            "r cruise offers can include savings on flights, complimentary cabin upgrades or a reduced single supplement if you’re sailing solo. Compare the total price for your chosen departure and check which excursions, drinks and transfers are already included in the fare. Wh"
+          ],
+          "review_required": true,
+          "review_reason": "Solo wording found; ship/departure match needs manual checking."
+        }
+      ],
+      "candidate_links_found": 1,
+      "candidate_links_deferred": 0,
+      "possible_offers": [],
+      "duplicates_excluded": [],
+      "blocked_candidate_pages": [],
+      "note": "Candidates require explicit solo offer wording, ship and departure date; prices still need manual verification.",
+      "source_name": "Paramount Cruises",
+      "checker_version": 21,
+      "checked_at": "2027-01-02T02:32:05.718735+00:00"
     }
   },
   "description": "Qualified solo offer candidates; not verified offers"
